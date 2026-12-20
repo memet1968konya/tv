@@ -175,8 +175,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/france5.fr
 https://echo-tv.mehmetbahar196842.workers.dev/world/france24.fr
 #EXTINF:-1 tvg-id="Franceinfo.fr@SD" tvg-logo="https://i.imgur.com/eITXz6A.png" group-title="News",Franceinfo (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/franceinfo.fr
-#EXTINF:-1 tvg-id="Francophonie24.fr@SD" tvg-logo="https://i.imgur.com/uM1v1sd.png" group-title="Documentary",Francophonie24 (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/francophonie24.fr
 #EXTINF:-1 tvg-id="FrequenceNovelas.fr@SD" tvg-logo="https://i.imgur.com/fEjNAps.png" group-title="Series",Frequence Novelas (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/frequencenovelas.fr
 #EXTINF:-1 tvg-id="GenerationsTV.fr@SD" tvg-logo="https://i.imgur.com/NgBrDMe.png" group-title="Undefined",Generations TV (576p)
@@ -194,9 +192,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/histoiretv.fr
 https://echo-tv.mehmetbahar196842.workers.dev/world/iltv.fr
 #EXTINF:-1 tvg-id="IntoCrime.fr@SD" tvg-logo="https://i.imgur.com/43at4M2.png" group-title="Documentary",Into Crime (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/intocrime.fr
-#EXTINF:-1 tvg-id="InvestigationDiscovery.fr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Documentary",Investigation Discovery (France)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-https://echo-tv.mehmetbahar196842.workers.dev/world/investigationdiscovery.fr
 #EXTINF:-1 tvg-id="IranNama.fr@SD" tvg-logo="" group-title="Undefined",Iran Nama
 https://echo-tv.mehmetbahar196842.workers.dev/world/irannama.fr
 #EXTINF:-1 tvg-id="KozoomTV.fr@SD" tvg-logo="https://i.imgur.com/M1Ee79b.png" group-title="Sports",Kozoom TV (1080p)
@@ -212,8 +207,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/lci.fr
 https://echo-tv.mehmetbahar196842.workers.dev/world/lcp.fr
 #EXTINF:-1 tvg-id="LeFigaroTVIledeFrance.fr@SD" tvg-logo="https://i.imgur.com/a8RuRUQ.png" group-title="General",Le Figaro TV Ile-de-France (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/lefigarotviledefrance.fr
-#EXTINF:-1 tvg-id="LittoralFMTV.fr@SD" tvg-logo="https://i.imgur.com/DCZKAQ1.png" group-title="Music",Littoral FM TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/littoralfmtv.fr
 #EXTINF:-1 tvg-id="M6.fr@HD" tvg-logo="https://i.imgur.com/7GVp3fW.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Entertainment",M6 HD (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 https://echo-tv.mehmetbahar196842.workers.dev/world/m6.fr
@@ -295,8 +288,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/persianaplus.fr
 https://echo-tv.mehmetbahar196842.workers.dev/world/persianareality.fr
 #EXTINF:-1 tvg-id="PersianaSeries.fr@HD" tvg-logo="" group-title="Series",Persiana Series
 https://echo-tv.mehmetbahar196842.workers.dev/world/persianaseries.fr
-#EXTINF:-1 tvg-id="PersianaTeen.fr@SD" tvg-logo="" group-title="Kids",Persiana Teen
-https://echo-tv.mehmetbahar196842.workers.dev/world/persianateen.fr
 #EXTINF:-1 tvg-id="PersianaTravel.fr@SD" tvg-logo="" group-title="Documentary",Persiana Travel
 https://echo-tv.mehmetbahar196842.workers.dev/world/persianatravel.fr
 #EXTINF:-1 tvg-id="PersianaTurkiye.fr@SD" tvg-logo="" group-title="Entertainment",Persiana Turkiye
@@ -466,14 +457,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/tv5mondefrancebelgiumswitzer
 https://echo-tv.mehmetbahar196842.workers.dev/world/tv5mondeinfo.fr
 #EXTINF:-1 tvg-id="TV5MondeLatinAmerica.fr@SD" tvg-logo="https://i.imgur.com/x8rjGhp.png" group-title="General",TV5Monde Latin America (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/tv5mondelatinamerica.fr
-#EXTINF:-1 tvg-id="TV5MondePacific.fr@SD" tvg-logo="https://i.imgur.com/mfZOYZI.png" group-title="Undefined",TV5Monde Pacific
-https://echo-tv.mehmetbahar196842.workers.dev/world/tv5mondepacific.fr
-#EXTINF:-1 tvg-id="TV5MondeStyle.fr@SD" tvg-logo="https://i.imgur.com/cwC7Q2V.png" group-title="Lifestyle",TV5Monde Style
-https://echo-tv.mehmetbahar196842.workers.dev/world/tv5mondestyle.fr
 #EXTINF:-1 tvg-id="TV7Colmar.fr@SD" tvg-logo="https://i.imgur.com/kSdGi43.png" group-title="General",TV7 Colmar (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/tv7colmar.fr
-#EXTINF:-1 tvg-id="TV78.fr@SD" tvg-logo="https://i.imgur.com/stzE1Ij.png" group-title="Undefined",TV78 (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/tv78.fr
 #EXTINF:-1 tvg-id="TVAlsace.fr@HD" tvg-logo="https://academie.kasumay.international/ico/radioalsace.png" group-title="General",TV Alsace (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/tvalsace.fr
 #EXTINF:-1 tvg-id="TVAlsaceInternational.fr@HD" tvg-logo="https://i.imgur.com/Xk7g2bW.png" group-title="General",TV Alsace International (1080p)
@@ -482,10 +467,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/tvalsaceinternational.fr
 https://echo-tv.mehmetbahar196842.workers.dev/world/tvbreizh.fr
 #EXTINF:-1 tvg-id="TVMulhouse.fr@HD" tvg-logo="https://academie.kasumay.international/ico/radiomulhouse.png" group-title="General",TV Mulhouse (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/tvmulhouse.fr
-#EXTINF:-1 tvg-id="TVR.fr@SD" tvg-logo="https://www.tvr.bzh/favicon-1024.png" group-title="Undefined",TVR (France) (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/tvr.fr
-#EXTINF:-1 tvg-id="TZiK.fr@SD" tvg-logo="https://i.imgur.com/TAagRkn.png" group-title="Music",TZiK [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/tzik.fr
 #EXTINF:-1 tvg-id="UshuaiaTV.fr@SD" tvg-logo="https://i.imgur.com/WjjlqbP.png" group-title="Undefined",Ushuaia TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/ushuaiatv.fr
 #EXTINF:-1 tvg-id="ViaMatele.fr@SD" tvg-logo="https://i.imgur.com/XVCV9rj.png" group-title="Undefined",ViaMatele (1080p)

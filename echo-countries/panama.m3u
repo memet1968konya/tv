@@ -35,10 +35,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/superqpanama.pa
 https://echo-tv.mehmetbahar196842.workers.dev/world/telemetro.pa
 #EXTINF:-1 tvg-id="TropiQ997FM.pa@SD" tvg-logo="https://i.imgur.com/5rPdHhb.png" group-title="Music",Tropi Q 99.7 FM (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/tropiq997fm.pa
-#EXTINF:-1 tvg-id="TropicalMoonCumbiaTV.pa@SD" tvg-logo="https://i.imgur.com/jL1kLyS.png" group-title="Music",Tropical Moon Cumbia TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/tropicalmooncumbiatv.pa
-#EXTINF:-1 tvg-id="TropicalMoonEventosTV.pa@SD" tvg-logo="https://i.imgur.com/RklPmml.png" group-title="General",Tropical Moon Eventos TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/tropicalmooneventostv.pa
 #EXTINF:-1 tvg-id="TropicalMoonUrbanTV.pa@SD" tvg-logo="https://i.imgur.com/WcM7BP5.png" group-title="Music",Tropical Moon Urban TV [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/tropicalmoonurbantv.pa
 #EXTINF:-1 tvg-id="TVMax.pa@SD" tvg-logo="https://i.imgur.com/XcrkfGh.png" group-title="Entertainment",TVMax (1080p)

@@ -7,10 +7,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/anhuitv.cn
 https://echo-tv.mehmetbahar196842.workers.dev/world/anshuncomprehensivenewschannel.cn
 #EXTINF:-1 tvg-id="BaichengTV.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/baicheng.jpg" group-title="General",Baicheng TV [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/world/baichengtv.cn
-#EXTINF:-1 tvg-id="BeijingSatelliteTV.cn@SD" tvg-logo="https://i.imgur.com/vsktAez.png" group-title="General",Beijing Satellite TV [Not 24/7]
+#EXTINF:-1 tvg-id="BeijingSatelliteTV.cn@HD" tvg-logo="https://i.imgur.com/vsktAez.png" group-title="General",Beijing Satellite TV HD (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/beijingsatellitetv.cn
-#EXTINF:-1 tvg-id="BingtuanSatelliteTV.cn@SD" tvg-logo="https://i.imgur.com/Y4qxDqz.png" group-title="Undefined",Bingtuan Satellite TV (540p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/bingtuansatellitetv.cn
 #EXTINF:-1 tvg-id="BreadTV.cn@SD" tvg-logo="https://bread-tv.com/uploads/allimg/241202/9_1836542371.png" group-title="Undefined",Bread TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/breadtv.cn
 #EXTINF:-1 tvg-id="BRTVKakuChildrensChannel.cn@SD" tvg-logo="https://i.imgur.com/t8X4wPZ.png" group-title="Kids",BRTV Kaku Childrens Channel (1080p)
@@ -107,18 +105,12 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/cgtnrussian.cn
 https://echo-tv.mehmetbahar196842.workers.dev/world/cgtnspanish.cn
 #EXTINF:-1 tvg-id="ChaozhouPublicChannel.cn@SD" tvg-logo="https://i.imgur.com/8YIrgB7.png" group-title="General",Chaozhou Public Channel
 https://echo-tv.mehmetbahar196842.workers.dev/world/chaozhoupublicchannel.cn
-#EXTINF:-1 tvg-id="CHCAction.cn@SD" tvg-logo="https://i.imgur.com/AuiVcyh.png" group-title="Movies",CHC Action (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/chcaction.cn
-#EXTINF:-1 tvg-id="CHCHomeTheater.cn@SD" tvg-logo="https://i.imgur.com/AwBldBE.png" group-title="Undefined",CHC Home Theater (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/chchometheater.cn
 #EXTINF:-1 tvg-id="ChifengComprehensiveNewsChanel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/cfxwzhpd.jpg" group-title="News",Chifeng Comprehensive News Chanel
 https://echo-tv.mehmetbahar196842.workers.dev/world/chifengcomprehensivenewschanel.cn
 #EXTINF:-1 tvg-id="ChinaenVivo.cn@SD" tvg-logo="https://i.imgur.com/xN3thUv.png" group-title="Culture;Documentary",China en Vivo (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/chinaenvivo.cn
 #EXTINF:-1 tvg-id="ChinaTravel.cn@SD" tvg-logo="https://i.imgur.com/vSgY3CD.png" group-title="Culture;Documentary;Travel",China Travel (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/chinatravel.cn
-#EXTINF:-1 tvg-id="ChinaWeatherChannel.cn@SD" tvg-logo="https://i.imgur.com/syNwDpg.png" group-title="Weather",China Weather Channel (576p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/chinaweatherchannel.cn
 #EXTINF:-1 tvg-id="ChineMerveille.cn@SD" tvg-logo="https://i.imgur.com/FlbLRC4.png" group-title="Culture;Documentary",Chine Merveille (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/chinemerveille.cn
 #EXTINF:-1 tvg-id="ChuxiongNewsChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/chuxiongtv.jpg" group-title="News",Chuxiong News Channel [Not 24/7]
@@ -141,10 +133,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/discoveringchina.cn
 https://echo-tv.mehmetbahar196842.workers.dev/world/documentaryhumanitieschannel.cn
 #EXTINF:-1 tvg-id="DongguanComprehensiveNewsChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/dgtv1.jpg" group-title="News",Dongguan Comprehensive News Channel
 https://echo-tv.mehmetbahar196842.workers.dev/world/dongguancomprehensivenewschannel.cn
-#EXTINF:-1 tvg-id="DragonTVInternational.cn@SD" tvg-logo="https://i.imgur.com/WqM6xnF.png" group-title="General",Dragon TV International
-https://echo-tv.mehmetbahar196842.workers.dev/world/dragontvinternational.cn
-#EXTINF:-1 tvg-id="DunhuangTV.cn@SD" tvg-logo="https://i.imgur.com/RpGKOQd.jpg" group-title="Undefined",Dunhuang TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/dunhuangtv.cn
 #EXTINF:-1 tvg-id="FengshangShoppingChannel.cn@SD" tvg-logo="https://i.imgur.com/WNhfnUR.png" group-title="Shop",Fengshang Shopping Channel (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/fengshangshoppingchannel.cn
 #EXTINF:-1 tvg-id="FujianChildrensChannel.cn@SD" tvg-logo="https://i.imgur.com/0lhiBNa.png" group-title="Kids",Fujian Children's Channel
@@ -153,10 +141,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/fujianchildrenschannel.cn
 https://echo-tv.mehmetbahar196842.workers.dev/world/fujiancomprehensivechannel.cn
 #EXTINF:-1 tvg-id="FujianStraitsTV.cn@SD" tvg-logo="https://i.imgur.com/oNM7aiL.png" group-title="Undefined",Fujian Straits TV
 https://echo-tv.mehmetbahar196842.workers.dev/world/fujianstraitstv.cn
-#EXTINF:-1 tvg-id="GoldenEagleCartoon.cn@SD" tvg-logo="https://i.imgur.com/xfVHrKQ.png" group-title="Animation;Kids",Golden Eagle Cartoon (576p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/goldeneaglecartoon.cn
-#EXTINF:-1 tvg-id="GuangdongSatelliteTV.cn@SD" tvg-logo="https://parco-zh.github.io/demo/guangdong.jpg" group-title="Undefined",Guangdong Satellite TV
-https://echo-tv.mehmetbahar196842.workers.dev/world/guangdongsatellitetv.cn
 #EXTINF:-1 tvg-id="GuangxiVarietyTravelChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/gxzypd.jpg" group-title="General;Travel",Guangxi Variety & Travel Channel
 https://echo-tv.mehmetbahar196842.workers.dev/world/guangxivarietytravelchannel.cn
 #EXTINF:-1 tvg-id="GuangzhouTV.cn@SD" tvg-logo="https://i.imgur.com/ff3KQXp.png" group-title="General",Guangzhou TV
@@ -171,12 +155,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/harbinmoviechannel.cn
 https://echo-tv.mehmetbahar196842.workers.dev/world/hebeitv.cn
 #EXTINF:-1 tvg-id="HebiNewsChannel.cn@SD" tvg-logo="https://i.imgur.com/Osw5yRW.png" group-title="News",Hebi News Channel (480p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/hebinewschannel.cn
-#EXTINF:-1 tvg-id="HeilongjiangTV.cn@SD" tvg-logo="https://i.imgur.com/9fj1uba.png" group-title="General",Heilongjiang TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/heilongjiangtv.cn
-#EXTINF:-1 tvg-id="HezhengTV.cn@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/zh/2/28/%E7%94%98%E8%82%83%E5%8D%AB%E8%A7%86.png" group-title="General",Hezheng TV
-https://echo-tv.mehmetbahar196842.workers.dev/world/hezhengtv.cn
-#EXTINF:-1 tvg-id="HighChannelTV.cn@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/zh/2/28/%E7%94%98%E8%82%83%E5%8D%AB%E8%A7%86.png" group-title="Undefined",High Channel TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/highchanneltv.cn
 #EXTINF:-1 tvg-id="HunanEconomyChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/hnjs.jpg" group-title="General",Hunan Economy Channel
 https://echo-tv.mehmetbahar196842.workers.dev/world/hunaneconomychannel.cn
 #EXTINF:-1 tvg-id="HunanEntertainmentChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/hnyl.jpg" group-title="Entertainment",Hunan Entertainment Channel
@@ -191,14 +169,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/hunantv.cn
 https://echo-tv.mehmetbahar196842.workers.dev/world/hunanwomenschannel.cn
 #EXTINF:-1 tvg-id="JiangsuCityChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/jscs.jpg" group-title="General",Jiangsu City Channel (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/jiangsucitychannel.cn
-#EXTINF:-1 tvg-id="JiangsuEducationalChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/jsjy.jpg" group-title="Education",Jiangsu Educational Channel (576p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/jiangsueducationalchannel.cn
-#EXTINF:-1 tvg-id="JiangsuMovieChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/jsys.jpg" group-title="Movies",Jiangsu Movie Channel (576p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/jiangsumoviechannel.cn
 #EXTINF:-1 tvg-id="JiangsuPublicNewsChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/jsgg.jpg" group-title="General",Jiangsu Public & News Channel (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/jiangsupublicnewschannel.cn
-#EXTINF:-1 tvg-id="JiangsuSatelliteTV.cn@SD" tvg-logo="" group-title="Undefined",Jiangsu Satellite TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/jiangsusatellitetv.cn
 #EXTINF:-1 tvg-id="JiangsuSportsLeisureChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/jsty.jpg" group-title="Sports",Jiangsu Sports & Leisure Channel (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/jiangsusportsleisurechannel.cn
 #EXTINF:-1 tvg-id="JiangsuVarietyChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/jszy.jpg" group-title="Entertainment",Jiangsu Variety Channel (576p) [Not 24/7]
@@ -225,8 +197,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/jilinmoviechannel.cn
 https://echo-tv.mehmetbahar196842.workers.dev/world/jilinruralchannel.cn
 #EXTINF:-1 tvg-id="JingmenComprehensiveNewsChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/jmsxwpd.jpg" group-title="News",Jingmen Comprehensive News Channel
 https://echo-tv.mehmetbahar196842.workers.dev/world/jingmencomprehensivenewschannel.cn
-#EXTINF:-1 tvg-id="JiuquanTVNewsComprehensiveChannel.cn@SD" tvg-logo="https://i.imgur.com/mPkG8Gi.png" group-title="News",Jiuquan TV News Comprehensive Channel (576p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/jiuquantvnewscomprehensivechannel.cn
 #EXTINF:-1 tvg-id="KangbaTV.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/kangbatv.jpg" group-title="General",Kangba TV
 https://echo-tv.mehmetbahar196842.workers.dev/world/kangbatv.cn
 #EXTINF:-1 tvg-id="LanzhouComprehensiveNewsChannel.cn@SD" tvg-logo="https://p3-pc.douyinpic.com/img/aweme-avatar/tos-cn-avt-0015_c2a13a952c0111b21f081d672798c8ed~c5_300x300.jpeg?from=2956013662" group-title="News",Lanzhou Comprehensive News Channel
@@ -235,8 +205,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/lanzhoucomprehensivenewschan
 https://echo-tv.mehmetbahar196842.workers.dev/world/lanzhouculturetourismchannel.cn
 #EXTINF:-1 tvg-id="LiangshanTV.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/liangshantv.jpg" group-title="General",Liangshan TV [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/liangshantv.cn
-#EXTINF:-1 tvg-id="LiaoningTV.cn@SD" tvg-logo="https://i.imgur.com/XRfeNTd.png" group-title="General",Liaoning TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/liaoningtv.cn
 #EXTINF:-1 tvg-id="NanchangNewsGeneralistChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/nctv1.jpg" group-title="General",Nanchang News & Generalist Channel
 https://echo-tv.mehmetbahar196842.workers.dev/world/nanchangnewsgeneralistchannel.cn
 #EXTINF:-1 tvg-id="NeiMonggolTV2MongolianCultureChannel.cn@SD" tvg-logo="https://i.imgur.com/kpsjahG.png" group-title="Culture",Nei Monggol TV 2 Mongolian Culture Channel
@@ -314,20 +282,12 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/xinjiangtv8.cn
 https://echo-tv.mehmetbahar196842.workers.dev/world/xizangtvchinese.cn
 #EXTINF:-1 tvg-id="XizangTVTibetan.cn@SD" tvg-logo="https://i.imgur.com/NtvfnVV.png" group-title="Undefined",Xizang TV Tibetan
 https://echo-tv.mehmetbahar196842.workers.dev/world/xizangtvtibetan.cn
-#EXTINF:-1 tvg-id="XuzhouEconomicLifeChannel.cn@SD" tvg-logo="" group-title="Business",Xuzhou Economic Life Channel (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/xuzhoueconomiclifechannel.cn
 #EXTINF:-1 tvg-id="YanbianCineseComprehensiveChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/ybtv2.jpg" group-title="General",Yanbian Cinese Comprehensive Channel [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/yanbiancinesecomprehensivechannel.cn
-#EXTINF:-1 tvg-id="YanbianSatelliteTV.cn@SD" tvg-logo="https://i.imgur.com/UKKsnhD.png" group-title="Undefined",Yanbian Satellite TV (576p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/yanbiansatellitetv.cn
 #EXTINF:-1 tvg-id="YichangSanxiaGeneralChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/ycsxggpd.jpg" group-title="General",Yichang Sanxia General Channel
 https://echo-tv.mehmetbahar196842.workers.dev/world/yichangsanxiageneralchannel.cn
 #EXTINF:-1 tvg-id="YichangSanxiaTravelLifeChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/ycsxlysh.jpg" group-title="Travel",Yichang Sanxia Travel & Life Channel
 https://echo-tv.mehmetbahar196842.workers.dev/world/yichangsanxiatravellifechannel.cn
-#EXTINF:-1 tvg-id="YouManCartoonChannel.cn@SD" tvg-logo="https://i.imgur.com/GZInf2W.png" group-title="Animation;Kids",You Man Cartoon Channel (576p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/youmancartoonchannel.cn
-#EXTINF:-1 tvg-id="YunnanSatelliteTV.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/yunnantv.jpg" group-title="General",Yunnan Satellite TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/yunnansatellitetv.cn
 #EXTINF:-1 tvg-id="ZhejiangInternationalChannel.cn@SD" tvg-logo="https://i.imgur.com/XOL1Hph.png" group-title="Undefined",Zhejiang International Channel
 https://echo-tv.mehmetbahar196842.workers.dev/world/zhejianginternationalchannel.cn
 #EXTINF:-1 tvg-id="ZhejiangSatelliteTV.cn@SD" tvg-logo="https://i.imgur.com/NFFQNhq.png" group-title="Undefined",Zhejiang Satellite TV (1080p)

@@ -63,8 +63,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/eplanettv.ir
 https://echo-tv.mehmetbahar196842.workers.dev/world/eshraghnetwork.ir
 #EXTINF:-1 tvg-id="FarsTV.ir@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/fa/7/7b/Iribfars.png" group-title="General",Fars TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/farstv.ir
-#EXTINF:-1 tvg-id="FX1.ir@SD" tvg-logo="" group-title="Entertainment",FX 1
-https://echo-tv.mehmetbahar196842.workers.dev/world/fx1.ir
 #EXTINF:-1 tvg-id="FX2.ir@SD" tvg-logo="" group-title="Entertainment",FX 2
 https://echo-tv.mehmetbahar196842.workers.dev/world/fx2.ir
 #EXTINF:-1 tvg-id="GoldStar.ir@SD" tvg-logo="" group-title="Movies",Gold Star
@@ -81,8 +79,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/hamoontv.ir
 https://echo-tv.mehmetbahar196842.workers.dev/world/hispantv.ir
 #EXTINF:-1 tvg-id="HodHodFarsiTV.ir@SD" tvg-logo="https://i.imgur.com/l8XMKTT.png" group-title="Kids",HodHod Farsi TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/hodhodfarsitv.ir
-#EXTINF:-1 tvg-id="HomePlus.ir@SD" tvg-logo="" group-title="Movies",HomePlus
-https://echo-tv.mehmetbahar196842.workers.dev/world/homeplus.ir
 #EXTINF:-1 tvg-id="iFilm2.ir@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/fa/c/ce/Ifilm2logo.png" group-title="Movies",iFilm 2
 https://echo-tv.mehmetbahar196842.workers.dev/world/ifilm2.ir
 #EXTINF:-1 tvg-id="iFilmArabic.ir@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b9/IFILM.png" group-title="Movies",iFilm Arabic
@@ -196,8 +192,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/sepehrtv.ir
 https://echo-tv.mehmetbahar196842.workers.dev/world/sl1.ir
 #EXTINF:-1 tvg-id="SL2.ir@SD" tvg-logo="https://i.imgur.com/BVuUx5R.jpg" group-title="Movies",SL 2
 https://echo-tv.mehmetbahar196842.workers.dev/world/sl2.ir
-#EXTINF:-1 tvg-id="SNNTV.ir@SD" tvg-logo="https://i.imgur.com/V8DYqMJ.png" group-title="News",SNN TV [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/snntv.ir
 #EXTINF:-1 tvg-id="T2TV.ir@SD" tvg-logo="https://i.imgur.com/Wu8MBb7.png" group-title="Music",T2 TV
 https://echo-tv.mehmetbahar196842.workers.dev/world/t2tv.ir
 #EXTINF:-1 tvg-id="TabarestanTV.ir@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/IRIB_Mazandaran_Last_Orange_Logo.png/960px-IRIB_Mazandaran_Last_Orange_Logo.png" group-title="General",Tabarestan TV (576p)
@@ -220,8 +214,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/varzeshtv.ir
 https://echo-tv.mehmetbahar196842.workers.dev/world/velayattv.ir
 #EXTINF:-1 tvg-id="WestAzerbaijanTV.ir@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/2/21/Urmia_TV.svg/960px-Urmia_TV.svg.png" group-title="General",West Azerbaijan TV (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/westazerbaijantv.ir
-#EXTINF:-1 tvg-id="WiseHumanTv.ir@HD" tvg-logo="https://i.imgur.com/BT7EtfB.png" group-title="Religious",WiseHumanTv (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/wisehumantv.ir
 #EXTINF:-1 tvg-id="YazdTV.ir@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Yazd_taban.svg/960px-Yazd_taban.svg.png" group-title="Undefined",Yazd TV (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/yazdtv.ir
 #EXTINF:-1 tvg-id="YourTimeTV.ir@SD" tvg-logo="https://i.imgur.com/X38vWJ1.png" group-title="Entertainment",YourTime TV

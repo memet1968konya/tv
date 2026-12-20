@@ -31,8 +31,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/ftvtaiwan.tw
 https://echo-tv.mehmetbahar196842.workers.dev/world/good2.tw
 #EXTINF:-1 tvg-id="GoodTV.tw@SD" tvg-logo="https://i.imgur.com/k28Kc3o.png" group-title="Religious",Good TV (Taiwan) (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/goodtv.tw
-#EXTINF:-1 tvg-id="HakkaTV.tw@SD" tvg-logo="https://i.imgur.com/1CdGSbU.png" group-title="Culture",Hakka TV
-https://echo-tv.mehmetbahar196842.workers.dev/world/hakkatv.tw
 #EXTINF:-1 tvg-id="IndigenousTV.tw@SD" tvg-logo="https://i.imgur.com/vmk4F9u.png" group-title="Culture",Indigenous TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/indigenoustv.tw
 #EXTINF:-1 tvg-id="PTS3.tw@SD" tvg-logo="https://i.imgur.com/I6sVDDt.png" group-title="Undefined",PTS 3

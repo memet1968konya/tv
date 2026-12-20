@@ -33,8 +33,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/antennasicilia.it
 https://echo-tv.mehmetbahar196842.workers.dev/world/antennasud.it
 #EXTINF:-1 tvg-id="AntennaSudExtra.it@SD" tvg-logo="https://i.imgur.com/kiCcHzc.png" group-title="General",Antenna Sud Extra (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/antennasudextra.it
-#EXTINF:-1 tvg-id="AntennaTre.it@SD" tvg-logo="" group-title="General",Antenna Tre (480p) [Geo-blocked]
-https://echo-tv.mehmetbahar196842.workers.dev/world/antennatre.it
 #EXTINF:-1 tvg-id="AuroraArte.it@SD" tvg-logo="https://i.imgur.com/Y1Yq3iV.png" group-title="Culture",Aurora Arte (480p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/auroraarte.it
 #EXTINF:-1 tvg-id="AzzurraTV.it@SD" tvg-logo="https://i.imgur.com/qWIZNEc.png" group-title="General",Azzurra TV (576p)
@@ -109,24 +107,14 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/discoverychannel.it
 https://echo-tv.mehmetbahar196842.workers.dev/world/discoveryturbo.it
 #EXTINF:-1 tvg-id="DMAX.it@SD" tvg-logo="https://i.imgur.com/uGd9fnn.png" group-title="Lifestyle",DMAX (Italy) (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/dmax.it
-#EXTINF:-1 tvg-id="DonnaTV.it@SD" tvg-logo="https://i.imgur.com/39cSNHs.png" group-title="Series",Donna TV (480p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/donnatv.it
 #EXTINF:-1 tvg-id="EliveTVBrescia.it@SD" tvg-logo="https://i.imgur.com/gZxjLph.png" group-title="General",Elive TV Brescia (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/elivetvbrescia.it
-#EXTINF:-1 tvg-id="EntellaTV.it@SD" tvg-logo="https://i.imgur.com/pGJcMmB.png" group-title="General",Entella TV (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/entellatv.it
 #EXTINF:-1 tvg-id="EQUtv.it@SD" tvg-logo="https://i.imgur.com/qGwFGQ4.png" group-title="Sports",EQUtv (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/equtv.it
 #EXTINF:-1 tvg-id="EspansioneTV.it@SD" tvg-logo="https://i.imgur.com/NZJi7mm.png" group-title="General",Espansione TV (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/espansionetv.it
 #EXTINF:-1 tvg-id="EsperiaTV.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/81/ESPERIATV18_verde.png" group-title="General",Esperia TV (480p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/esperiatv.it
-#EXTINF:-1 tvg-id="EtnaEspressoChannel.it@SD" tvg-logo="https://i.imgur.com/lSI5QgV.png" group-title="News",Etna Espresso Channel (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/etnaespressochannel.it
-#EXTINF:-1 tvg-id="eTvMarche.it@SD" tvg-logo="https://i.imgur.com/U6OW577.png" group-title="News",eTv Marche (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/etvmarche.it
-#EXTINF:-1 tvg-id="eTvRete7.it@SD" tvg-logo="https://i.imgur.com/xYVI5OC.png" group-title="News",eTv Rete 7 (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/etvrete7.it
 #EXTINF:-1 tvg-id="EuroIndieMusicChartTV.it@SD" tvg-logo="https://i.imgur.com/lF0iofX.png" group-title="Music",Euro Indie Music Chart TV (360p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/euroindiemusiccharttv.it
 #EXTINF:-1 tvg-id="EuroTV.it@SD" tvg-logo="https://i.imgur.com/HFWWzKT.png" group-title="Undefined",Euro TV (Italy) (720p) [Not 24/7]
@@ -143,14 +131,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/gamberorossochannel.it
 https://echo-tv.mehmetbahar196842.workers.dev/world/giallo.it
 #EXTINF:-1 tvg-id="GiornaleRadioTV.it@SD" tvg-logo="https://i.imgur.com/2Y5qiao.png" group-title="News",Giornale Radio TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/giornaleradiotv.it
-#EXTINF:-1 tvg-id="GiovanniPaoloTV.it@SD" tvg-logo="" group-title="Religious",Giovanni Paolo TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/giovannipaolotv.it
 #EXTINF:-1 tvg-id="GOTVCanale163.it@SD" tvg-logo="https://i.imgur.com/11V0QSp.png" group-title="General",GO-TV Canale 163 (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/gotvcanale163.it
-#EXTINF:-1 tvg-id="GoldTV.it@SD" tvg-logo="https://i.imgur.com/Yzc47k9.png" group-title="Entertainment",Gold TV (576p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/goldtv.it
-#EXTINF:-1 tvg-id="GoldTVSat.it@SD" tvg-logo="https://i.imgur.com/gQzNIg5.png" group-title="Entertainment",Gold TV Sat (576p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/goldtvsat.it
 #EXTINF:-1 tvg-id="GRPVERATV.it@SD" tvg-logo="https://i.imgur.com/jasSHXJ.png" group-title="General",GRP VERATV (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/grpveratv.it
 #EXTINF:-1 tvg-id="HGTV.it@SD" tvg-logo="https://i.imgur.com/ejPii8T.png" group-title="Lifestyle",HGTV (Italy) (1080p)
@@ -231,8 +213,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/mediterraniatv.it
 https://echo-tv.mehmetbahar196842.workers.dev/world/medjugorjeitaliatv.it
 #EXTINF:-1 tvg-id="MilanTV.it@SD" tvg-logo="https://i.imgur.com/gAMQfUw.png" group-title="Sports",Milan TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/milantv.it
-#EXTINF:-1 tvg-id="MinformoTV.it@SD" tvg-logo="https://i.imgur.com/9Oq6fLw.png" group-title="News",Minformo TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/minformotv.it
 #EXTINF:-1 tvg-id="MTV.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png" group-title="Entertainment",MTV (Italy)
 https://echo-tv.mehmetbahar196842.workers.dev/world/mtv.it
 #EXTINF:-1 tvg-id="NauticalChannel.it@SD" tvg-logo="https://i.imgur.com/2ByDyzL.png" group-title="Sports",Nautical Channel (720p)
@@ -276,14 +256,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/peertvsudtirol.it
 https://echo-tv.mehmetbahar196842.workers.dev/world/pescaecaccia.it
 #EXTINF:-1 tvg-id="PrimaFree.it@SD" tvg-logo="https://irp.cdn-website.com/184bfd6a/MOBILE/jpg/477.jpg" group-title="General",Prima Free (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/primafree.it
-#EXTINF:-1 tvg-id="PrimaTV.it@SD" tvg-logo="https://i.imgur.com/HE9c8Sk.png" group-title="General",Prima TV (Italy) (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/primatv.it
-#EXTINF:-1 tvg-id="PrimAntennaTV.it@SD" tvg-logo="https://i.imgur.com/4Bx2321.png" group-title="General",PrimAntenna TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/primantennatv.it
 #EXTINF:-1 tvg-id="Primocanale.it@SD" tvg-logo="https://i.imgur.com/eunZ2Sa.png" group-title="Undefined",Primocanale (1080p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/primocanale.it
-#EXTINF:-1 tvg-id="PromovideoTV.it@SD" tvg-logo="https://i.imgur.com/eKpS5Ck.png" group-title="General",Promovideo TV (486p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/promovideotv.it
 #EXTINF:-1 tvg-id="QuartoCanaleFlegreo.it@SD" tvg-logo="https://i.imgur.com/XfNSWp0.png" group-title="General",Quarto Canale Flegreo (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/quartocanaleflegreo.it
 #EXTINF:-1 tvg-id="QVC.it@SD" tvg-logo="https://i.imgur.com/6TWUVrh.png" group-title="Shop",QVC (Italy) (540p)
@@ -300,10 +274,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/radiobrunotv.it
 https://echo-tv.mehmetbahar196842.workers.dev/world/radiocapitaltivu.it
 #EXTINF:-1 tvg-id="RadioIbizaTV.it@SD" tvg-logo="https://i.imgur.com/KfFqYQi.png" group-title="Undefined",Radio Ibiza TV (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/radioibizatv.it
-#EXTINF:-1 tvg-id="RadioIglesias.it@SD" tvg-logo="https://i.imgur.com/2OXQpZM.png" group-title="Undefined",Radio Iglesias (576p) [Geo-blocked]
-https://echo-tv.mehmetbahar196842.workers.dev/world/radioiglesias.it
-#EXTINF:-1 tvg-id="RadioIglesiasSardegna.it@SD" tvg-logo="https://i.imgur.com/KDtVpLl.png" group-title="Undefined",Radio Iglesias Sardegna (576p) [Geo-blocked]
-https://echo-tv.mehmetbahar196842.workers.dev/world/radioiglesiassardegna.it
 #EXTINF:-1 tvg-id="RadioItaliaTV.it@SD" tvg-logo="https://i.imgur.com/XqNhQp6.png" group-title="Music",Radio Italia TV (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/radioitaliatv.it
 #EXTINF:-1 tvg-id="RadioMonteCarloTV.it@SD" tvg-logo="https://i.imgur.com/by9XvWF.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Undefined",Radio Monte Carlo TV
@@ -383,10 +353,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/retebiellatv.it
 https://echo-tv.mehmetbahar196842.workers.dev/world/reteoro.it
 #EXTINF:-1 tvg-id="ReteTVItalia.it@SD" tvg-logo="https://i.imgur.com/BR7QfUF.png" group-title="General",Rete TV Italia (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/retetvitalia.it
-#EXTINF:-1 tvg-id="Retemia.it@SD" tvg-logo="https://i.imgur.com/IbzQpfn.png" group-title="Undefined",Retemia (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/retemia.it
-#EXTINF:-1 tvg-id="Reteveneta.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/it/d/df/Logo_Rete_Veneta.png" group-title="Undefined",Reteveneta (480p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/reteveneta.it
 #EXTINF:-1 tvg-id="RomanticaTV.it@SD" tvg-logo="https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Romantica%20TV.jpeg" group-title="General",Romantica TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/romanticatv.it
 #EXTINF:-1 tvg-id="RossiniTV.it@SD" tvg-logo="https://i.imgur.com/wGKsAk3.png" group-title="General",Rossini TV (720p)
@@ -483,8 +449,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/sportitaliamotori.it
 https://echo-tv.mehmetbahar196842.workers.dev/world/sportitaliasolocalcio.it
 #EXTINF:-1 tvg-id="Stereo5TV.it@SD" tvg-logo="https://i.imgur.com/sCDcYFW.png" group-title="Undefined",Stereo 5 TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/stereo5tv.it
-#EXTINF:-1 tvg-id="SuperJTVTeramo.it@SD" tvg-logo="https://i.imgur.com/H3uItqg.png" group-title="Undefined",Super J TV Teramo (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/superjtvteramo.it
 #EXTINF:-1 tvg-id="SuperSix.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/0a/SuperSix_TV_Logo.png" group-title="General",Super Six (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/supersix.it
 #EXTINF:-1 tvg-id="SuperTV.it@SD" tvg-logo="https://i.imgur.com/hxF3yhw.png" group-title="General;Series",Super TV (Italy) (720p)
@@ -509,10 +473,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/telechiara.it
 https://echo-tv.mehmetbahar196842.workers.dev/world/teleliguriasud.it
 #EXTINF:-1 tvg-id="TeleOne16.it@SD" tvg-logo="" group-title="General",Tele One 16 (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/teleone16.it
-#EXTINF:-1 tvg-id="TelePegasoCatania.it@SD" tvg-logo="https://i.imgur.com/2syaOJz.png" group-title="Undefined",Tele Pegaso Catania (404p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/telepegasocatania.it
-#EXTINF:-1 tvg-id="TeleQuattro.it@SD" tvg-logo="https://telequattro.medianordest.it/wp-content/uploads/2020/10/T4Logo120.png" group-title="Undefined",Tele Quattro (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/telequattro.it
 #EXTINF:-1 tvg-id="TeleRadioSciacca.it@SD" tvg-logo="https://i.imgur.com/uyNOVUW.png" group-title="Undefined",Tele Radio Sciacca (240p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/teleradiosciacca.it
 #EXTINF:-1 tvg-id="Teleacras.it@SD" tvg-logo="https://i.imgur.com/c3Kw2XT.png" group-title="General",Teleacras (576p)
@@ -551,8 +511,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/telemolise.it
 https://echo-tv.mehmetbahar196842.workers.dev/world/telemontecarlo.it
 #EXTINF:-1 tvg-id="teleMonteneve.it@SD" tvg-logo="https://i.imgur.com/UAtEkvI.png" group-title="Undefined",teleMonteneve (480p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/telemonteneve.it
-#EXTINF:-1 tvg-id="Telenord.it@SD" tvg-logo="https://telenord.it/assets/images/logo.png" group-title="Undefined",Telenord (Italy) (576p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/telenord.it
 #EXTINF:-1 tvg-id="Telenova.it@SD" tvg-logo="https://i.imgur.com/lo9OiWg.png" group-title="Undefined",Telenova (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/telenova.it
 #EXTINF:-1 tvg-id="Telepace1.it@SD" tvg-logo="https://i.imgur.com/TpdsPWG.png" group-title="Religious",Telepace 1 (1080p)
@@ -565,8 +523,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/telepace3.it
 https://echo-tv.mehmetbahar196842.workers.dev/world/telepace4.it
 #EXTINF:-1 tvg-id="TelepaceTrento.it@SD" tvg-logo="https://tvtvtv.ru/icons/telepace_trento.png" group-title="Religious",Telepace Trento (540p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/telepacetrento.it
-#EXTINF:-1 tvg-id="Telepavia.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/66/LOGO_telePAVIA.png" group-title="Undefined",Telepavia (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/telepavia.it
 #EXTINF:-1 tvg-id="TeleRama.it@SD" tvg-logo="https://i.imgur.com/0YTYXB9.png" group-title="General",TeleRama (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/telerama.it
 #EXTINF:-1 tvg-id="Teleromagna.it@SD" tvg-logo="https://i.imgur.com/GGPtHX3.png" group-title="General",Teleromagna (480p)
@@ -583,8 +539,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/teletricolore.it
 https://echo-tv.mehmetbahar196842.workers.dev/world/teletusciasabina2000.it
 #EXTINF:-1 tvg-id="Televallo.it@SD" tvg-logo="https://i.imgur.com/SfGVu6a.png" group-title="General",Televallo (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/televallo.it
-#EXTINF:-1 tvg-id="TeleVenezia.it@SD" tvg-logo="https://i.imgur.com/RG4o4Ni.png" group-title="Undefined",TeleVenezia (576p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/televenezia.it
 #EXTINF:-1 tvg-id="TGCom24.it@SD" tvg-logo="https://i.imgur.com/fPmvbGH.png" group-title="News",TGCom24 (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/tgcom24.it
 #EXTINF:-1 tvg-id="TLTMolise.it@SD" tvg-logo="https://i.imgur.com/4G8fqtn.png" group-title="General",TLT Molise (1080p)
@@ -595,8 +549,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/topcrime.it
 https://echo-tv.mehmetbahar196842.workers.dev/world/trsport.it
 #EXTINF:-1 tvg-id="TrentinoTV.it@SD" tvg-logo="https://i.imgur.com/Xcw3TRB.png" group-title="Undefined",Trentino TV (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/trentinotv.it
-#EXTINF:-1 tvg-id="TSNTeleSondrioNews.it@SD" tvg-logo="https://i.imgur.com/eE37h7Q.png" group-title="News",TSN TeleSondrio News (480p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/tsntelesondrionews.it
 #EXTINF:-1 tvg-id="TV7Benevento.it@SD" tvg-logo="https://i.imgur.com/VBhVaKB.png" group-title="Undefined",TV7 Benevento (288p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/tv7benevento.it
 #EXTINF:-1 tvg-id="TV7Triveneta.it@SD" tvg-logo="https://i.imgur.com/ndFoo4V.png" group-title="Undefined",TV7 Triveneta (562p)
@@ -615,12 +567,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/tvprato.it
 https://echo-tv.mehmetbahar196842.workers.dev/world/tvquimodena.it
 #EXTINF:-1 tvg-id="TVSei.it@SD" tvg-logo="https://i.imgur.com/H8fklOG.png" group-title="Undefined",TV Sei (576p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/tvsei.it
-#EXTINF:-1 tvg-id="TVYesItalia.it@SD" tvg-logo="https://i.imgur.com/3CDxatu.png" group-title="Undefined",TV Yes Italia (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/tvyesitalia.it
 #EXTINF:-1 tvg-id="TVAVicenza.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/it/thumb/0/0f/TVA_Vicenza_-_Logo_2018.svg/512px-TVA_Vicenza_-_Logo_2018.svg.png" group-title="Undefined",TVA Vicenza (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/tvavicenza.it
-#EXTINF:-1 tvg-id="TVL.it@SD" tvg-logo="https://i.imgur.com/2wkSHNI.png" group-title="Undefined",TVL (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/tvl.it
 #EXTINF:-1 tvg-id="TVRS.it@SD" tvg-logo="https://i.imgur.com/6bxtL6D.png" group-title="Undefined",TVRS (576p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/tvrs.it
 #EXTINF:-1 tvg-id="Twentyseven.it@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Twentyseven_logo.svg/960px-Twentyseven_logo.svg.png" http-user-agent="HbbTV/1.6.1" group-title="Movies;Series",Twentyseven HD (1080p) [Geo-blocked]
@@ -632,14 +580,10 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/umbriatv.it
 https://echo-tv.mehmetbahar196842.workers.dev/world/uninettunouniversitytv.it
 #EXTINF:-1 tvg-id="Value24TV.it@SD" tvg-logo="https://i.imgur.com/FdEyI96.png" group-title="General",Value 24 TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/value24tv.it
-#EXTINF:-1 tvg-id="VeraTV.it@SD" tvg-logo="https://i.imgur.com/7o1bq3p.png" group-title="Undefined",Vera TV (1080p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/veratv.it
 #EXTINF:-1 tvg-id="VideoMediterraneo.it@SD" tvg-logo="" group-title="General",Video Mediterraneo (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/videomediterraneo.it
 #EXTINF:-1 tvg-id="VideoRola.it@SD" tvg-logo="https://i.imgur.com/9w54eVy.png" group-title="Music",Video Rola (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/videorola.it
-#EXTINF:-1 tvg-id="VideolinaSardegna.it@SD" tvg-logo="https://i.imgur.com/nQwXaef.png" group-title="Undefined",Videolina Sardegna (404p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/videolinasardegna.it
 #EXTINF:-1 tvg-id="VisualRadio.it@SD" tvg-logo="https://i.imgur.com/ah14ah0.png" group-title="Undefined",Visual Radio (576p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/visualradio.it
 #EXTINF:-1 tvg-id="WeddingTV.it@SD" tvg-logo="https://i.imgur.com/dFCrfbk.png" group-title="Culture",Wedding TV

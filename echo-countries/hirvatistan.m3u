@@ -1,6 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="BravoKidsTV.hr@SD" tvg-logo="https://i.imgur.com/JcJ6fQ9.png" group-title="Kids",Bravo! Kids TV
-https://echo-tv.mehmetbahar196842.workers.dev/world/bravokidstv.hr
 #EXTINF:-1 tvg-id="CMCTV.hr@SD" tvg-logo="https://i.imgur.com/FCb7Ag2.png" group-title="Music",CMC TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/cmctv.hr
 #EXTINF:-1 tvg-id="DiadoraTV.hr@SD" tvg-logo="https://i.imgur.com/qZzsASl.png" group-title="General",Diadora TV (720p)
@@ -14,8 +12,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/hrt2.hr
 #EXTINF:-1 tvg-id="HRT3.hr@SD" tvg-logo="https://i.imgur.com/4OrOJRx.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/81.0.4044.138 Safari/537.36" group-title="Culture;Documentary",HRT 3 (720p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/81.0.4044.138 Safari/537.36
 https://echo-tv.mehmetbahar196842.workers.dev/world/hrt3.hr
-#EXTINF:-1 tvg-id="HRT4.hr@HD" tvg-logo="https://i.imgur.com/VcNrY0m.png" group-title="News",HRT 4 HD (720p) [Geo-blocked]
-https://echo-tv.mehmetbahar196842.workers.dev/world/hrt4.hr
 #EXTINF:-1 tvg-id="KlapeiTambureTV.hr@SD" tvg-logo="https://i.imgur.com/sKj3dgc.png" group-title="Music",Klape i Tambure TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/klapeitamburetv.hr
 #EXTINF:-1 tvg-id="Klasik.hr@SD" tvg-logo="https://i.imgur.com/C90BYlb.png" group-title="Movies",Klasik (576p) [Not 24/7]
@@ -48,5 +44,3 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/trendtv.hr
 https://echo-tv.mehmetbahar196842.workers.dev/world/tvjadran.hr
 #EXTINF:-1 tvg-id="TVNova.hr@SD" tvg-logo="https://i.imgur.com/gFjJ7YB.png" group-title="Entertainment",TV Nova (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/tvnova.hr
-#EXTINF:-1 tvg-id="TVZapad.hr@SD" tvg-logo="https://i.imgur.com/cgCeX12.png" group-title="General",TV Zapad (1080p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/tvzapad.hr

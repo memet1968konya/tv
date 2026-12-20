@@ -33,10 +33,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/channel9.au
 https://echo-tv.mehmetbahar196842.workers.dev/world/channel44.au
 #EXTINF:-1 tvg-id="CricketGold.au@SD" tvg-logo="https://resources.cricket-australia.pulselive.com/cricket-australia/photo/2025/07/25/836eddae-4329-4542-ad17-dcd37e9d951a/Cricket-Gold-1920x1080_noBG.png" group-title="Sports",Cricket Gold (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/cricketgold.au
-#EXTINF:-1 tvg-id="CTBPerth.au@SD" tvg-logo="https://i.imgur.com/VB8gtCy.jpeg" group-title="General",CTB Perth (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/ctbperth.au
-#EXTINF:-1 tvg-id="CTBPerthMoviesChannel.au@SD" tvg-logo="https://i.imgur.com/VB8gtCy.jpeg" group-title="Movies",CTB Perth Movies Channel (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/ctbperthmovieschannel.au
 #EXTINF:-1 tvg-id="DGRadio.au@HD" tvg-logo="https://cdn.dg.church/media/objects/tile-dgradio.jpg" group-title="Music;Religious",DG:Radio (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/dgradio.au
 #EXTINF:-1 tvg-id="DGTV.au@HD" tvg-logo="https://dg.church/tile-dgtv.jpg" group-title="Religious",DG:TV (1080p)

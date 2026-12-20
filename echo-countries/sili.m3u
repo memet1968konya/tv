@@ -19,8 +19,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/24horas.cl
 https://echo-tv.mehmetbahar196842.workers.dev/world/adatv.cl
 #EXTINF:-1 tvg-id="ADNTV.cl@SD" tvg-logo="https://i.imgur.com/AVfTwNw.png" group-title="News",ADN TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/adntv.cl
-#EXTINF:-1 tvg-id="AERadioTV.cl@SD" tvg-logo="https://i.imgur.com/425dj2i.jpeg" group-title="Music",AE Radio TV (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/aeradiotv.cl
 #EXTINF:-1 tvg-id="AgriculturaTV.cl@SD" tvg-logo="https://i.imgur.com/sxrYc3Q.png" group-title="Outdoor",Agricultura TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/agriculturatv.cl
 #EXTINF:-1 tvg-id="AlternativaTV.cl@SD" tvg-logo="https://i.imgur.com/KCrSbgv.png" group-title="Undefined",Alternativa TV (720p)
@@ -33,10 +31,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/antofagastatv.cl
 https://echo-tv.mehmetbahar196842.workers.dev/world/aricatv.cl
 #EXTINF:-1 tvg-id="AtacamaNoticias.cl@SD" tvg-logo="https://i.imgur.com/Avx4Ecf.png" group-title="News",Atacama Noticias (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/atacamanoticias.cl
-#EXTINF:-1 tvg-id="AtacamaTV.cl@SD" tvg-logo="https://i.postimg.cc/rwS082hL/atacama-tv.png" group-title="Undefined",Atacama TV
-https://echo-tv.mehmetbahar196842.workers.dev/world/atacamatv.cl
-#EXTINF:-1 tvg-id="AysenTV.cl@SD" tvg-logo="https://i.imgur.com/DmdBf9S.png" group-title="General",Aysen TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/aysentv.cl
 #EXTINF:-1 tvg-id="BioBioTV.cl@SD" tvg-logo="https://i.imgur.com/lhglEUP.png" group-title="General",Bio Bio TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/biobiotv.cl
 #EXTINF:-1 tvg-id="BuinSomosTodos.cl@SD" tvg-logo="https://i.imgur.com/zzeBtux.png" group-title="Undefined",Buin Somos Todos (720p) [Not 24/7]
@@ -253,8 +247,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/radioedelweiss.cl
 https://echo-tv.mehmetbahar196842.workers.dev/world/radioelsembrador.cl
 #EXTINF:-1 tvg-id="RadioFantasiaTV.cl@SD" tvg-logo="https://cdn.m3u.cl/logo/389_Radio_Fantasia_TV.png" group-title="General",Radio Fantasia TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/radiofantasiatv.cl
-#EXTINF:-1 tvg-id="RadioFrecuenciaUno.cl@SD" tvg-logo="https://cdn.m3u.cl/logo/1646_Radio_Frecuencia_Uno.png" group-title="General",Radio Frecuencia Uno (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/radiofrecuenciauno.cl
 #EXTINF:-1 tvg-id="RadioLaSerenaTV.cl@SD" tvg-logo="https://i.imgur.com/65ftM3v.png" group-title="Music",Radio La Serena TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/radiolaserenatv.cl
 #EXTINF:-1 tvg-id="RadioNuble.cl@SD" tvg-logo="https://cdn.m3u.cl/logo/870_Radio_Nuble.png" group-title="General",Radio Nuble (720p)
@@ -285,8 +277,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/radiovidacurico.cl
 https://echo-tv.mehmetbahar196842.workers.dev/world/radiozona903.cl
 #EXTINF:-1 tvg-id="RetromusicaTelevision.cl@SD" tvg-logo="https://cdn.m3u.cl/logo/1765_Retromusica_Television.png" group-title="Music",Retromusica Television (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/retromusicatelevision.cl
-#EXTINF:-1 tvg-id="RewindTV.cl@SD" tvg-logo="https://i.imgur.com/OG0RC2e.png" group-title="Music",Rewind TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/rewindtv.cl
 #EXTINF:-1 tvg-id="RialTV.cl@SD" tvg-logo="https://i.imgur.com/zcwQyPI.png" group-title="General",Rial TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/rialtv.cl
 #EXTINF:-1 tvg-id="RitoqueTV.cl@SD" tvg-logo="https://i.imgur.com/nTVJcFA.png" group-title="Music",Ritoque TV (720p)
@@ -339,8 +329,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/tendenciasprime.cl
 https://echo-tv.mehmetbahar196842.workers.dev/world/tevex.cl
 #EXTINF:-1 tvg-id="ThemaTelevision.cl@SD" tvg-logo="https://www.thematelevision.cl/wp-content/uploads/2019/08/fffffffff.png" group-title="Undefined",Thema Television (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/thematelevision.cl
-#EXTINF:-1 tvg-id="TNE.cl@SD" tvg-logo="https://i.imgur.com/8QbvXva.png" group-title="Religious",TNE (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/tne.cl
 #EXTINF:-1 tvg-id="TNTSports.cl@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/TNT_Sports_2021_logo.svg/960px-TNT_Sports_2021_logo.svg.png" group-title="Sports",TNT Sports (480p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/tntsports.cl
 #EXTINF:-1 tvg-id="TNTSportsPremium.cl@ArgentinaHD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/TNT_Sports_Premium_%28Argentina%29.png/960px-TNT_Sports_Premium_%28Argentina%29.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Sports",TNT Sports Premium ArgentinaHD (1080p)
@@ -380,8 +368,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/uloslagostv.cl
 https://echo-tv.mehmetbahar196842.workers.dev/world/uatv.cl
 #EXTINF:-1 tvg-id="UCVTV.cl@SD" tvg-logo="https://i.postimg.cc/jjGpZf4T/UCV-Logo.png" group-title="Culture",UCV TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/ucvtv.cl
-#EXTINF:-1 tvg-id="UMAGTV.cl@SD" tvg-logo="https://i.imgur.com/biXepTU.png" group-title="Education",UMAGTV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/umagtv.cl
 #EXTINF:-1 tvg-id="UniregionTV.cl@SD" tvg-logo="https://i.imgur.com/VEO6aos.png" group-title="General",Uniregion TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/uniregiontv.cl
 #EXTINF:-1 tvg-id="UTalcaTV.cl@SD" tvg-logo="https://i.imgur.com/2AK61FQ.png" group-title="Education",UTalca TV (1080p)

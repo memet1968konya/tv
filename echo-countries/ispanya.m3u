@@ -118,8 +118,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/canal4tenerife.es
 https://echo-tv.mehmetbahar196842.workers.dev/world/canal7televalencia.es
 #EXTINF:-1 tvg-id="Canal10Emporda.es@SD" tvg-logo="https://i.imgur.com/ojQ6wzX.png" group-title="General",Canal 10 Emporda (360p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/canal10emporda.es
-#EXTINF:-1 tvg-id="Canal25TVBarbastro.es@SD" tvg-logo="https://i.imgur.com/p6YA5k0.png" group-title="General",Canal 25 TV Barbastro (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/canal25tvbarbastro.es
 #EXTINF:-1 tvg-id="Canal33Madrid.es@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Logo_Canal_33_Madrid_2025.jpg/960px-Logo_Canal_33_Madrid_2025.jpg" group-title="General",Canal 33 Madrid (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/canal33madrid.es
 #EXTINF:-1 tvg-id="Canal45Andujar.es@SD" tvg-logo="https://i.imgur.com/yEfSnGt.png" group-title="General",Canal 45 Andujar (576p)
@@ -163,8 +161,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/canaltaronjaosonaimoianes.es
 https://echo-tv.mehmetbahar196842.workers.dev/world/canalterrassa.es
 #EXTINF:-1 tvg-id="CanalCostaHuelva.es@SD" tvg-logo="https://i.imgur.com/ap4FmYb.png" group-title="General",CanalCosta Huelva (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/canalcostahuelva.es
-#EXTINF:-1 tvg-id="CancioneroTV.es@SD" tvg-logo="https://i.imgur.com/tbboALa.png" group-title="Undefined",Cancionero TV (360p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/cancionerotv.es
 #EXTINF:-1 tvg-id="CetelmonTV.es@SD" tvg-logo="https://i.imgur.com/GGn7itj.png" group-title="Religious",Cetelmon TV (404p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/cetelmontv.es
 #EXTINF:-1 tvg-id="CineFriki.es@SD" tvg-logo="https://i.imgur.com/b3Ospym.png" group-title="Movies",Cine Friki (1080p)
@@ -189,8 +185,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/congresodelosdiputados3.es
 https://echo-tv.mehmetbahar196842.workers.dev/world/congresodelosdiputados4.es
 #EXTINF:-1 tvg-id="CongresodelosDiputados5.es@SD" tvg-logo="https://i.imgur.com/2LAzcH8.jpg" group-title="Legislative",Congreso de los Diputados 5 (360p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/congresodelosdiputados5.es
-#EXTINF:-1 tvg-id="CortsValencianes.es@SD" tvg-logo="https://i.imgur.com/bVkRBg5.png" group-title="Legislative",Corts Valencianes (480p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/cortsvalencianes.es
 #EXTINF:-1 tvg-id="CostaNoroesteTVSanlucardeBarrameda.es@SD" tvg-logo="https://i.imgur.com/iM9AN6Z.png" group-title="General",Costa Noroeste TV Sanlucar de Barrameda (1080p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/costanoroestetvsanlucardebarrameda.es
 #EXTINF:-1 tvg-id="CrimenHistoria.es@SD" tvg-logo="https://images.pluto.tv/channels/64ddcbb14c5ed80008fad416/colorLogoPNG.png" group-title="Documentary",Crimen & Historia (720p)
@@ -261,8 +255,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/goienaeus.es
 https://echo-tv.mehmetbahar196842.workers.dev/world/goierriirratitelebista.es
 #EXTINF:-1 tvg-id="GuadaTV.es@SD" tvg-logo="https://i.imgur.com/YaDNsYN.png" group-title="General",Guada TV (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/guadatv.es
-#EXTINF:-1 tvg-id="HamaikaTelebista.es@SD" tvg-logo="https://i.imgur.com/HR3G3Ie.png" group-title="Culture",Hamaika Telebista (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/hamaikatelebista.es
 #EXTINF:-1 tvg-id="Historia.es@SD" tvg-logo="https://i.imgur.com/VUy8xIG.png" group-title="Entertainment",Historia (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/historia.es
 #EXTINF:-1 tvg-id="HistoriaYVida.es@SD" tvg-logo="https://i.imgur.com/56ZtCA1.png" group-title="Documentary",Historia Y Vida (720p)
@@ -298,8 +290,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/liratv.es
 #EXTINF:-1 tvg-id="LleidaTelevisio.es@SD" tvg-logo="https://i.imgur.com/xWY2568.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160" group-title="General",Lleida Televisio (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
 https://echo-tv.mehmetbahar196842.workers.dev/world/lleidatelevisio.es
-#EXTINF:-1 tvg-id="LogosTV.es@SD" tvg-logo="https://i.imgur.com/Kr3U3Ub.png" group-title="Religious",Logos TV (Spain) (1080p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/logostv.es
 #EXTINF:-1 tvg-id="LogosTVKids.es@SD" tvg-logo="https://i.imgur.com/Kr3U3Ub.png" group-title="Kids;Religious",Logos TV Kids (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/logostvkids.es
 #EXTINF:-1 tvg-id="LoveThePlanet.es@EN" tvg-logo="https://i.imgur.com/RBcD49X.png" group-title="Documentary",Love The Planet (1080p)
@@ -437,9 +427,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/tele7bizkaia.es
 https://echo-tv.mehmetbahar196842.workers.dev/world/teleelx.es
 #EXTINF:-1 tvg-id="TeleSafor.es@SD" tvg-logo="https://i.imgur.com/EowJfr0.png" group-title="General",Tele Safor (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/telesafor.es
-#EXTINF:-1 tvg-id="TeleBilbao.es@SD" tvg-logo="https://i.imgur.com/x2HmBq1.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160" group-title="General",TeleBilbao (384p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
-https://echo-tv.mehmetbahar196842.workers.dev/world/telebilbao.es
 #EXTINF:-1 tvg-id="Teledeporte.es@SD" tvg-logo="https://i.ibb.co/0jxLdjnY/TDP.png" group-title="Sports",Teledeporte (720p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/world/teledeporte.es
 #EXTINF:-1 tvg-id="Teleganes.es@SD" tvg-logo="https://i.imgur.com/BXyplMX.png" group-title="General",Teleganes (720p)
@@ -454,8 +441,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/telemino.es
 https://echo-tv.mehmetbahar196842.workers.dev/world/telemotril.es
 #EXTINF:-1 tvg-id="Teleonuba.es@SD" tvg-logo="https://i.imgur.com/cHMfmO7.png" group-title="General",Teleonuba (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/teleonuba.es
-#EXTINF:-1 tvg-id="TeleRibera.es@SD" tvg-logo="https://pbs.twimg.com/profile_images/780539549239902208/g2MfVVuY_400x400.jpg" group-title="General",TeleRibera (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/teleribera.es
 #EXTINF:-1 tvg-id="TeleVigo.es@SD" tvg-logo="https://i.imgur.com/4iVmlFa.png" http-referrer="http://www.televigo.com" group-title="General",TeleVigo (1080p) [Not 24/7]
 #EXTVLCOPT:http-referrer=http://www.televigo.com
 https://echo-tv.mehmetbahar196842.workers.dev/world/televigo.es
@@ -522,14 +507,10 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/tvgmiraradiogalega.es
 https://echo-tv.mehmetbahar196842.workers.dev/world/tvgmocinos.es
 #EXTINF:-1 tvg-id="TVGPequerrechos.es@SD" tvg-logo="https://i.imgur.com/rS9i9RL.png" group-title="Kids",TVG Pequerrechos
 https://echo-tv.mehmetbahar196842.workers.dev/world/tvgpequerrechos.es
-#EXTINF:-1 tvg-id="TVMCordoba.es@SD" tvg-logo="https://i.imgur.com/jN5k8Ob.png" group-title="General",TVM Cordoba (1080p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/tvmcordoba.es
 #EXTINF:-1 tvg-id="TVOJesus.es@SD" tvg-logo="https://tvomix.com/Logos/Tvojesus.png" group-title="Religious",TVO Jesus (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/tvojesus.es
 #EXTINF:-1 tvg-id="TVOMIX.es@HD" tvg-logo="https://ugc.production.linktr.ee/7ef61237-c46d-456b-afe3-a42ef49a979e_Mejorado2.png" group-title="Music",TVOMIX (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/tvomix.es
-#EXTINF:-1 tvg-id="TVRLaRioja.es@SD" tvg-logo="https://i.ibb.co/nRq3YfT/Logo-Rioja-Televisi-n-S-A.png" group-title="General",TVR La Rioja (360p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/tvrlarioja.es
 #EXTINF:-1 tvg-id="TVReus.es@SD" tvg-logo="https://i.imgur.com/Ee0C8UH.jpg" group-title="General",TVReus (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/tvreus.es
 #EXTINF:-1 tvg-id="UneVinalopo.es@SD" tvg-logo="https://i.imgur.com/WpGR7RQ.png" group-title="General",Une Vinalopo (576p) [Not 24/7]

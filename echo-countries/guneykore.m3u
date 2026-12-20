@@ -61,14 +61,10 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/hlatdtv.kr
 https://echo-tv.mehmetbahar196842.workers.dev/world/hlawdtv.kr
 #EXTINF:-1 tvg-id="HLCGDTV.kr@SD" tvg-logo="https://i.imgur.com/ABdmZMc.png" group-title="General",HLCG-DTV
 https://echo-tv.mehmetbahar196842.workers.dev/world/hlcgdtv.kr
-#EXTINF:-1 tvg-id="HLCNDTV.kr@SD" tvg-logo="https://i.imgur.com/wmGJgYh.png" group-title="General",HLCN-DTV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/hlcndtv.kr
 #EXTINF:-1 tvg-id="HLCQDTV.kr@SD" tvg-logo="https://i.imgur.com/HCbvAiM.png" group-title="General",HLCQ-DTV (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/hlcqdtv.kr
 #EXTINF:-1 tvg-id="HLCTDTV.kr@SD" tvg-logo="https://i.imgur.com/LlYQR8m.png" group-title="General",HLCT-DTV (480p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/hlctdtv.kr
-#EXTINF:-1 tvg-id="HLCXDTV.kr@SD" tvg-logo="https://i.imgur.com/3C57SwN.png" group-title="General",HLCX-DTV (450p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/hlcxdtv.kr
 #EXTINF:-1 tvg-id="HLDEDTV.kr@SD" tvg-logo="https://i.imgur.com/jknoVmp.png" group-title="General",HLDE-DTV (540p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/hldedtv.kr
 #EXTINF:-1 tvg-id="HLDGDTV.kr@SD" tvg-logo="https://i.imgur.com/gaBq1Lz.png" group-title="General",HLDG-DTV (1080p) [Not 24/7]
@@ -83,8 +79,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/hldqdtv.kr
 https://echo-tv.mehmetbahar196842.workers.dev/world/hldrdtv.kr
 #EXTINF:-1 tvg-id="HLKJDTV.kr@SD" tvg-logo="https://i.imgur.com/iAz0Psw.png" group-title="General",HLKJ-DTV
 https://echo-tv.mehmetbahar196842.workers.dev/world/hlkjdtv.kr
-#EXTINF:-1 tvg-id="HLKUDTV.kr@SD" tvg-logo="https://i.imgur.com/jiFOYi5.png" group-title="General",HLKU-DTV (360p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/hlkudtv.kr
 #EXTINF:-1 tvg-id="HLQSDTV.kr@SD" tvg-logo="https://i.imgur.com/oWB3ApR.png" group-title="General",HLQS-DTV (540p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/hlqsdtv.kr
 #EXTINF:-1 tvg-id="HomeShopping.kr@SD" tvg-logo="https://i.imgur.com/IcexRXG.png" group-title="Shop",Home & Shopping (720p)
@@ -93,10 +87,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/homeshopping.kr
 https://echo-tv.mehmetbahar196842.workers.dev/world/hyundaihomeshopping.kr
 #EXTINF:-1 tvg-id="HyundaiHomeShoppingPlusShop.kr@SD" tvg-logo="https://i.imgur.com/DoNOuZE.png" group-title="Shop",Hyundai Home Shopping + Shop (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/hyundaihomeshoppingplusshop.kr
-#EXTINF:-1 tvg-id="KShopping.kr@SD" tvg-logo="https://i.imgur.com/Tmb3xK8.png" group-title="Shop",K Shopping (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/kshopping.kr
-#EXTINF:-1 tvg-id="KBSWorld.kr@SD" tvg-logo="https://i.imgur.com/7DqgELX.png" group-title="General",KBS World (576p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/kbsworld.kr
 #EXTINF:-1 tvg-id="KCTV.kr@SD" tvg-logo="https://i.imgur.com/IHkZpaI.png" group-title="General",KCTV (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/kctv.kr
 #EXTINF:-1 tvg-id="KTV.kr@SD" tvg-logo="https://i.ibb.co/WkrLDJW/Screenshot-20230714-135036-removebg-preview.png" group-title="Legislative;News",KTV (South Korea) (1080p)
@@ -107,14 +97,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/lottehomeshopping.kr
 https://echo-tv.mehmetbahar196842.workers.dev/world/lotteonetv.kr
 #EXTINF:-1 tvg-id="MBCDrama.kr@SD" tvg-logo="https://i.imgur.com/Q20rqnX.png" group-title="Entertainment",MBC Drama (South Korea) (480p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/world/mbcdrama.kr
-#EXTINF:-1 tvg-id="MBCGyeongnamTV.kr@SD" tvg-logo="https://i.imgur.com/Ronb1JP.png" group-title="General",MBC Gyeongnam TV (1080p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/mbcgyeongnamtv.kr
 #EXTINF:-1 tvg-id="MBCNet.kr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/MBCNET_%EB%A1%9C%EA%B3%A0.svg/960px-MBCNET_%EB%A1%9C%EA%B3%A0.svg.png" group-title="Undefined",MBC Net (480p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/world/mbcnet.kr
-#EXTINF:-1 tvg-id="MTN.kr@SD" tvg-logo="https://i.imgur.com/MS0lqoG.png" group-title="Undefined",MTN (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/mtn.kr
-#EXTINF:-1 tvg-id="NationalAssemblyTV.kr@SD" tvg-logo="https://i.imgur.com/UKdB8vD.png" group-title="Legislative",National Assembly TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/nationalassemblytv.kr
 #EXTINF:-1 tvg-id="NBS.kr@SD" tvg-logo="https://i.imgur.com/pOSroOE.png" group-title="Education",NBS (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/nbs.kr
 #EXTINF:-1 tvg-id="NHTV.kr@SD" tvg-logo="https://i.imgur.com/DfECkgB.png" group-title="Entertainment",NHTV (720p)

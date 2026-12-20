@@ -15,10 +15,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/de/alexberlin
 https://echo-tv.mehmetbahar196842.workers.dev/de/allehassenchris
 #EXTINF:-1 tvg-id="AllgauTV.de@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Allg%C3%A4u_TV_Logo_%282021%29.svg/960px-Allg%C3%A4u_TV_Logo_%282021%29.svg.png" group-title="General",Allgau TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/de/allgautv
-#EXTINF:-1 tvg-id="AltenburgTV.de@SD" tvg-logo="https://i.imgur.com/3JriZGR.png" group-title="General",Altenburg TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/de/altenburgtv
-#EXTINF:-1 tvg-id="ANIMALKINGDOM.de@SD" tvg-logo="" group-title="Outdoor",ANIMAL KINGDOM (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/de/animalkingdom
 #EXTINF:-1 tvg-id="AnixePlus.de@SD" tvg-logo="https://i.imgur.com/hvGJ2oa.png" group-title="Entertainment",Anixe + (360p)
 https://echo-tv.mehmetbahar196842.workers.dev/de/anixeplus
 #EXTINF:-1 tvg-id="AnixeHDSerie.de@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Anixe_HD.svg/960px-Anixe_HD.svg.png" group-title="Entertainment",Anixe HD Serie (360p)
@@ -45,8 +41,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/de/axnblack
 #EXTINF:-1 tvg-id="AXNWhite.de@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/68/AXN_White_logo_%282015%29.svg" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Series",AXN White (Germany)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://echo-tv.mehmetbahar196842.workers.dev/de/axnwhite
-#EXTINF:-1 tvg-id="BadenTV.de@SD" tvg-logo="https://i.imgur.com/L6vE9Bz.png" group-title="General",Baden TV (1080p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/de/badentv
 #EXTINF:-1 tvg-id="BBCTravel.us@Germany" tvg-logo="https://i.imgur.com/QiuYWs9.png" group-title="Lifestyle",BBC Travel
 https://echo-tv.mehmetbahar196842.workers.dev/de/bbctravel.us
 #EXTINF:-1 tvg-id="Becker.de@DACH" tvg-logo="https://images.pluto.tv/channels/630348a54c48ce00077eb6c7/colorLogoPNG.png" group-title="Comedy",Becker (Germany)
@@ -123,8 +117,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/de/ewtn
 https://echo-tv.mehmetbahar196842.workers.dev/de/fifaplus.uk
 #EXTINF:-1 tvg-id="Filstalwelle.de@SD" tvg-logo="https://i.imgur.com/19iKLvf.png" group-title="General",Filstalwelle (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/de/filstalwelle
-#EXTINF:-1 tvg-id="FinestTV.de@SD" tvg-logo="https://i.imgur.com/1uoP10V.png" group-title="Music",Finest TV (288p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/de/finesttv
 #EXTINF:-1 tvg-id="FolxMusicTelevision.de@SD" tvg-logo="https://i.imgur.com/ze04puX.png" group-title="Music",Folx Music Television
 https://echo-tv.mehmetbahar196842.workers.dev/de/folxmusictelevision
 #EXTINF:-1 tvg-id="FrankenFernsehen.de@SD" tvg-logo="https://i.imgur.com/3pGGLLD.png" group-title="General",Franken Fernsehen (1080p) [Not 24/7]
@@ -133,8 +125,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/de/frankenfernsehen
 https://echo-tv.mehmetbahar196842.workers.dev/de/germanyshore
 #EXTINF:-1 tvg-id="GrjngoWesternMovies.de@SD" tvg-logo="https://i.imgur.com/wFqhK3p.png" group-title="Movies",Grjngo Western Movies (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/de/grjngowesternmovies
-#EXTINF:-1 tvg-id="Hamburg1.de@SD" tvg-logo="https://i.imgur.com/df3yY8W.png" group-title="Undefined",Hamburg 1 (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/de/hamburg1
 #EXTINF:-1 tvg-id="Handystar.de@SD" tvg-logo="https://i.imgur.com/oMIygVf.png" group-title="Shop",Handystar (404p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/de/handystar
 #EXTINF:-1 tvg-id="HGTV.de@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/HGTV_logo.svg/960px-HGTV_logo.svg.png" group-title="Lifestyle",HGTV (Germany)
@@ -161,8 +151,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/de/juwelo
 https://echo-tv.mehmetbahar196842.workers.dev/de/kabeleins
 #EXTINF:-1 tvg-id="kabeleinsDoku.de@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Kabel_eins_Doku_Logo_2016.svg/960px-Kabel_eins_Doku_Logo_2016.svg.png" group-title="Documentary",kabel eins Doku (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/de/kabeleinsdoku
-#EXTINF:-1 tvg-id="Kanal12SprembergTV.de@SD" tvg-logo="https://i.ibb.co/1LzJz7Y/Channels4-profile-7.jpg" group-title="General",Kanal12 Spremberg TV (404p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/de/kanal12sprembergtv
 #EXTINF:-1 tvg-id="KaufBeiTV.de@SD" tvg-logo="https://i.imgur.com/CVJWiM0.png" group-title="Shop",KaufBei TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/de/kaufbeitv
 #EXTINF:-1 tvg-id="KiKA.de@SD" tvg-logo="https://i.imgur.com/vZdNp5S.png" group-title="Kids",KiKA (1080p) [Not 24/7]
@@ -241,8 +229,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/de/nordtv24
 https://echo-tv.mehmetbahar196842.workers.dev/de/nrwision
 #EXTINF:-1 tvg-id="OberpfalzTV.de@SD" tvg-logo="https://i.imgur.com/ISI5KDd.png" group-title="General",Oberpfalz TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/de/oberpfalztv
-#EXTINF:-1 tvg-id="OFTVOffenbach.de@SD" tvg-logo="https://i.imgur.com/WAcxCJr.png" group-title="General",OF-TV Offenbach (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/de/oftvoffenbach
 #EXTINF:-1 tvg-id="OK4.de@SD" tvg-logo="https://i.imgur.com/cUlMOlt.png" group-title="General",OK4 (720p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/de/ok4
 #EXTINF:-1 tvg-id="OK54.de@SD" tvg-logo="https://ok54.de/wp-content/uploads/2013/04/ok54_logo_schwarz.png" group-title="General",OK54 (720p) [Geo-blocked]
@@ -253,8 +239,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/de/okdessau
 https://echo-tv.mehmetbahar196842.workers.dev/de/okflensburg
 #EXTINF:-1 tvg-id="OKKaiserslautern.de@SD" tvg-logo="https://i.imgur.com/MRrETTh.png" group-title="General",OK Kaiserslautern (720p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/de/okkaiserslautern
-#EXTINF:-1 tvg-id="OKKassel.de@SD" tvg-logo="https://i.imgur.com/igZ9sx2.png" group-title="General",OK Kassel (720p) [Geo-blocked]
-https://echo-tv.mehmetbahar196842.workers.dev/de/okkassel
 #EXTINF:-1 tvg-id="OKKiel.de@SD" tvg-logo="https://i.imgur.com/eToHabX.png" group-title="General",OK Kiel (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/de/okkiel
 #EXTINF:-1 tvg-id="OKMagdeburg.de@SD" tvg-logo="https://i.imgur.com/zftoymR.png" group-title="General",OK Magdeburg (1080p)
@@ -269,24 +253,14 @@ https://echo-tv.mehmetbahar196842.workers.dev/de/oksalzwedel
 https://echo-tv.mehmetbahar196842.workers.dev/de/okstendal
 #EXTINF:-1 tvg-id="OKTrier.de@SD" tvg-logo="https://i.imgur.com/nq32HIs.png" group-title="General",OK Trier (720p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/de/oktrier
-#EXTINF:-1 tvg-id="OKWeinstrasseNeustadt.de@SD" tvg-logo="https://i.imgur.com/bjTajXb.png" group-title="General",OK Weinstrasse Neustadt (432p) [Geo-blocked]
-https://echo-tv.mehmetbahar196842.workers.dev/de/okweinstrasseneustadt
 #EXTINF:-1 tvg-id="OKWernigerode.de@SD" tvg-logo="https://i.imgur.com/3gQvhSy.png" group-title="General",OK Wernigerode (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/de/okwernigerode
-#EXTINF:-1 tvg-id="OKTVLudwigshafen.de@SD" tvg-logo="https://i.imgur.com/xiDeF8Y.png" group-title="General",OK-TV Ludwigshafen (720p) [Geo-blocked]
-https://echo-tv.mehmetbahar196842.workers.dev/de/oktvludwigshafen
 #EXTINF:-1 tvg-id="OneAdria.de@SD" tvg-logo="https://i.imgur.com/NYkMamU.png" group-title="Music",One Adria
 https://echo-tv.mehmetbahar196842.workers.dev/de/oneadria
 #EXTINF:-1 tvg-id="OneMusicTelevision.de@SD" tvg-logo="https://i.imgur.com/dLgoKJ0.png" group-title="Music",One Music Television
 https://echo-tv.mehmetbahar196842.workers.dev/de/onemusictelevision
 #EXTINF:-1 tvg-id="Parlamentsfernsehen1.de@SD" tvg-logo="https://i.imgur.com/mksEgwx.png" group-title="Legislative",Parlamentsfernsehen 1 (1080p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/de/parlamentsfernsehen1
-#EXTINF:-1 tvg-id="Parlamentsfernsehen2.de@SD" tvg-logo="https://i.imgur.com/mksEgwx.png" group-title="Legislative",Parlamentsfernsehen 2 (1080p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/de/parlamentsfernsehen2
-#EXTINF:-1 tvg-id="Parlamentsfernsehen3.de@SD" tvg-logo="https://i.imgur.com/mksEgwx.png" group-title="Legislative",Parlamentsfernsehen 3 (1080p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/de/parlamentsfernsehen3
-#EXTINF:-1 tvg-id="Parlamentsfernsehen4.de@SD" tvg-logo="https://i.imgur.com/mksEgwx.png" group-title="Legislative",Parlamentsfernsehen 4 (1080p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/de/parlamentsfernsehen4
 #EXTINF:-1 tvg-id="phoenix.de@HD" tvg-logo="https://i.imgur.com/T1532t9.png" group-title="Undefined",phoenix (720p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/de/phoenix
 #EXTINF:-1 tvg-id="PlutoTVAdultAnimation.de@DACH" tvg-logo="https://images.pluto.tv/channels/67f68bd2135aeda9ddf0ef54/colorLogoPNG_1746816413112.png" group-title="Animation;Comedy",Pluto TV Adult Animation
@@ -351,8 +325,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/de/qvczwei
 https://echo-tv.mehmetbahar196842.workers.dev/de/radio21tv
 #EXTINF:-1 tvg-id="RadioBremenFernsehen.de@SD" tvg-logo="https://i.imgur.com/wsTOcuX.png" group-title="Undefined",Radio Bremen Fernsehen (1080p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/de/radiobremenfernsehen
-#EXTINF:-1 tvg-id="RadioWeserTVBremen.de@SD" tvg-logo="" group-title="Music",Radio Weser TV Bremen (576p)
-https://echo-tv.mehmetbahar196842.workers.dev/de/radiowesertvbremen
 #EXTINF:-1 tvg-id="RAN1.de@SD" tvg-logo="https://i.imgur.com/zRg2BEa.png" group-title="Undefined",RAN1 (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/de/ran1
 #EXTINF:-1 tvg-id="rbbFernsehen.de@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Rbb_Fernsehen_Logo_2017.08.svg/960px-Rbb_Fernsehen_Logo_2017.08.svg.png" group-title="Undefined",rbb Fernsehen
@@ -401,8 +373,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/de/sachsenfernsehenchemnitz
 https://echo-tv.mehmetbahar196842.workers.dev/de/sachsenfernsehendresden
 #EXTINF:-1 tvg-id="SachsenFernsehenLeipzig.de@SD" tvg-logo="https://i.imgur.com/easmJUw.png" group-title="Undefined",Sachsen Fernsehen Leipzig (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/de/sachsenfernsehenleipzig
-#EXTINF:-1 tvg-id="SalveTV.de@SD" tvg-logo="https://i.imgur.com/GhKjHMG.png" group-title="Undefined",Salve TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/de/salvetv
 #EXTINF:-1 tvg-id="SAT1Gold.de@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Sat.1_Gold_Logo_2019.svg/960px-Sat.1_Gold_Logo_2019.svg.png" group-title="Undefined",SAT.1 Gold (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/de/sat1gold
 #EXTINF:-1 tvg-id="Seenluft24.de@SD" tvg-logo="https://i.imgur.com/3TgBg9v.jpg" group-title="Undefined",Seenluft24 (1080p)
@@ -449,10 +419,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/de/spongebobschwammkopf
 https://echo-tv.mehmetbahar196842.workers.dev/de/sport1
 #EXTINF:-1 tvg-id="SRFernsehen.de@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/SR_Fernsehen_Logo_2023.svg/960px-SR_Fernsehen_Logo_2023.svg.png" group-title="Undefined",SR Fernsehen (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/de/srfernsehen
-#EXTINF:-1 tvg-id="SRF.de@SD" tvg-logo="https://i.imgur.com/92XNBmr.png" group-title="General",SRF (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/de/srf
-#EXTINF:-1 tvg-id="StarTrekTheOriginalSeries.de@DACH" tvg-logo="https://images.pluto.tv/channels/69776b58036e883f39e5ab8a/colorLogoPNG_1769434091096.png" group-title="Movies;Series",Star Trek: The Original Series (Germany)
-https://echo-tv.mehmetbahar196842.workers.dev/de/startrektheoriginalseries
 #EXTINF:-1 tvg-id="Strongman.us@Germany" tvg-logo="https://i.imgur.com/bVQBF6R.png" group-title="Sports",Strongman (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/de/strongman.us
 #EXTINF:-1 tvg-id="SWR3VisualRadio.de@SD" tvg-logo="https://i.imgur.com/PxSgxRO.jpg" group-title="Undefined",SWR 3 Visual Radio (720p)

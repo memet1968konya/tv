@@ -3,14 +3,8 @@
 https://echo-tv.mehmetbahar196842.workers.dev/world/apsaratv11.kh
 #EXTINF:-1 tvg-id="ARDBTV.kh@SD" tvg-logo="https://i.imgur.com/yOncWla.png" group-title="Outdoor",ARDB TV (1080p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/ardbtv.kh
-#EXTINF:-1 tvg-id="BayonTV.kh@SD" tvg-logo="https://i.imgur.com/Gry2KEN.jpg" group-title="General",Bayon TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/bayontv.kh
-#EXTINF:-1 tvg-id="BTVNews.kh@SD" tvg-logo="https://i.imgur.com/sUHiRj3.png" group-title="News",BTV News (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/btvnews.kh
 #EXTINF:-1 tvg-id="CTN.kh@SD" tvg-logo="https://i.imgur.com/r523kOq.png" group-title="Undefined",CTN (Cambodia) (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/ctn.kh
-#EXTINF:-1 tvg-id="CTV8HD.kh@SD" tvg-logo="https://i.imgur.com/yrdr4Po.png" group-title="General",CTV8 HD
-https://echo-tv.mehmetbahar196842.workers.dev/world/ctv8hd.kh
 #EXTINF:-1 tvg-id="CTV9.kh@SD" tvg-logo="https://i.imgur.com/jgVJt2G.png" group-title="Undefined",CTV 9 (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/ctv9.kh
 #EXTINF:-1 tvg-id="DMusic.kh@SD" tvg-logo="" group-title="Music",D Music (1280p) [Not 24/7]

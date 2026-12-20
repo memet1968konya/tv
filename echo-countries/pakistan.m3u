@@ -1,6 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="7News.pk@SD" tvg-logo="https://i.imgur.com/PTl92P5.png" group-title="News",7 News (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/7news.pk
 #EXTINF:-1 tvg-id="8XM.pk@HD" tvg-logo="https://i.imgur.com/KLrfKRn.png" group-title="Music",8XM
 https://echo-tv.mehmetbahar196842.workers.dev/world/8xm.pk
 #EXTINF:-1 tvg-id="24NewsHD.pk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/9/93/24_News_HD_Logo.png" group-title="News",24 News HD
@@ -30,8 +28,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/arymusik.pk
 https://echo-tv.mehmetbahar196842.workers.dev/world/arynews.pk
 #EXTINF:-1 tvg-id="ATV.pk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/8/83/Atv_pakistan.PNG" group-title="Entertainment",ATV (Pakistan) (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/atv.pk
-#EXTINF:-1 tvg-id="aurLifeHD.pk@SD" tvg-logo="https://i.imgur.com/GfWLn3O.jpg" group-title="General",aurLife HD (614p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/aurlifehd.pk
 #EXTINF:-1 tvg-id="AVTKhyber.pk@SD" tvg-logo="https://i.imgur.com/FqkABWT.png" group-title="Entertainment",AVT Khyber (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/avtkhyber.pk
 #EXTINF:-1 tvg-id="BolEntertainment.pk@HD" tvg-logo="https://i.imgur.com/eajSRFo.png" group-title="Entertainment",Bol Entertainment HD (720p)
@@ -66,11 +62,9 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/godstandskidsclubtv.pk
 https://echo-tv.mehmetbahar196842.workers.dev/world/godstandstv.pk
 #EXTINF:-1 tvg-id="GraceNetwork.pk@SD" tvg-logo="https://i.imgur.com/QSaZPJ4.png" group-title="Religious",Grace Network (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/gracenetwork.pk
-#EXTINF:-1 tvg-id="HarPalGeo.pk@SD" tvg-logo="https://i.imgur.com/NX3vvAX.png" group-title="Culture",HarPal Geo (360p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/harpalgeo.pk
 #EXTINF:-1 tvg-id="HumNews.pk@SD" tvg-logo="https://i.imgur.com/9OroocT.png" group-title="News",Hum News
 https://echo-tv.mehmetbahar196842.workers.dev/world/humnews.pk
-#EXTINF:-1 tvg-id="HumTV.pk@HD" tvg-logo="https://i.ibb.co/Tx4GfKT5/Hum-TV-HD.png" group-title="Entertainment",Hum TV (720p)
+#EXTINF:-1 tvg-id="HumTV.pk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/e/e4/Hum_TV_2013.png" group-title="Entertainment",Hum TV SD
 https://echo-tv.mehmetbahar196842.workers.dev/world/humtv.pk
 #EXTINF:-1 tvg-id="IsaacTV.pk@SD" tvg-logo="https://i.imgur.com/RHDbsiO.png" group-title="Religious",Isaac TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/isaactv.pk
@@ -154,8 +148,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/rozenews.pk
 https://echo-tv.mehmetbahar196842.workers.dev/world/sabtv.pk
 #EXTINF:-1 tvg-id="SamaaTV.pk@SD" tvg-logo="https://i.imgur.com/r3U4A1P.png" group-title="Undefined",Samaa TV (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/samaatv.pk
-#EXTINF:-1 tvg-id="ShineStarTV.pk@SD" tvg-logo="https://i.imgur.com/I3lTIeN.png" group-title="Undefined",Shine Star TV (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/shinestartv.pk
 #EXTINF:-1 tvg-id="SilverScreen.pk@SD" tvg-logo="https://i.imgur.com/s4Rv6pK.png" group-title="Undefined",Silver Screen (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/silverscreen.pk
 #EXTINF:-1 tvg-id="SindhTV.pk@SD" tvg-logo="https://i.imgur.com/izpeOsx.png" group-title="Undefined",Sindh TV (Pakistan) (1080p)

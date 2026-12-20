@@ -113,9 +113,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/beinsportsxtra8.qa
 https://echo-tv.mehmetbahar196842.workers.dev/world/beinsportsxtra9.qa
 #EXTINF:-1 tvg-id="JeemTV.qa@SD" tvg-logo="https://i.imgur.com/dvCrNQ8.png" group-title="Animation;Kids",JeemTV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/jeemtv.qa
-#EXTINF:-1 tvg-id="LibyaAlAhrarTV.qa@SD" tvg-logo="https://i.imgur.com/xkQKVGi.png" http-referrer="https://player.castr.com" group-title="News",Libya Al Ahrar TV (1080p)
-#EXTVLCOPT:http-referrer=https://player.castr.com
-https://echo-tv.mehmetbahar196842.workers.dev/world/libyaalahrartv.qa
 #EXTINF:-1 tvg-id="QatarTelevision2.qa@SD" tvg-logo="https://i.imgur.com/iWJxDUm.png" group-title="General",Qatar Television 2 (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/qatartelevision2.qa
 #EXTINF:-1 tvg-id="QatarTelevision.qa@SD" tvg-logo="https://i.imgur.com/N5RB4sp.png" group-title="General",Qatar Television (1080p)

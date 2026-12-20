@@ -7,8 +7,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/abcteleshow.pe
 https://echo-tv.mehmetbahar196842.workers.dev/world/abtelevision.pe
 #EXTINF:-1 tvg-id="AgroTV.pe@SD" tvg-logo="https://i.imgur.com/1uLGa3w.png" group-title="Outdoor",Agro TV (Peru) (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/agrotv.pe
-#EXTINF:-1 tvg-id="AlturaTV.pe@SD" tvg-logo="https://i.imgur.com/U6GwIL7.jpeg" group-title="General",Altura TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/alturatv.pe
 #EXTINF:-1 tvg-id="AmazoniaTV.pe@SD" tvg-logo="https://i.imgur.com/sSW7d8e.png" group-title="General",Amazonia TV
 https://echo-tv.mehmetbahar196842.workers.dev/world/amazoniatv.pe
 #EXTINF:-1 tvg-id="AmazonicaTV.pe@SD" tvg-logo="https://i.imgur.com/22ebHAX.jpeg" group-title="General",Amazonica TV (720p)
@@ -19,8 +17,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/americainternacional.pe
 https://echo-tv.mehmetbahar196842.workers.dev/world/americatelevision.pe
 #EXTINF:-1 tvg-id="AndesTelevision.pe@SD" tvg-logo="https://i.imgur.com/CsW4Op8.png" group-title="Religious",Andes Television (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/andestelevision.pe
-#EXTINF:-1 tvg-id="AndinaRTV.pe@SD" tvg-logo="https://i.imgur.com/KoQPpVh.jpeg" group-title="Music",Andina RTV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/andinartv.pe
 #EXTINF:-1 tvg-id="AntaresTelevision.pe@SD" tvg-logo="https://i.imgur.com/05gwtk2.png" group-title="Entertainment",Antares Television
 https://echo-tv.mehmetbahar196842.workers.dev/world/antarestelevision.pe
 #EXTINF:-1 tvg-id="Antena1.pe@SD" tvg-logo="https://i.imgur.com/Bt0yGtw.jpeg" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36" group-title="General",Antena 1 (Peru) (1080p)
@@ -28,8 +24,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/antarestelevision.pe
 https://echo-tv.mehmetbahar196842.workers.dev/world/antena1.pe
 #EXTINF:-1 tvg-id="AntenaSUR.pe@SD" tvg-logo="https://i.imgur.com/4aHrD2l.jpeg" group-title="General",Antena SUR (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/antenasur.pe
-#EXTINF:-1 tvg-id="ArpegioTV.pe@SD" tvg-logo="https://i.imgur.com/mxnKK1a.png" group-title="General",Arpegio TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/arpegiotv.pe
 #EXTINF:-1 tvg-id="AsiriTV.pe@SD" tvg-logo="https://i.imgur.com/7bGVFBa.png" group-title="Culture",AsiriTV (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/asiritv.pe
 #EXTINF:-1 tvg-id="AtlantisRadioTV.pe@SD" tvg-logo="https://i.imgur.com/1eB9roP.png" group-title="General",Atlantis Radio TV (720p)
@@ -58,8 +52,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/bicolorpluspremium.pe
 https://echo-tv.mehmetbahar196842.workers.dev/world/bnbdigital.pe
 #EXTINF:-1 tvg-id="CadenaTV.pe@HD" tvg-logo="https://i.imgur.com/stvzqzd.png" group-title="Undefined",Cadena TV (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/cadenatv.pe
-#EXTINF:-1 tvg-id="CajamarcaTV.pe@SD" tvg-logo="https://i.imgur.com/pC57NYv.png" group-title="General",Cajamarca TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/cajamarcatv.pe
 #EXTINF:-1 tvg-id="Canal8Catacaos.pe@SD" tvg-logo="https://i.imgur.com/O5MrFjY.png" group-title="General",Canal 8 Catacaos (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/canal8catacaos.pe
 #EXTINF:-1 tvg-id="Canal21Huancayo.pe@HD" tvg-logo="https://i.imgur.com/Kfdkm06.png" group-title="General",Canal 21 Huancayo (720p)
@@ -102,8 +94,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/diasporatv.pe
 https://echo-tv.mehmetbahar196842.workers.dev/world/doblectelevision.pe
 #EXTINF:-1 tvg-id="DTV.pe@SD" tvg-logo="https://i.imgur.com/OSvegAq.png" group-title="General",DTV (Peru) (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/dtv.pe
-#EXTINF:-1 tvg-id="ECOTelevision.pe@SD" tvg-logo="https://i.imgur.com/ly1KU6w.png" group-title="General",ECO Television (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/ecotelevision.pe
 #EXTINF:-1 tvg-id="EvolucionTV.pe@SD" tvg-logo="https://i.imgur.com/OUsT530.jpeg" group-title="General",Evolucion TV (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/evoluciontv.pe
 #EXTINF:-1 tvg-id="ExitosaTV.pe@SD" tvg-logo="https://i.imgur.com/pu0BSB7.png" group-title="News",Exitosa TV (1080p)
@@ -117,8 +107,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/frecuenciaamazonica.pe
 #EXTINF:-1 tvg-id="FuegoTV.pe@SD" tvg-logo="https://i.imgur.com/1LuNEX4.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36" group-title="News",FuegoTV (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
 https://echo-tv.mehmetbahar196842.workers.dev/world/fuegotv.pe
-#EXTINF:-1 tvg-id="GalacticaTV.pe@SD" tvg-logo="https://i.imgur.com/byL1zCV.jpeg" group-title="Music",Galactica TV
-https://echo-tv.mehmetbahar196842.workers.dev/world/galacticatv.pe
 #EXTINF:-1 tvg-id="GeniosTV.pe@SD" tvg-logo="https://i.imgur.com/iH2Lx6E.png" group-title="General",Genios TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/geniostv.pe
 #EXTINF:-1 tvg-id="GlobalTV.pe@SD" tvg-logo="https://i.imgur.com/yuEou9C.png" group-title="General",Global TV (Peru) (1080p)
@@ -131,15 +119,11 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/impactotelevision.pe
 https://echo-tv.mehmetbahar196842.workers.dev/world/imperialtelevision.pe
 #EXTINF:-1 tvg-id="IntuitivaTV.pe@SD" tvg-logo="https://i.imgur.com/zcehR4M.png" group-title="General",Intuitiva TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/intuitivatv.pe
-#EXTINF:-1 tvg-id="JN19.pe@SD" tvg-logo="https://i.imgur.com/dudxyqk.png" group-title="Religious",JN 19 (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/jn19.pe
 #EXTINF:-1 tvg-id="JNETV.pe@SD" tvg-logo="https://i.imgur.com/b25XfCj.png" group-title="Legislative",JNE TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/jnetv.pe
 #EXTINF:-1 tvg-id="JuntosTV.pe@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/bd/Juntos_TV_Logo.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36" group-title="General",Juntos TV (Peru) (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
 https://echo-tv.mehmetbahar196842.workers.dev/world/juntostv.pe
-#EXTINF:-1 tvg-id="JusticiaTV.pe@SD" tvg-logo="https://i.imgur.com/VOjLXJd.png" group-title="Legislative",Justicia TV (Peru) (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/justiciatv.pe
 #EXTINF:-1 tvg-id="Karibena.pe@SD" tvg-logo="https://i.imgur.com/cgHjg1e.png" group-title="Music",Karibena (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/karibena.pe
 #EXTINF:-1 tvg-id="KoraTV.pe@SD" tvg-logo="https://i.imgur.com/ahBYv4x.png" group-title="Entertainment",Kora TV
@@ -231,8 +215,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/radiomaster.pe
 https://echo-tv.mehmetbahar196842.workers.dev/world/radioondadigital.pe
 #EXTINF:-1 tvg-id="RadioRumbaTV.pe@SD" tvg-logo="https://i.imgur.com/BYcxI03.png" group-title="Music",Radio Rumba TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/radiorumbatv.pe
-#EXTINF:-1 tvg-id="RadioSanBorjaTV.pe@SD" tvg-logo="https://i.imgur.com/75dJBtH.png" group-title="Music",Radio San Borja TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/radiosanborjatv.pe
 #EXTINF:-1 tvg-id="RadioTropical.pe@SD" tvg-logo="https://i.imgur.com/TBPVOBI.png" group-title="Music",Radio Tropical (480p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/radiotropical.pe
 #EXTINF:-1 tvg-id="RadioUnoTacna.pe@SD" tvg-logo="https://i.imgur.com/PswowQP.png" group-title="News",Radio Uno Tacna (720p)
@@ -269,8 +251,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/siscomtv.pe
 https://echo-tv.mehmetbahar196842.workers.dev/world/solartelevision.pe
 #EXTINF:-1 tvg-id="SolTV.pe@SD" tvg-logo="https://i.imgur.com/GtNkuAc.png" group-title="Undefined",SolTV (Peru) (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/soltv.pe
-#EXTINF:-1 tvg-id="SqalaTV.pe@SD" tvg-logo="https://i.imgur.com/DJ05m8s.png" group-title="Sports",Sqala TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/sqalatv.pe
 #EXTINF:-1 tvg-id="StudioPascoTV.pe@SD" tvg-logo="https://i.imgur.com/zgyNuVE.jpeg" group-title="General",Studio Pasco TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/studiopascotv.pe
 #EXTINF:-1 tvg-id="SullanaTV.pe@SD" tvg-logo="https://i.imgur.com/BOqtK0a.png" group-title="General",Sullana TV (1080p)
@@ -283,8 +263,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/telecoloryurimaguas.pe
 https://echo-tv.mehmetbahar196842.workers.dev/world/telelima.pe
 #EXTINF:-1 tvg-id="Teleselva.pe@SD" tvg-logo="https://i.imgur.com/cu7hTn8.png" group-title="Undefined",Teleselva (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/teleselva.pe
-#EXTINF:-1 tvg-id="TelesystemTV.pe@SD" tvg-logo="https://i.imgur.com/CI4CNgL.jpeg" group-title="General",Telesystem TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/telesystemtv.pe
 #EXTINF:-1 tvg-id="TelevisionTarapoto.pe@SD" tvg-logo="https://i.imgur.com/Dzen7sh.png" group-title="General",Television Tarapoto (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/televisiontarapoto.pe
 #EXTINF:-1 tvg-id="TeveEmpresa.pe@SD" tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/04/07/02/1775503150878/c34840061c94_480_270.png" group-title="General",Teve Empresa (720p)
@@ -295,8 +273,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/tevesur.pe
 https://echo-tv.mehmetbahar196842.workers.dev/world/toplatinotv.pe
 #EXTINF:-1 tvg-id="TopTV.pe@SD" tvg-logo="https://i.imgur.com/tiNvihZ.png" group-title="General",Top TV (240p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/toptv.pe
-#EXTINF:-1 tvg-id="Trivu.pe@SD" tvg-logo="https://i.imgur.com/QrUYjOS.png" group-title="General",Trivu (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/trivu.pe
 #EXTINF:-1 tvg-id="TurboMixRadioTV.pe@SD" tvg-logo="https://i.imgur.com/AsdBQa3.png" group-title="Music",Turbo Mix Radio TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/turbomixradiotv.pe
 #EXTINF:-1 tvg-id="TVBellaAsuncion.pe@SD" tvg-logo="https://i.imgur.com/H69eLFW.png" group-title="Undefined",TV Bella Asuncion
@@ -325,8 +301,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/tvenlinea.pe
 https://echo-tv.mehmetbahar196842.workers.dev/world/tvuno.pe
 #EXTINF:-1 tvg-id="UcayalinadeTelevision.pe@SD" tvg-logo="https://i.imgur.com/jBhfcqy.png" group-title="Undefined",Ucayalina de Television (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/ucayalinadetelevision.pe
-#EXTINF:-1 tvg-id="UchuTV.pe@SD" tvg-logo="https://i.imgur.com/xYGkUR9.png" group-title="General",Uchu TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/uchutv.pe
 #EXTINF:-1 tvg-id="UnicentroTV.pe@SD" tvg-logo="https://i.imgur.com/lhewC3K.png" group-title="General",Unicentro TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/unicentrotv.pe
 #EXTINF:-1 tvg-id="Unitel.pe@SD" tvg-logo="https://i.imgur.com/F0PWpyc.png" group-title="General",Unitel (Peru) (1080p)
@@ -356,8 +330,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/vivatv.pe
 https://echo-tv.mehmetbahar196842.workers.dev/world/vnp.pe
 #EXTINF:-1 tvg-id="VRCanal21Nasca.pe@SD" tvg-logo="https://i.imgur.com/rxzz6kD.jpeg" group-title="General",VR Canal 21 Nasca (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/vrcanal21nasca.pe
-#EXTINF:-1 tvg-id="WayraTV.pe@SD" tvg-logo="https://i.imgur.com/eQLRVFp.png" group-title="General",Wayra TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/wayratv.pe
 #EXTINF:-1 tvg-id="WEST.pe@SD" tvg-logo="https://aptcperu.org/wp-content/uploads/2026/04/logoMesa-de-trabajo-1-copia-5.png" group-title="Entertainment",WEST (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/west.pe
 #EXTINF:-1 tvg-id="WillaxTV.pe@SD" tvg-logo="https://i.imgur.com/bZnDDPH.png" group-title="General",Willax TV (1080p)

@@ -19,8 +19,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/canal11tutv.sv
 https://echo-tv.mehmetbahar196842.workers.dev/world/canal15elzamorano.sv
 #EXTINF:-1 tvg-id="Canal65.sv@SD" tvg-logo="https://i.imgur.com/P15QovY.png" group-title="Religious",Canal 65 (1080p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/canal65.sv
-#EXTINF:-1 tvg-id="CanalTRV.sv@SD" tvg-logo="https://i.imgur.com/g5QKQ2E.png" group-title="General",Canal TRV (576p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/canaltrv.sv
 #EXTINF:-1 tvg-id="El15TV.sv@SD" tvg-logo="https://i.imgur.com/LsrCVy3.jpg" group-title="General",El 15 TV (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/el15tv.sv
 #EXTINF:-1 tvg-id="ElCaminoTV.sv@SD" tvg-logo="https://i.imgur.com/ZSktjGB.png" group-title="Religious",El Camino TV (480p)
@@ -28,8 +26,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/elcaminotv.sv
 #EXTINF:-1 tvg-id="ElimTV.sv@SD" tvg-logo="https://i.imgur.com/payIg0N.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0 Win64 x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/109.0.0.0 Safari/537.36" group-title="Religious",Elim TV (720p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0 Win64 x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/109.0.0.0 Safari/537.36
 https://echo-tv.mehmetbahar196842.workers.dev/world/elimtv.sv
-#EXTINF:-1 tvg-id="GSGTV.sv@SD" tvg-logo="https://i.imgur.com/Naj8yUN.png" group-title="Religious",GSG TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/gsgtv.sv
 #EXTINF:-1 tvg-id="JFVTV.sv@SD" tvg-logo="https://i.imgur.com/SrmI6nU.jpeg" group-title="Religious",JFV TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/jfvtv.sv
 #EXTINF:-1 tvg-id="JosueTV.sv@SD" tvg-logo="https://i.imgur.com/LNWGe1D.jpg" group-title="Religious",Josue TV (1080p)
@@ -65,8 +61,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/tvleondejuda.sv
 https://echo-tv.mehmetbahar196842.workers.dev/world/tvcnetwork.sv
 #EXTINF:-1 tvg-id="TVCa.sv@SD" tvg-logo="https://i.imgur.com/uPWWtCA.png" group-title="Religious",TVCa (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/tvca.sv
-#EXTINF:-1 tvg-id="TVMElSalvador.sv@SD" tvg-logo="https://i.imgur.com/fyCC8R6.png" group-title="News",TVM El Salvador [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/tvmelsalvador.sv
 #EXTINF:-1 tvg-id="TVOCanal23.sv@SD" tvg-logo="https://i.imgur.com/nsXXEUZ.png" group-title="General",TVO Canal 23 (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/tvocanal23.sv
 #EXTINF:-1 tvg-id="WOWTV.sv@SD" tvg-logo="https://i.imgur.com/dHxaWyp.png" group-title="General",WOW TV (1080p)

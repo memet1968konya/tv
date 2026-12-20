@@ -37,14 +37,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/citynewstoronto.ca
 https://echo-tv.mehmetbahar196842.workers.dev/world/citynewsvancouver.ca
 #EXTINF:-1 tvg-id="CKNOFM.ca@SD" tvg-logo="https://i.imgur.com/sF2g7KE.png" group-title="Music",CKNO-FM (616p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/cknofm.ca
-#EXTINF:-1 tvg-id="CP24.ca@SD" tvg-logo="https://i.imgur.com/YzjZUEl.png" group-title="News",CP24 (576p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/cp24.ca
 #EXTINF:-1 tvg-id="CPACEnglish.ca@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/2016_CPAC_logo.svg/960px-2016_CPAC_logo.svg.png" group-title="Legislative",CPAC English (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/cpacenglish.ca
-#EXTINF:-1 tvg-id="CTV2Atlantic.ca@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/CTV_2_2018.svg/960px-CTV_2_2018.svg.png" group-title="General",CTV 2 Atlantic (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/ctv2atlantic.ca
-#EXTINF:-1 tvg-id="CTV.ca@CFTODT" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/CTV_logo_2018.svg/960px-CTV_logo_2018.svg.png" group-title="General",CTV (Canada) CFTO-DT (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/ctv.ca
 #EXTINF:-1 tvg-id="DesheBidesheTV.ca@SD" tvg-logo="https://i.imgur.com/Ek1Ohj6.png" group-title="General",DesheBideshe TV
 https://echo-tv.mehmetbahar196842.workers.dev/world/deshebideshetv.ca
 #EXTINF:-1 tvg-id="DeshiTV.ca@SD" tvg-logo="https://i.imgur.com/PzqzgMm.png" group-title="General",Deshi TV (720p)
@@ -101,10 +95,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/kidoodletv.ca
 https://echo-tv.mehmetbahar196842.workers.dev/world/knowledgenetwork.ca
 #EXTINF:-1 tvg-id="LCN.ca@SD" tvg-logo="https://i.imgur.com/iKDLgOG.png" group-title="News",LCN [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/world/lcn.ca
-#EXTINF:-1 tvg-id="LegislativeAssemblyofBritishColumbia.ca@SD" tvg-logo="https://i.imgur.com/5QGxHhh.png" group-title="Legislative",Legislative Assembly of British Columbia
-https://echo-tv.mehmetbahar196842.workers.dev/world/legislativeassemblyofbritishcolumbia.ca
-#EXTINF:-1 tvg-id="LegislativeAssemblyofBritishColumbiaCommitteeA.ca@SD" tvg-logo="" group-title="Legislative",Legislative Assembly of British Columbia Committee A
-https://echo-tv.mehmetbahar196842.workers.dev/world/legislativeassemblyofbritishcolumbiacommitteea.ca
 #EXTINF:-1 tvg-id="LegislativeAssemblyofOntario.ca@SD" tvg-logo="https://i.imgur.com/xKXs6ER.png" group-title="Legislative",Legislative Assembly of Ontario
 https://echo-tv.mehmetbahar196842.workers.dev/world/legislativeassemblyofontario.ca
 #EXTINF:-1 tvg-id="LegislativeAssemblyTVNunavut.ca@SD" tvg-logo="https://i.imgur.com/wY9WhYS.png" group-title="Legislative",Legislative Assembly TV Nunavut
@@ -137,8 +127,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/pardesitv.ca
 https://echo-tv.mehmetbahar196842.workers.dev/world/planetepluscanada.ca
 #EXTINF:-1 tvg-id="PrimeAsiaTV.ca@SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Prime_Asia_HD.png" group-title="General",Prime Asia TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/primeasiatv.ca
-#EXTINF:-1 tvg-id="PrimeCanadaTV.ca@SD" tvg-logo="https://i.imgur.com/Vji81jB.png" group-title="Entertainment",Prime Canada TV (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/primecanadatv.ca
 #EXTINF:-1 tvg-id="ProbashiTVNews.ca@SD" tvg-logo="https://i.imgur.com/7oTsfQ4.png" group-title="News",Probashi TV News (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/probashitvnews.ca
 #EXTINF:-1 tvg-id="PTCPunjabiCanada.ca@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/8/88/PTC_Punjabi.png" group-title="Undefined",PTC Punjabi Canada (1080p)
@@ -231,10 +219,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/toronto360tv.ca
 https://echo-tv.mehmetbahar196842.workers.dev/world/tsc.ca
 #EXTINF:-1 tvg-id="TSNTheOcho.ca@SD" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1400003R3_20240709T002034SQUARE.png" group-title="Sports",TSN The Ocho (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/tsntheocho.ca
-#EXTINF:-1 tvg-id="TV5QuebecCanada.ca@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/TV5_%28logo%29.svg/960px-TV5_%28logo%29.svg.png" group-title="Culture;General",TV5 Quebec Canada (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/tv5quebeccanada.ca
-#EXTINF:-1 tvg-id="TV5Unis.ca@HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/3a/TV5_Unis.svg" group-title="General",TV5 Unis
-https://echo-tv.mehmetbahar196842.workers.dev/world/tv5unis.ca
 #EXTINF:-1 tvg-id="TV16Toronto.ca@SD" tvg-logo="https://i.imgur.com/c4lLchb.png" group-title="Undefined",TV 16 Toronto (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/tv16toronto.ca
 #EXTINF:-1 tvg-id="TVPunjab.ca@SD" tvg-logo="https://en.tvpunjab.com/storage/2022/03/logo-2022.png" group-title="News",TV Punjab (720p) [Geo-blocked]

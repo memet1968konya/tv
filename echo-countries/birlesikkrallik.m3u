@@ -26,8 +26,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/animalplaneteurope.uk
 https://echo-tv.mehmetbahar196842.workers.dev/world/atnbanglauk.uk
 #EXTINF:-1 tvg-id="BabyTV.uk@LatinAmerica" tvg-logo="https://i.imgur.com/4BDJ5FT.png" group-title="Kids",BabyTV Latin America (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/babytv.uk
-#EXTINF:-1 tvg-id="BBCAlba.uk@SD" tvg-logo="https://i.imgur.com/36KDxLg.png" group-title="General",BBC Alba
-https://echo-tv.mehmetbahar196842.workers.dev/world/bbcalba.uk
 #EXTINF:-1 tvg-id="BBCArabic.uk@SD" tvg-logo="https://i.imgur.com/ScyTG6P.png" group-title="News",BBC Arabic (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/bbcarabic.uk
 #EXTINF:-1 tvg-id="BBCDrama.uk@Spain" tvg-logo="https://i.imgur.com/HctHhLL.png" group-title="Series",BBC Drama (1080p)
@@ -36,8 +34,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/bbcdrama.uk
 https://echo-tv.mehmetbahar196842.workers.dev/world/bbcearth.uk
 #EXTINF:-1 tvg-id="BBCFirst.uk@Romania" tvg-logo="https://i.imgur.com/UBoBYUI.png" group-title="Entertainment",BBC First Romania (576i)
 https://echo-tv.mehmetbahar196842.workers.dev/world/bbcfirst.uk
-#EXTINF:-1 tvg-id="BBCFour.uk@UK" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/BBC_Four_logo_2021.svg/960px-BBC_Four_logo_2021.svg.png" group-title="Culture;Documentary",BBC Four
-https://echo-tv.mehmetbahar196842.workers.dev/world/bbcfour.uk
 #EXTINF:-1 tvg-id="BBCNews.uk@Africa" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_BBC_NEWS/images/LOGO_HD/image.png" group-title="News",BBC News Africa (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/bbcnews.uk
 #EXTINF:-1 tvg-id="BBCNewsPashto.uk@HD" tvg-logo="https://static.files.bbci.co.uk/ws/simorgh-assets/public/pashto/images/metadata/poster-1024x576.png" group-title="Undefined",BBC News Pashto (720p)
@@ -183,8 +179,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/fmtv.uk
 #EXTVLCOPT:http-referrer=https://bhoomtv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0 Win64 x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/154.0.0.0 Safari/537.36
 https://echo-tv.mehmetbahar196842.workers.dev/world/foodxp.uk
-#EXTINF:-1 tvg-id="GarshomTV.uk@SD" tvg-logo="https://i.imgur.com/KnbwUyb.png" group-title="Culture",Garshom TV (360p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/garshomtv.uk
 #EXTINF:-1 tvg-id="GBNews.uk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/3/35/GB_News_Logo.svg/960px-GB_News_Logo.svg.png" group-title="News",GB News (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/gbnews.uk
 #EXTINF:-1 tvg-id="GemsTV.uk@SD" tvg-logo="https://i.imgur.com/WgaJufI.png" group-title="Shop",Gems TV (720p)

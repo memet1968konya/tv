@@ -89,8 +89,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/tvdk.sk
 https://echo-tv.mehmetbahar196842.workers.dev/world/tvliptov.sk
 #EXTINF:-1 tvg-id="TVLocAll.sk@SD" tvg-logo="https://i.imgur.com/xN1CJol.png" group-title="Undefined",TV LocAll (406p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/tvlocall.sk
-#EXTINF:-1 tvg-id="TVLux.sk@SD" tvg-logo="https://i.imgur.com/mAMyTkq.png" group-title="Undefined",TV Lux (Slovakia) (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/tvlux.sk
 #EXTINF:-1 tvg-id="TVMistral.sk@SD" tvg-logo="https://i.imgur.com/IOJ6rcb.jpeg" group-title="General",TV Mistral
 https://echo-tv.mehmetbahar196842.workers.dev/world/tvmistral.sk
 #EXTINF:-1 tvg-id="TVMyjava.sk@SD" tvg-logo="https://i.imgur.com/9f9VmvF.png" group-title="General",TV Myjava (540p)
@@ -121,8 +119,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/tvskalica.sk
 https://echo-tv.mehmetbahar196842.workers.dev/world/tvstaratura.sk
 #EXTINF:-1 tvg-id="TVVega.sk@SD" tvg-logo="https://i.imgur.com/Qw3NeLA.png" group-title="Undefined",TV Vega (576p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/tvvega.sk
-#EXTINF:-1 tvg-id="TVVita.sk@SD" tvg-logo="https://i.imgur.com/Cx1GLbo.png" group-title="Culture",TV Vita
-https://echo-tv.mehmetbahar196842.workers.dev/world/tvvita.sk
 #EXTINF:-1 tvg-id="TVT.sk@SD" tvg-logo="https://i.imgur.com/QG0iZlG.png" group-title="Undefined",TVT (Slovakia) (486p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/tvt.sk
 #EXTINF:-1 tvg-id="VIATV.sk@SD" tvg-logo="https://web02.antik.sk/assets/img/channels/247e7974b5eeaeda06744f312d2bbc51.svg" group-title="Undefined",VIA TV

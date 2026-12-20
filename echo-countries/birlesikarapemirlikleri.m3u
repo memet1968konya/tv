@@ -31,8 +31,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/cinema1.ae
 https://echo-tv.mehmetbahar196842.workers.dev/world/cinema2.ae
 #EXTINF:-1 tvg-id="CNBCArabiya.ae@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/CNBC_Arabia_2025.svg/960px-CNBC_Arabia_2025.svg.png" group-title="Business",CNBC Arabiya (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/cnbcarabiya.ae
-#EXTINF:-1 tvg-id="DubaiTVInternational.ae@SD" tvg-logo="https://i.imgur.com/UMmbyHv.png" group-title="General",Dubai TV International (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/dubaitvinternational.ae
 #EXTINF:-1 tvg-id="Fann.ae@SD" tvg-logo="https://i.imgur.com/bQWhS0W.png" group-title="Entertainment",Fann (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/fann.ae
 #EXTINF:-1 tvg-id="Fatafeat.ae@SD" tvg-logo="https://i.imgur.com/jCsUXTk.png" group-title="Cooking",Fatafeat (720p)

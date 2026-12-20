@@ -11,8 +11,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/espacetv.gn
 https://echo-tv.mehmetbahar196842.workers.dev/world/evasiontv.gn
 #EXTINF:-1 tvg-id="GMDTV.gn@SD" tvg-logo="https://i.imgur.com/RpBi6GM.png" group-title="General",GMD TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/gmdtv.gn
-#EXTINF:-1 tvg-id="GuineeTV1.gn@SD" tvg-logo="https://i.imgur.com/X1AUjHr.png" group-title="Entertainment",Guinee TV1 (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/guineetv1.gn
 #EXTINF:-1 tvg-id="IBMSoulTV.gn@SD" tvg-logo="https://i.imgur.com/k8QBM5W.png" group-title="Movies",IBM Soul TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/ibmsoultv.gn
 #EXTINF:-1 tvg-id="KabackTV.gn@SD" tvg-logo="https://i.imgur.com/oIe98p4.png" group-title="General",Kaback TV (1080p)

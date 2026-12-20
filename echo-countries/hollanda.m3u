@@ -27,8 +27,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/bvn.nl
 https://echo-tv.mehmetbahar196842.workers.dev/world/canalplusactioneurope.nl
 #EXTINF:-1 tvg-id="DanceTelevision.nl@SD" tvg-logo="https://pbs.twimg.com/profile_images/1268129322730127364/OJlQBZpS_400x400.jpg" group-title="Music",Dance Television (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/dancetelevision.nl
-#EXTINF:-1 tvg-id="DeepHouseDistrict.nl@SD" tvg-logo="https://i.imgur.com/IV2Qvc0.png" group-title="Music",Deep House District (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/deephousedistrict.nl
 #EXTINF:-1 tvg-id="DenHaagTV.nl@SD" tvg-logo="https://i.imgur.com/gkzlRED.jpg" group-title="General",Den Haag TV (1080p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/denhaagtv.nl
 #EXTINF:-1 tvg-id="DitisHelmond.nl@SD" tvg-logo="https://i.imgur.com/fGAaBAs.png" group-title="General",Dit is Helmond (480p)
@@ -63,12 +61,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/gametoon.nl
 https://echo-tv.mehmetbahar196842.workers.dev/world/gigantfm.nl
 #EXTINF:-1 tvg-id="Haarlem105TV.nl@SD" tvg-logo="https://i.imgur.com/xyOVVZ0.png" group-title="General",Haarlem105 TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/haarlem105tv.nl
-#EXTINF:-1 tvg-id="HTRTV.nl@SD" tvg-logo="https://i.imgur.com/IlwVHX0.png" group-title="General",HTR TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/htrtv.nl
-#EXTINF:-1 tvg-id="HypeVisualRadio.nl@SD" tvg-logo="https://cdn.onlineradiobox.com/img/fblogo/1/97371.v21.png" group-title="Music",Hype Visual Radio (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/hypevisualradio.nl
-#EXTINF:-1 tvg-id="IdeaalTV.nl@SD" tvg-logo="https://i.imgur.com/JLYQFoX.png" group-title="General",Ideaal TV (480p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/ideaaltv.nl
 #EXTINF:-1 tvg-id="INFAST.nl@SD" tvg-logo="https://i.imgur.com/VwAMqA7.png" group-title="Lifestyle",INFAST (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/infast.nl
 #EXTINF:-1 tvg-id="INTRAVEL.nl@Philippines" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Intravel.png" group-title="Travel",INTRAVEL (1080p)
@@ -91,8 +83,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/langstraattv.nl
 https://echo-tv.mehmetbahar196842.workers.dev/world/lansingerlandtv.nl
 #EXTINF:-1 tvg-id="LEOMiddelseTV.nl@SD" tvg-logo="https://i.imgur.com/wF3FFZv.png" group-title="General",LEO Middelse TV (480p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/leomiddelsetv.nl
-#EXTINF:-1 tvg-id="LINQTV.nl@SD" tvg-logo="https://i.imgur.com/0DgP3vu.png" group-title="General",LINQ TV (480p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/linqtv.nl
 #EXTINF:-1 tvg-id="LOETV.nl@SD" tvg-logo="https://i.imgur.com/8i6OwaS.png" group-title="General",LOE TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/loetv.nl
 #EXTINF:-1 tvg-id="LokaleOmroepZeewolde.nl@SD" tvg-logo="https://i.imgur.com/Dw4u9wT.png" group-title="General",Lokale Omroep Zeewolde (720p)
@@ -107,29 +97,16 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/malive.nl
 https://echo-tv.mehmetbahar196842.workers.dev/world/meertv.nl
 #EXTINF:-1 tvg-id="MerweTV.nl@SD" tvg-logo="https://i.imgur.com/JjB7U1q.png" group-title="General",MerweTV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/merwetv.nl
-#EXTINF:-1 tvg-id="ML5TV.nl@SD" tvg-logo="https://i.imgur.com/knjHdei.png" group-title="General",ML5 TV (480p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/ml5tv.nl
-#EXTINF:-1 tvg-id="NationalGeographic.nl@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Documentary",National Geographic (Netherlands) HD (1080p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
-https://echo-tv.mehmetbahar196842.workers.dev/world/nationalgeographic.nl
 #EXTINF:-1 tvg-id="NH.nl@SD" tvg-logo="https://i.imgur.com/SPkK4md.png" group-title="General;News",NH (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/nh.nl
 #EXTINF:-1 tvg-id="Nickelodeon.nl@SD" tvg-logo="https://i.imgur.com/E84jnP8.png" group-title="Kids",Nickelodeon (Netherlands)
 https://echo-tv.mehmetbahar196842.workers.dev/world/nickelodeon.nl
 #EXTINF:-1 tvg-id="NOOSTV.nl@SD" tvg-logo="https://i.imgur.com/X8xLcpT.png" group-title="General",NOOS TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/noostv.nl
-#EXTINF:-1 tvg-id="NPO1.nl@HD" tvg-logo="https://i.imgur.com/HEtJEBa.png" group-title="General",NPO 1 HD (720p) [Geo-blocked]
-https://echo-tv.mehmetbahar196842.workers.dev/world/npo1.nl
-#EXTINF:-1 tvg-id="NPO2.nl@HD" tvg-logo="https://i.imgur.com/wmqaoXS.png" group-title="General",NPO 2 HD (720p) [Geo-blocked]
-https://echo-tv.mehmetbahar196842.workers.dev/world/npo2.nl
-#EXTINF:-1 tvg-id="NPO3.nl@HD" tvg-logo="https://i.imgur.com/lKcFUqi.png" group-title="General",NPO 3 HD (720p) [Geo-blocked]
-https://echo-tv.mehmetbahar196842.workers.dev/world/npo3.nl
 #EXTINF:-1 tvg-id="OmroepBrabant.nl@SD" tvg-logo="https://i.imgur.com/KLYsKKC.png" group-title="General",Omroep Brabant (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/omroepbrabant.nl
 #EXTINF:-1 tvg-id="OmroepBrabantRadio.nl@SD" tvg-logo="" group-title="General",Omroep Brabant Radio (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/omroepbrabantradio.nl
-#EXTINF:-1 tvg-id="OmroepCentraalTV.nl@SD" tvg-logo="https://i.imgur.com/YNUPWbL.png" group-title="General",Omroep Centraal TV (480p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/omroepcentraaltv.nl
 #EXTINF:-1 tvg-id="OmroepDommelland.nl@SD" tvg-logo="https://i.imgur.com/6Tkd9Pv.png" group-title="General",Omroep Dommelland (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/omroepdommelland.nl
 #EXTINF:-1 tvg-id="OmroepFlevoland.nl@SD" tvg-logo="https://i.imgur.com/rF4MTYD.png" group-title="General",Omroep Flevoland (720p) [Not 24/7]
@@ -138,16 +115,10 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/omroepflevoland.nl
 https://echo-tv.mehmetbahar196842.workers.dev/world/omroepgelderland.nl
 #EXTINF:-1 tvg-id="OmroepHoekscheWaard.nl@SD" tvg-logo="https://i.imgur.com/pgMwNGV.png" group-title="General",Omroep Hoeksche Waard (480p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/omroephoekschewaard.nl
-#EXTINF:-1 tvg-id="OmroepHulst.nl@SD" tvg-logo="https://i.imgur.com/RrQnqId.png" group-title="General",Omroep Hulst (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/omroephulst.nl
 #EXTINF:-1 tvg-id="OmroepLandvanCuijk.nl@SD" tvg-logo="https://i.imgur.com/Pt2gXJ1.png" group-title="General",Omroep Land van Cuijk (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/omroeplandvancuijk.nl
 #EXTINF:-1 tvg-id="OmroepLingewaard.nl@SD" tvg-logo="https://i.imgur.com/FqyTFVN.png" group-title="General",Omroep Lingewaard (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/omroeplingewaard.nl
-#EXTINF:-1 tvg-id="OmroepMeierijstad.nl@SD" tvg-logo="https://i.imgur.com/sYzh01C.png" group-title="General",Omroep Meierijstad (480p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/omroepmeierijstad.nl
-#EXTINF:-1 tvg-id="OmroepOnsWestBrabant.nl@SD" tvg-logo="https://i.imgur.com/XlWTK7s.png" group-title="General",Omroep Ons West Brabant (480p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/omroeponswestbrabant.nl
 #EXTINF:-1 tvg-id="OmroepPeelrand.nl@SD" tvg-logo="https://i.imgur.com/K4AhATP.png" group-title="General",Omroep Peelrand (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/omroeppeelrand.nl
 #EXTINF:-1 tvg-id="OmroepSudwest.nl@SD" tvg-logo="https://i.imgur.com/XtKLmQS.png" group-title="General",Omroep Sudwest (720p)
@@ -200,16 +171,12 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/radiotoppers.nl
 https://echo-tv.mehmetbahar196842.workers.dev/world/rararadio.nl
 #EXTINF:-1 tvg-id="Regio90TV.nl@SD" tvg-logo="https://i.imgur.com/UGnm1jd.png" group-title="Undefined",Regio90 TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/regio90tv.nl
-#EXTINF:-1 tvg-id="RegioTVNieuws.nl@SD" tvg-logo="https://i.imgur.com/BG7zrsC.png" group-title="Undefined",Regio TV Nieuws (1080p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/regiotvnieuws.nl
 #EXTINF:-1 tvg-id="RN7.nl@SD" tvg-logo="https://i.imgur.com/dYBTrLc.png" group-title="Undefined",RN7 (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/rn7.nl
 #EXTINF:-1 tvg-id="RPLWoerden.nl@SD" tvg-logo="https://i.imgur.com/UdYMXWQ.png" group-title="General",RPL Woerden (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/rplwoerden.nl
 #EXTINF:-1 tvg-id="RTV1.nl@SD" tvg-logo="https://i.imgur.com/lRCsPWT.png" group-title="Undefined",RTV 1 (Netherlands) (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/rtv1.nl
-#EXTINF:-1 tvg-id="RTVArnhemTV.nl@SD" tvg-logo="" group-title="Undefined",RTV Arnhem TV (480p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/rtvarnhemtv.nl
 #EXTINF:-1 tvg-id="RTVDrenthe.nl@SD" tvg-logo="https://i.imgur.com/UBQCjnG.png" group-title="Undefined",RTV Drenthe (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/rtvdrenthe.nl
 #EXTINF:-1 tvg-id="RTVGO.nl@SD" tvg-logo="https://i.imgur.com/WUClFUJ.png" group-title="Undefined",RTV GO! (1080p) [Not 24/7]
@@ -222,8 +189,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/rtvlove.nl
 https://echo-tv.mehmetbahar196842.workers.dev/world/rtvmaastricht.nl
 #EXTINF:-1 tvg-id="RTVMeppel.nl@SD" tvg-logo="https://i.imgur.com/RosyQkb.png" group-title="General",RTV Meppel (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/rtvmeppel.nl
-#EXTINF:-1 tvg-id="RTVNOFAchtkarspelenTytsjerksteradiel.nl@SD" tvg-logo="https://i.imgur.com/VO6wBcD.png" group-title="Undefined",RTV NOF Achtkarspelen & Tytsjerksteradiel (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/rtvnofachtkarspelentytsjerksteradiel.nl
 #EXTINF:-1 tvg-id="RTVNoord.nl@SD" tvg-logo="https://i.imgur.com/l92Cb6H.png" group-title="Undefined",RTV Noord (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/rtvnoord.nl
 #EXTINF:-1 tvg-id="RTVNoordExtra.nl@SD" tvg-logo="https://i.imgur.com/T0UvltB.png" group-title="Undefined",RTV Noord Extra (1080p) [Not 24/7]
@@ -252,12 +217,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/rtvzulthe.nl
 https://echo-tv.mehmetbahar196842.workers.dev/world/salto1.nl
 #EXTINF:-1 tvg-id="Salto2.nl@SD" tvg-logo="https://i.imgur.com/6H3ycdL.png" group-title="Culture",Salto 2 (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/salto2.nl
-#EXTINF:-1 tvg-id="Salto4.nl@SD" tvg-logo="https://i.vimeocdn.com/portrait/31947989_640x640" group-title="Undefined",Salto 4 (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/salto4.nl
 #EXTINF:-1 tvg-id="SaltoADE.nl@SD" tvg-logo="https://i.vimeocdn.com/portrait/31947989_640x640" group-title="Undefined",Salto ADE (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/saltoade.nl
-#EXTINF:-1 tvg-id="SaltoBrasaMusic.nl@SD" tvg-logo="https://i.vimeocdn.com/portrait/31947989_640x640" group-title="Music",Salto Brasa Music (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/saltobrasamusic.nl
 #EXTINF:-1 tvg-id="SBS6Classics.nl@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8d/SBS_6_logo_2013.png" group-title="Entertainment",SBS6 Classics (1080p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/world/sbs6classics.nl
 #EXTINF:-1 tvg-id="SchieTV.nl@SD" tvg-logo="https://i.imgur.com/kt4Aqvq.png" group-title="Undefined",Schie TV (576i)
@@ -316,9 +277,5 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/vechtdaltv.nl
 https://echo-tv.mehmetbahar196842.workers.dev/world/weertfmtv.nl
 #EXTINF:-1 tvg-id="WOS.nl@SD" tvg-logo="https://i.imgur.com/L7MUBIo.png" group-title="Undefined",WOS (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/wos.nl
-#EXTINF:-1 tvg-id="XON.nl@SD" tvg-logo="https://i.imgur.com/xEUHgMj.png" group-title="Undefined",XON (480p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/xon.nl
-#EXTINF:-1 tvg-id="ZFMZoetermeerTV.nl@SD" tvg-logo="https://i.imgur.com/vrjACvy.png" group-title="Music",ZFM Zoetermeer TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/zfmzoetermeertv.nl
 #EXTINF:-1 tvg-id="ZO34.nl@SD" tvg-logo="https://i.imgur.com/yiihDg6.png" group-title="Undefined",ZO!34 (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/zo34.nl

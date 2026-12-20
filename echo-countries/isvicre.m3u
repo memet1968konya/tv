@@ -49,8 +49,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/sivantv.ch
 https://echo-tv.mehmetbahar196842.workers.dev/world/skitv.ch
 #EXTINF:-1 tvg-id="SRFinfo.ch@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Logo_SRF_info.svg/960px-Logo_SRF_info.svg.png" group-title="Undefined",SRF info (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/srfinfo.ch
-#EXTINF:-1 tvg-id="TeleM1.ch@SD" tvg-logo="https://i.imgur.com/oFiixzK.png" group-title="Undefined",Tele M1 (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/telem1.ch
 #EXTINF:-1 tvg-id="TeleTicino.ch@SD" tvg-logo="https://i.imgur.com/u6dLKa9.png" group-title="Undefined",TeleTicino (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/teleticino.ch
 #EXTINF:-1 tvg-id="TeleZuri.ch@SD" tvg-logo="https://i.imgur.com/f8kzNT1.png" group-title="Undefined",TeleZuri (720p)

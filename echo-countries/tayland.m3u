@@ -91,8 +91,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/newtm.th
 https://echo-tv.mehmetbahar196842.workers.dev/world/news1.th
 #EXTINF:-1 tvg-id="One31.th@SD" tvg-logo="https://i.imgur.com/HXFNbuc.png" group-title="General",One 31 (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/one31.th
-#EXTINF:-1 tvg-id="PoliceTV.th@SD" tvg-logo="https://i.imgur.com/GhboFGt.png" group-title="Undefined",Police TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/policetv.th
 #EXTINF:-1 tvg-id="RChannel.th@SD" tvg-logo="https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/R%20Channel.png" group-title="Education",R Channel
 https://echo-tv.mehmetbahar196842.workers.dev/world/rchannel.th
 #EXTINF:-1 tvg-id="RamaChannel.th@SD" tvg-logo="https://i.imgur.com/pnbzE2V.png" group-title="Undefined",Rama Channel

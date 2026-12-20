@@ -58,23 +58,15 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/loveworldsat.ng
 https://echo-tv.mehmetbahar196842.workers.dev/world/masterstv.ng
 #EXTINF:-1 tvg-id="MoreGraceTV.ng@SD" tvg-logo="https://i.imgur.com/DNTeCQt.png" group-title="Religious",More Grace TV (410p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/moregracetv.ng
-#EXTINF:-1 tvg-id="NewVisionTV.ng@SD" tvg-logo="" group-title="Religious",New Vision TV (360p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/newvisiontv.ng
 #EXTINF:-1 tvg-id="NewsCentral.ng@SD" tvg-logo="https://i.imgur.com/qvCgI8N.png" group-title="News",News Central (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/newscentral.ng
 #EXTINF:-1 tvg-id="Nigbati.ng@SD" tvg-logo="" group-title="Culture",Nigbati (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/nigbati.ng
-#EXTINF:-1 tvg-id="NTAInternational.ng@SD" tvg-logo="https://i.imgur.com/mN8j8CR.png" group-title="Culture",NTA International (576p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/ntainternational.ng
-#EXTINF:-1 tvg-id="OgunStateTV.ng@SD" tvg-logo="https://i.imgur.com/5Rmj1Pc.png" group-title="General",Ogun State TV (576p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/ogunstatetv.ng
 #EXTINF:-1 tvg-id="OSBCTV.ng@SD" tvg-logo="https://i.imgur.com/lj9WEq8.png" http-referrer="https://odysee.com/" group-title="General",OSBC TV (480p)
 #EXTVLCOPT:http-referrer=https://odysee.com/
 https://echo-tv.mehmetbahar196842.workers.dev/world/osbctv.ng
 #EXTINF:-1 tvg-id="PhenomenalLifeTV.ng@SD" tvg-logo="https://i.imgur.com/JHbhLuK.jpg" group-title="Religious",Phenomenal Life TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/phenomenallifetv.ng
-#EXTINF:-1 tvg-id="PlusTVAfrica.ng@SD" tvg-logo="https://i.imgur.com/6RT3yao.png" group-title="Undefined",Plus TV Africa (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/plustvafrica.ng
 #EXTINF:-1 tvg-id="QausainTV.ng@SD" tvg-logo="https://i.ibb.co/N70QyQ7/Qausain-TV-logo.png" group-title="Culture",Qausain TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/qausaintv.ng
 #EXTINF:-1 tvg-id="QuestTV.ng@SD" tvg-logo="https://i.imgur.com/4ATTIQi.png" group-title="Undefined",Quest TV (240p) [Not 24/7]

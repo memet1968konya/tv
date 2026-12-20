@@ -71,16 +71,12 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/canal4sanjuan.ar
 https://echo-tv.mehmetbahar196842.workers.dev/world/canal4teleaire.ar
 #EXTINF:-1 tvg-id="Canal4VillaDolores.ar@SD" tvg-logo="https://i.imgur.com/ZKSnGfw.png" group-title="General",Canal 4 Villa Dolores
 https://echo-tv.mehmetbahar196842.workers.dev/world/canal4villadolores.ar
-#EXTINF:-1 tvg-id="Canal5DelPueblo.ar@SD" tvg-logo="https://i.ibb.co/XzcYYMc/Canal-5-alcorta-ver.jpg" group-title="General",Canal 5 Del Pueblo [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/canal5delpueblo.ar
 #EXTINF:-1 tvg-id="Canal5SantaFe.ar@SD" tvg-logo="https://i.imgur.com/WX0esjQ.png" group-title="Undefined",Canal 5 Santa Fe (240p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/canal5santafe.ar
 #EXTINF:-1 tvg-id="Canal5TVChepes.ar@SD" tvg-logo="https://i.imgur.com/AzEqroq.png" group-title="General",Canal 5 TV Chepes
 https://echo-tv.mehmetbahar196842.workers.dev/world/canal5tvchepes.ar
 #EXTINF:-1 tvg-id="Canal6Posadas.ar@SD" tvg-logo="https://i.imgur.com/OamBiS5.png" group-title="Undefined",Canal 6 Posadas (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/canal6posadas.ar
-#EXTINF:-1 tvg-id="Canal6VientoRecio.ar@SD" tvg-logo="https://i.imgur.com/liyTNzK.png" group-title="Religious",Canal 6 Viento Recio
-https://echo-tv.mehmetbahar196842.workers.dev/world/canal6vientorecio.ar
 #EXTINF:-1 tvg-id="Canal7Jujuy.ar@SD" tvg-logo="https://i.imgur.com/K0jk8p4.png" group-title="Undefined",Canal 7 Jujuy (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/canal7jujuy.ar
 #EXTINF:-1 tvg-id="Canal7Neuquen.ar@SD" tvg-logo="https://i.ibb.co/BrvQsWm/C7neuquenlogo2023.png" group-title="General",Canal 7 Neuquen (1080p)
@@ -95,8 +91,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/canal8mardelplata.ar
 https://echo-tv.mehmetbahar196842.workers.dev/world/canal8sanjuan.ar
 #EXTINF:-1 tvg-id="Canal9Link.ar@SD" tvg-logo="https://audios.radiosnet.com.ar/imgwikidat/img_cuerpo/canal+9+buenos+aires9.jpg" group-title="Entertainment",Canal 9 Link (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/canal9link.ar
-#EXTINF:-1 tvg-id="Canal9Litoral.ar@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/ad/Canal_9_Litoral_2021.png" group-title="Undefined",Canal 9 Litoral (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/canal9litoral.ar
 #EXTINF:-1 tvg-id="Canal9Resistencia.ar@SD" tvg-logo="https://i.imgur.com/xqgRFpC.png" group-title="General",Canal 9 Resistencia (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/canal9resistencia.ar
 #EXTINF:-1 tvg-id="Canal9RioCuarto.ar@SD" tvg-logo="https://i.imgur.com/0CmJqGe.png" http-referrer="https://canal9riocuarto.com.ar/" group-title="Undefined",Canal 9 Rio Cuarto (1080p)
@@ -236,8 +230,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/lamil35tv.ar
 https://echo-tv.mehmetbahar196842.workers.dev/world/litustv.ar
 #EXTINF:-1 tvg-id="MasFM.ar@SD" tvg-logo="https://i.imgur.com/TJ4gWQM.png" group-title="Music",Mas FM (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/masfm.ar
-#EXTINF:-1 tvg-id="MercurioNoticias.ar@SD" tvg-logo="https://i.imgur.com/sfd87LX.png" group-title="News",Mercurio Noticias
-https://echo-tv.mehmetbahar196842.workers.dev/world/mercurionoticias.ar
 #EXTINF:-1 tvg-id="MetroTV.ar@SD" tvg-logo="https://i.imgur.com/7f7M7zl.png" group-title="Entertainment",Metro TV (Argentina) (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/metrotv.ar
 #EXTINF:-1 tvg-id="MisionesCuatro.ar@SD" tvg-logo="https://i.imgur.com/HXRpRlK.png" group-title="General",Misiones Cuatro
@@ -276,8 +268,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/radioconexionwebtv.ar
 https://echo-tv.mehmetbahar196842.workers.dev/world/radiomariatv.ar
 #EXTINF:-1 tvg-id="RadioRealpolitik.ar@SD" tvg-logo="https://i.imgur.com/L9KCdTX.png" group-title="Music",Radio Realpolitik (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/radiorealpolitik.ar
-#EXTINF:-1 tvg-id="RadioSublimeGraciaTV.ar@SD" tvg-logo="https://i.ibb.co/P9jgTz4/c49b986afb751882bcbee57f9c9b20d7-350x210.png" group-title="Religious",Radio Sublime Gracia TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/radiosublimegraciatv.ar
 #EXTINF:-1 tvg-id="RadioTVNeuquen.ar@SD" tvg-logo="https://i.imgur.com/HXBLozl.png" group-title="Undefined",Radio TV Neuquen (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/radiotvneuquen.ar
 #EXTINF:-1 tvg-id="RadioUP.ar@SD" tvg-logo="https://radioup.com.ar/wp-content/uploads/2025/06/logo-radioup-footer.png" group-title="General",Radio UP (1080p)
@@ -318,8 +308,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/telecinco.ar
 https://echo-tv.mehmetbahar196842.workers.dev/world/telefe.ar
 #EXTINF:-1 tvg-id="TelefeInternacional.ar@SD" tvg-logo="https://i.imgur.com/HNcCX3h.png" group-title="Undefined",Telefe Internacional (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/telefeinternacional.ar
-#EXTINF:-1 tvg-id="TelefeRosario.ar@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Telefe_Rosario_%282018%29.png/960px-Telefe_Rosario_%282018%29.png" group-title="Undefined",Telefe Rosario (720p) [Geo-blocked]
-https://echo-tv.mehmetbahar196842.workers.dev/world/teleferosario.ar
 #EXTINF:-1 tvg-id="TelefeSalta.ar@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Telefe_Salta_%282018%29.png/960px-Telefe_Salta_%282018%29.png" group-title="Undefined",Telefe Salta (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/telefesalta.ar
 #EXTINF:-1 tvg-id="TelefeTucuman.ar@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Telefe_Tucum%C3%A1n_%282018%29.png/960px-Telefe_Tucum%C3%A1n_%282018%29.png" group-title="Undefined",Telefe Tucuman (1080p)
@@ -332,8 +320,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/telenord.ar
 https://echo-tv.mehmetbahar196842.workers.dev/world/telesol.ar
 #EXTINF:-1 tvg-id="TelpinTVCanal2HD.ar@SD" tvg-logo="https://i.imgur.com/qcVSZvo.png" group-title="Undefined",Telpin TV Canal 2 HD (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/telpintvcanal2hd.ar
-#EXTINF:-1 tvg-id="TheCabbinFM.ar@SD" tvg-logo="https://files.catbox.moe/2vlskg.png" group-title="Music",The Cabbin FM (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/thecabbinfm.ar
 #EXTINF:-1 tvg-id="TIVTelevision.ar@SD" tvg-logo="https://i.imgur.com/gsgXGEj.png" group-title="Undefined",TIV Television (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/tivtelevision.ar
 #EXTINF:-1 tvg-id="TVCanal72.ar@SD" tvg-logo="https://tvcanal72.com.ar/wp-content/uploads/2022/08/LOGO-CANAL-72-1-1024x256.png" group-title="General",TV Canal 72
@@ -364,8 +350,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/villamanterotv.ar
 https://echo-tv.mehmetbahar196842.workers.dev/world/vivetv.ar
 #EXTINF:-1 tvg-id="Volver.ar@SD" tvg-logo="https://i.imgur.com/PYvSZMb.png" group-title="Undefined",Volver (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/volver.ar
-#EXTINF:-1 tvg-id="VTV.ar@SD" tvg-logo="https://i.imgur.com/TLaausJ.png" group-title="Undefined",VTV (Argentina) (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/vtv.ar
 #EXTINF:-1 tvg-id="XamaTV.ar@SD" tvg-logo="https://i.imgur.com/dcNzVNN.png" group-title="Undefined",Xama TV
 https://echo-tv.mehmetbahar196842.workers.dev/world/xamatv.ar
 #EXTINF:-1 tvg-id="XtremaAccion.ar@SD" tvg-logo="https://i.imgur.com/z5NwizH.png" http-referrer="https://xtrematv.com/?p=1434" group-title="Movies",Xtrema Accion

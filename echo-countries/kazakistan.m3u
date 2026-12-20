@@ -5,8 +5,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/24kz.kz
 https://echo-tv.mehmetbahar196842.workers.dev/world/31kanal.kz
 #EXTINF:-1 tvg-id="AbaiTV.kz@SD" tvg-logo="https://i.imgur.com/Nw2R7Dq.png" group-title="Culture",Abai TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/abaitv.kz
-#EXTINF:-1 tvg-id="AlauTV.kz@SD" tvg-logo="https://i.imgur.com/gK6ZRzp.png" group-title="Undefined",Alau TV (576p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/alautv.kz
 #EXTINF:-1 tvg-id="AlmatyTV.kz@SD" tvg-logo="https://i.imgur.com/OFobQkI.png" group-title="General",Almaty TV (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/almatytv.kz
 #EXTINF:-1 tvg-id="AstanaTV.kz@SD" tvg-logo="https://i.imgur.com/j4HfVK0.png" group-title="General",Astana TV (576p)
@@ -33,9 +31,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/ktk.kz
 https://echo-tv.mehmetbahar196842.workers.dev/world/mirovoekino.kz
 #EXTINF:-1 tvg-id="MTRK.kz@SD" tvg-logo="https://i.imgur.com/XMyRwDk.png" group-title="General",MTRK (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/mtrk.kz
-#EXTINF:-1 tvg-id="MuzzOne.kz@SD" tvg-logo="https://i.imgur.com/nHVABXh.png" http-referrer="https://muzzone.tv/" group-title="Music",MuzzOne
-#EXTVLCOPT:http-referrer=https://muzzone.tv/
-https://echo-tv.mehmetbahar196842.workers.dev/world/muzzone.kz
 #EXTINF:-1 tvg-id="Novoetelevidenie.kz@SD" tvg-logo="https://i.imgur.com/mmKWrWs.png" group-title="General",Novoe televidenie (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/novoetelevidenie.kz
 #EXTINF:-1 tvg-id="NTK.kz@SD" tvg-logo="https://i.imgur.com/hHSCH4L.png" group-title="General",NTK (576p)
@@ -46,8 +41,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/ntk.kz
 https://echo-tv.mehmetbahar196842.workers.dev/world/qazaqstan.kz
 #EXTINF:-1 tvg-id="QazSport.kz@SD" tvg-logo="https://i.imgur.com/UDJ0P5Q.png" group-title="Sports",QazSport (480p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/world/qazsport.kz
-#EXTINF:-1 tvg-id="QonaevMedia.kz@SD" tvg-logo="https://i.imgur.com/JLlqgdp.png" group-title="Entertainment",Qonaev Media
-https://echo-tv.mehmetbahar196842.workers.dev/world/qonaevmedia.kz
 #EXTINF:-1 tvg-id="RikaTV.kz@SD" tvg-logo="https://i.imgur.com/KJHWZ3B.png" group-title="General",Rika TV (480p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/rikatv.kz
 #EXTINF:-1 tvg-id="SilkWay.kz@SD" tvg-logo="https://i.imgur.com/SJNDksF.png" group-title="General",Silk Way (1080p)

@@ -3,8 +3,6 @@
 https://echo-tv.mehmetbahar196842.workers.dev/world/antennekaernten.at
 #EXTINF:-1 tvg-id="AntenneSteiermark.at@SD" tvg-logo="https://i.imgur.com/qnappvd.jpeg" group-title="Music",Antenne Steiermark (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/antennesteiermark.at
-#EXTINF:-1 tvg-id="AntenneVorarlberg.at@SD" tvg-logo="https://i.imgur.com/GW750Zc.png" group-title="Music",Antenne Vorarlberg (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/antennevorarlberg.at
 #EXTINF:-1 tvg-id="ATV.at@HD" tvg-logo="https://i.imgur.com/1pA0Tid.png" group-title="General",ATV (Austria) HD (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/atv.at
 #EXTINF:-1 tvg-id="FS1Salzburg.at@SD" tvg-logo="https://i.imgur.com/74gMaPK.png" group-title="General",FS1 Salzburg (720p) [Not 24/7]
@@ -13,8 +11,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/fs1salzburg.at
 https://echo-tv.mehmetbahar196842.workers.dev/world/hitradioo3.at
 #EXTINF:-1 tvg-id="K19.at@SD" tvg-logo="https://i.imgur.com/l4atkvs.png" group-title="Sports",K19
 https://echo-tv.mehmetbahar196842.workers.dev/world/k19.at
-#EXTINF:-1 tvg-id="KTV.at@SD" tvg-logo="https://i.imgur.com/RYbR4Sf.png" group-title="Religious",K-TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/ktv.at
 #EXTINF:-1 tvg-id="KITTV.at@SD" tvg-logo="https://i.imgur.com/5rDo1Za.png" group-title="Religious",KIT-TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/kittv.at
 #EXTINF:-1 tvg-id="Kronehit.at@SD" tvg-logo="https://i.imgur.com/dQJQv1X.png" group-title="Music",Kronehit (1080p)

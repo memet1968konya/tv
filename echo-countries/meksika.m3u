@@ -45,7 +45,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/bitme.mx
 https://echo-tv.mehmetbahar196842.workers.dev/world/bitmelatinamerica.mx
 #EXTINF:-1 tvg-id="CaliforniaMediosTV.mx@SD" tvg-logo="https://i.imgur.com/IDvpRNI.png" group-title="General",California Medios TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/californiamediostv.mx
-#EXTINF:-1 tvg-id="Canal5.mx@SD" tvg-logo="https://i.imgur.com/uZdVSoW.png" group-title="General",Canal 5 (Mexico) (1080p)
+#EXTINF:-1 tvg-id="Canal5.mx@XETTDT" tvg-logo="https://i.imgur.com/cBC2Jre.png" group-title="General",Canal 5 (Mexico) XET-TDT (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/canal5.mx
 #EXTINF:-1 tvg-id="Canal5TVCozumel.mx@SD" tvg-logo="https://i.imgur.com/0nzNMuP.jpeg" group-title="General",Canal 5 TV Cozumel (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/canal5tvcozumel.mx
@@ -53,24 +53,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/canal5tvcozumel.mx
 https://echo-tv.mehmetbahar196842.workers.dev/world/canal10cancun.mx
 #EXTINF:-1 tvg-id="Canal10Durango.mx@SD" tvg-logo="https://i.imgur.com/H34quHQ.png" group-title="Undefined",Canal 10 Durango (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/canal10durango.mx
-#EXTINF:-1 tvg-id="Canal13Bajio.mx@SD" tvg-logo="https://i.imgur.com/SlycKgZ.png" group-title="General",Canal 13 Bajio (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/canal13bajio.mx
-#EXTINF:-1 tvg-id="Canal13Campeche.mx@SD" tvg-logo="https://i.imgur.com/SlycKgZ.png" group-title="General",Canal 13 Campeche (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/canal13campeche.mx
-#EXTINF:-1 tvg-id="Canal13Chiapas.mx@SD" tvg-logo="https://i.imgur.com/SlycKgZ.png" group-title="General",Canal 13 Chiapas (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/canal13chiapas.mx
-#EXTINF:-1 tvg-id="Canal13Guadalajara.mx@SD" tvg-logo="https://i.imgur.com/SlycKgZ.png" group-title="General",Canal 13 Guadalajara (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/canal13guadalajara.mx
-#EXTINF:-1 tvg-id="Canal13Michoacan.mx@SD" tvg-logo="https://i.imgur.com/SlycKgZ.png" group-title="General",Canal 13 Michoacan (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/canal13michoacan.mx
-#EXTINF:-1 tvg-id="Canal13Oaxaca.mx@SD" tvg-logo="https://i.imgur.com/SlycKgZ.png" group-title="General",Canal 13 Oaxaca (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/canal13oaxaca.mx
-#EXTINF:-1 tvg-id="Canal13Puebla.mx@SD" tvg-logo="https://i.imgur.com/SlycKgZ.png" group-title="General",Canal 13 Puebla (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/canal13puebla.mx
-#EXTINF:-1 tvg-id="Canal13Tabasco.mx@SD" tvg-logo="https://i.imgur.com/SlycKgZ.png" group-title="General",Canal 13 Tabasco (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/canal13tabasco.mx
-#EXTINF:-1 tvg-id="Canal13Tapachula.mx@SD" tvg-logo="https://i.imgur.com/SlycKgZ.png" group-title="General",Canal 13 Tapachula (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/canal13tapachula.mx
 #EXTINF:-1 tvg-id="Canal22Nacional.mx@SD" tvg-logo="https://i.imgur.com/6qiYvhe.png" group-title="Undefined",Canal 22 Nacional (720p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/world/canal22nacional.mx
 #EXTINF:-1 tvg-id="Canal26.mx@SD" tvg-logo="https://i.imgur.com/PAvnVN9.png" group-title="Undefined",Canal 26 (Mexico) (1080p)
@@ -78,8 +60,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/canal26.mx
 #EXTINF:-1 tvg-id="Canal28.mx@SD" tvg-logo="https://i.imgur.com/lr4MZFg.png" http-referrer="https://player.castr.com/live_bf24d4208d8611eeb116dbe87aa63be0" group-title="General",Canal 28 (720p) [Not 24/7]
 #EXTVLCOPT:http-referrer=https://player.castr.com/live_bf24d4208d8611eeb116dbe87aa63be0
 https://echo-tv.mehmetbahar196842.workers.dev/world/canal28.mx
-#EXTINF:-1 tvg-id="Canal30Cintalapa.mx@SD" tvg-logo="https://i.imgur.com/xv13N7q.jpg" group-title="General",Canal 30 Cintalapa (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/canal30cintalapa.mx
 #EXTINF:-1 tvg-id="Canal33Tijuana.mx@SD" tvg-logo="https://iili.io/JCt1Nbn.png" group-title="General;News",Canal 33 Tijuana (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/canal33tijuana.mx
 #EXTINF:-1 tvg-id="Canal44.mx@SD" tvg-logo="https://i.imgur.com/YDp8MlN.png" group-title="Undefined",Canal 44 (720p) [Not 24/7]
@@ -90,8 +70,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/canaldelcongreso451.mx
 https://echo-tv.mehmetbahar196842.workers.dev/world/canalonce.mx
 #EXTINF:-1 tvg-id="CanalParlamentodelCongresodeJalisco.mx@SD" tvg-logo="https://i.imgur.com/fLpkHfZ.png" group-title="Legislative",Canal Parlamento del Congreso de Jalisco (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/canalparlamentodelcongresodejalisco.mx
-#EXTINF:-1 tvg-id="Capital21.mx@SD" tvg-logo="https://i.imgur.com/8ign49i.png" group-title="Culture;Entertainment",Capital 21 (1080p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/capital21.mx
 #EXTINF:-1 tvg-id="CBTVMichoacan.mx@SD" tvg-logo="https://i.imgur.com/oFeCIeD.png" group-title="General",CB TV Michoacan (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/cbtvmichoacan.mx
 #EXTINF:-1 tvg-id="CineLatino.mx@SD" tvg-logo="https://i.imgur.com/2V0R0xT.png" group-title="Movies",CineLatino (720p)
@@ -108,8 +86,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/crealatv.mx
 https://echo-tv.mehmetbahar196842.workers.dev/world/depeliculalatinamerica.mx
 #EXTINF:-1 tvg-id="DePeliculaPlus.mx@SD" tvg-logo="https://i.imgur.com/MMhSmDK.png" group-title="Movies",De Pelicula Plus (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/depeliculaplus.mx
-#EXTINF:-1 tvg-id="DespiertaTV.mx@SD" tvg-logo="https://i.imgur.com/hywjKNo.jpg" group-title="General",Despierta TV (1080p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/despiertatv.mx
 #EXTINF:-1 tvg-id="DiscoveryHomeHealthLatinAmerica.mx@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Discovery_H%26H_Logo_2022.webp/960px-Discovery_H%26H_Logo_2022.webp.png" group-title="Lifestyle",Discovery Home & Health Latin America (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/discoveryhomehealthlatinamerica.mx
 #EXTINF:-1 tvg-id="DistritoComedia.mx@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/DistritoComediaLOGO2018.png/960px-DistritoComediaLOGO2018.png" group-title="Comedy",Distrito Comedia (1080p)
@@ -250,8 +226,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/superchannel12.mx
 https://echo-tv.mehmetbahar196842.workers.dev/world/tele4ojocaliente.mx
 #EXTINF:-1 tvg-id="TeleSaltillo.mx@SD" tvg-logo="https://i.imgur.com/PgBtvgO.png" group-title="Undefined",Tele Saltillo
 https://echo-tv.mehmetbahar196842.workers.dev/world/telesaltillo.mx
-#EXTINF:-1 tvg-id="TeleUV.mx@SD" tvg-logo="https://i.imgur.com/8MdUH69.jpeg" group-title="Education",Tele UV [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/teleuv.mx
 #EXTINF:-1 tvg-id="TeleYucatan.mx@SD" tvg-logo="https://i.imgur.com/XkpDSmO.png" http-referrer="https://www.teleyucatan.gob.mx/" group-title="Undefined",Tele Yucatan (1080p) [Geo-blocked]
 #EXTVLCOPT:http-referrer=https://www.teleyucatan.gob.mx/
 https://echo-tv.mehmetbahar196842.workers.dev/world/teleyucatan.mx
@@ -319,10 +293,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/tvpmazatlan.mx
 https://echo-tv.mehmetbahar196842.workers.dev/world/tvpobregon.mx
 #EXTINF:-1 tvg-id="UAATV.mx@SD" tvg-logo="https://i.imgur.com/brCSiGh.png" group-title="Culture;Education;Public",UAA TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/uaatv.mx
-#EXTINF:-1 tvg-id="UACJTV.mx@SD" tvg-logo="https://i.imgur.com/a1WaGTQ.jpeg" group-title="Education",UACJ-TV [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/uacjtv.mx
-#EXTINF:-1 tvg-id="UDGTV.mx@SD" tvg-logo="https://i.imgur.com/QKvINA6.png" group-title="General",UDG TV (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/udgtv.mx
 #EXTINF:-1 tvg-id="UltraTVPuebla.mx@SD" tvg-logo="https://www.ultralaradio.mx/sad/imagenes/sucursales/1.png" group-title="Undefined",Ultra TV Puebla (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/ultratvpuebla.mx
 #EXTINF:-1 tvg-id="UMTV.mx@SD" tvg-logo="https://i.imgur.com/sjxVdPh.png" group-title="Undefined",UMTV (1080p) [Not 24/7]
