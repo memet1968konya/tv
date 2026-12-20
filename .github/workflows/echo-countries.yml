@@ -1,0 +1,78 @@
+name: ECHO TV Countries
+on:
+  workflow_dispatch:
+  workflow_run:
+    workflows: ["ECHO TV"]
+    types: [completed]
+    branches: [master]
+  push:
+    branches: [master]
+    paths: ['.github/workflows/echo-countries.yml']
+permissions:
+  contents: write
+concurrency: echo-tv-countries
+jobs:
+  countries:
+    if: github.repository == 'memet1968konya/tv' && (github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: master
+      - name: Ülke listelerini oluştur
+        run: |
+          node --input-type=module <<'JS'
+          import fs from 'node:fs';
+          const dir='echo-countries/';
+          const base='https://echo-tv.mehmetbahar196842.workers.dev';
+          const read=name=>fs.readFileSync('echo-links/'+name+'.m3u','utf8');
+          const split=text=>text.trimEnd().split(/^#EXTINF:/m).slice(1).map(s=>'#EXTINF:'+s.trimEnd()+'\n');
+          const world=split(read('dunya'));
+          const groups=new Map();
+          for(const row of world){
+           const code=/\.([a-z]{2})\n$/.exec(row)?.[1]||'zz';
+           if(!groups.has(code)) groups.set(code,[]);
+           groups.get(code).push(row);
+          }
+          if(groups.size<100 || world.length<1000) throw Error('Eksik dünya listesi');
+          const names=new Intl.DisplayNames('tr',{type:'region'});
+          const alias={uk:'Birleşik Krallık',us:'ABD',zz:'Diğer',tr:'Türkiye'};
+          const slugify=s=>s.toLocaleLowerCase('tr').normalize('NFD').replace(/\p{M}/gu,'').replaceAll('ı','i').replace(/[^a-z0-9]/g,'');
+          const index=[],used=new Set(['dunya','turkiye','almanya','tumulkeler']);
+          
+          fs.mkdirSync(dir,{recursive:true});
+          const save=(key,rows)=>{
+           const out='#EXTM3U\n'+rows.join('').replaceAll('@@ECHO_ORIGIN@@/',base+'/');
+           if(!rows.length || rows.some(s=>!s.trimEnd().split('\n').pop().startsWith('@@ECHO_ORIGIN@@/')))throw Error(key);
+           fs.writeFileSync(dir+key+'.m3u',out);
+          };
+          for(const [cc,rows] of groups){
+           const name=alias[cc]||names.of(cc.toUpperCase());
+           let slug=slugify(name)||cc;
+           if(used.has(slug)&&!['tr','de'].includes(cc))slug+='-'+cc;
+           used.add(slug);
+           const list=['tr','de'].includes(cc)?split(read(slug)):rows;
+           save(slug,list);
+           index.push({cc,name,slug,count:list.length});
+          }
+          index.sort((a,b)=>a.name.localeCompare(b.name,'tr'));
+          const joined=[];
+          for(const {cc,name} of index){
+           for(const row of groups.get(cc)){
+            joined.push(row.replace(/^#EXTINF:[^\n]*/,line=>line.includes('group-title="')?line.replace(/group-title="[^"]*"/,'group-title="'+name+'"'):line.replace(/^#EXTINF:(\S+?)(?= |,)/,'#EXTINF:$1'+' group-title="'+name+'"')));
+           }
+          }
+          save('tumulkeler',joined);
+          fs.writeFileSync(dir+'index.json',JSON.stringify({total:world.length,items:index},null,2)+'\n');
+          const root='https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/';
+          fs.writeFileSync(dir+'README.md','# ECHO TV · '+index.length+' ülke ve bölge\n\n[Ülkelere göre gruplandırılmış tüm kanallar]('+root+'tumulkeler.m3u)\n\nTürkiye ve Almanya için ayrı kaynak listeleri kullanılır. Diğer ülkeler dünya listesinden ayrılır.\n\n| Ülke | Kanal | Liste |\n|---|---:|---|\n'+index.map(x=>'| '+x.name+' | '+x.count+' | [M3U]('+root+x.slug+'.m3u) |').join('\n')+'\n');
+          console.log(index.length,world.length);
+          JS
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f -- echo-countries/
+          if ! git diff --cached --quiet; then
+            git commit -m "ECHO TV ülke listelerini güncelle"
+            git push origin HEAD:master
+          fi
