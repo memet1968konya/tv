@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="KKTV.ao@SD" tvg-logo="https://i.imgur.com/jWOB0oU.png" group-title="Religious",KK TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/kktv.ao
+#EXTINF:-1 tvg-id="MuzangalaTV.ao@SD" tvg-logo="https://i.imgur.com/fBeaJoS.png" group-title="Music",Muzangala TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/muzangalatv.ao
+#EXTINF:-1 tvg-id="TVZimbo.ao@SD" tvg-logo="https://i.imgur.com/SFD8CBh.png" group-title="General",TV Zimbo (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/tvzimbo.ao

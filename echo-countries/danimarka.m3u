@@ -1,0 +1,23 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="DR1.dk@SD" tvg-logo="https://i.imgur.com/OETzsOI.png" group-title="General",DR1 (1080p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/world/dr1.dk
+#EXTINF:-1 tvg-id="DR2.dk@SD" tvg-logo="https://i.imgur.com/7bYtukP.png" group-title="Culture",DR2 (1080p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/world/dr2.dk
+#EXTINF:-1 tvg-id="DRRamasjang.dk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/8/82/DR_Ramasjang_2020.svg/960px-DR_Ramasjang_2020.svg.png" group-title="Kids",DR Ramasjang (720p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/world/drramasjang.dk
+#EXTINF:-1 tvg-id="DRTV.dk@SD" tvg-logo="https://i.ibb.co/c6n2vbW/512px-DR-TV-logo-svg.png" group-title="General",DRTV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/drtv.dk
+#EXTINF:-1 tvg-id="KanalHovedstaden.dk@SD" tvg-logo="https://i.imgur.com/afujBQs.jpeg" group-title="General",Kanal Hovedstaden (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/world/kanalhovedstaden.dk
+#EXTINF:-1 tvg-id="KKRtv.dk@SD" tvg-logo="https://i.imgur.com/TbtjWHI.png" group-title="Religious",KKRtv (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/world/kkrtv.dk
+#EXTINF:-1 tvg-id="TV2Bornholm.dk@SD" tvg-logo="https://i.imgur.com/cEOpXU6.png" group-title="Undefined",TV 2/Bornholm (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/world/tv2bornholm.dk
+#EXTINF:-1 tvg-id="TV2Fyn.dk@SD" tvg-logo="https://i.imgur.com/4L6AIMH.png" group-title="Undefined",TV 2 Fyn (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/tv2fyn.dk
+#EXTINF:-1 tvg-id="TVfromtheDanishParliament.dk@SD" tvg-logo="https://i.imgur.com/RqQDUzX.png" group-title="Legislative",TV from the Danish Parliament (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/world/tvfromthedanishparliament.dk
+#EXTINF:-1 tvg-id="TVStorbyen.dk@SD" tvg-logo="https://i.ibb.co/X5h3hJL/tvstb.png" group-title="General",TV Storbyen (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/world/tvstorbyen.dk
+#EXTINF:-1 tvg-id="TVMarineret.dk@SD" tvg-logo="https://i.imgur.com/r1Caske.jpg" group-title="General",TVMarineret (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/tvmarineret.dk

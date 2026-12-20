@@ -1,0 +1,21 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="AfrikInfoTV.gn@SD" tvg-logo="https://i.imgur.com/hz2LOD8.jpeg" group-title="News",Afrik Info TV
+https://echo-tv.mehmetbahar196842.workers.dev/world/afrikinfotv.gn
+#EXTINF:-1 tvg-id="ATV.gn@SD" tvg-logo="https://i.imgur.com/YkJPCfR.jpeg" group-title="General",ATV (Guinea) (400p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/world/atv.gn
+#EXTINF:-1 tvg-id="CaviTV.gn@SD" tvg-logo="https://i.imgur.com/kwXzUwd.png" group-title="General",Cavi TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/cavitv.gn
+#EXTINF:-1 tvg-id="EspaceTV.gn@SD" tvg-logo="https://i.imgur.com/R5tbzFI.png" group-title="News",Espace TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/espacetv.gn
+#EXTINF:-1 tvg-id="EvasionTV.gn@SD" tvg-logo="https://i.imgur.com/TTWl2Iy.png" group-title="General",Evasion TV
+https://echo-tv.mehmetbahar196842.workers.dev/world/evasiontv.gn
+#EXTINF:-1 tvg-id="GMDTV.gn@SD" tvg-logo="https://i.imgur.com/RpBi6GM.png" group-title="General",GMD TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/gmdtv.gn
+#EXTINF:-1 tvg-id="GuineeTV1.gn@SD" tvg-logo="https://i.imgur.com/X1AUjHr.png" group-title="Entertainment",Guinee TV1 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/guineetv1.gn
+#EXTINF:-1 tvg-id="IBMSoulTV.gn@SD" tvg-logo="https://i.imgur.com/k8QBM5W.png" group-title="Movies",IBM Soul TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/ibmsoultv.gn
+#EXTINF:-1 tvg-id="KabackTV.gn@SD" tvg-logo="https://i.imgur.com/oIe98p4.png" group-title="General",Kaback TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/kabacktv.gn
+#EXTINF:-1 tvg-id="KalacTV.gn@SD" tvg-logo="https://i.imgur.com/FgKJiHZ.png" group-title="General",Kalac TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/kalactv.gn

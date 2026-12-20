@@ -1,0 +1,1097 @@
+{
+  "total": 10466,
+  "items": [
+    {
+      "cc": "us",
+      "name": "ABD",
+      "slug": "abd",
+      "count": 1676
+    },
+    {
+      "cc": "af",
+      "name": "Afganistan",
+      "slug": "afganistan",
+      "count": 16
+    },
+    {
+      "cc": "de",
+      "name": "Almanya",
+      "slug": "almanya",
+      "count": 258
+    },
+    {
+      "cc": "ad",
+      "name": "Andorra",
+      "slug": "andorra",
+      "count": 1
+    },
+    {
+      "cc": "ao",
+      "name": "Angola",
+      "slug": "angola",
+      "count": 3
+    },
+    {
+      "cc": "ag",
+      "name": "Antigua ve Barbuda",
+      "slug": "antiguavebarbuda",
+      "count": 1
+    },
+    {
+      "cc": "ar",
+      "name": "Arjantin",
+      "slug": "arjantin",
+      "count": 183
+    },
+    {
+      "cc": "al",
+      "name": "Arnavutluk",
+      "slug": "arnavutluk",
+      "count": 24
+    },
+    {
+      "cc": "aw",
+      "name": "Aruba",
+      "slug": "aruba",
+      "count": 11
+    },
+    {
+      "cc": "au",
+      "name": "Avustralya",
+      "slug": "avustralya",
+      "count": 44
+    },
+    {
+      "cc": "at",
+      "name": "Avusturya",
+      "slug": "avusturya",
+      "count": 32
+    },
+    {
+      "cc": "az",
+      "name": "Azerbaycan",
+      "slug": "azerbaycan",
+      "count": 7
+    },
+    {
+      "cc": "bs",
+      "name": "Bahamalar",
+      "slug": "bahamalar",
+      "count": 4
+    },
+    {
+      "cc": "bh",
+      "name": "Bahreyn",
+      "slug": "bahreyn",
+      "count": 5
+    },
+    {
+      "cc": "bd",
+      "name": "Bangladeş",
+      "slug": "banglades",
+      "count": 27
+    },
+    {
+      "cc": "bb",
+      "name": "Barbados",
+      "slug": "barbados",
+      "count": 1
+    },
+    {
+      "cc": "eh",
+      "name": "Batı Sahra",
+      "slug": "batisahra",
+      "count": 1
+    },
+    {
+      "cc": "by",
+      "name": "Belarus",
+      "slug": "belarus",
+      "count": 15
+    },
+    {
+      "cc": "be",
+      "name": "Belçika",
+      "slug": "belcika",
+      "count": 34
+    },
+    {
+      "cc": "bz",
+      "name": "Belize",
+      "slug": "belize",
+      "count": 2
+    },
+    {
+      "cc": "bj",
+      "name": "Benin",
+      "slug": "benin",
+      "count": 11
+    },
+    {
+      "cc": "ae",
+      "name": "Birleşik Arap Emirlikleri",
+      "slug": "birlesikarapemirlikleri",
+      "count": 62
+    },
+    {
+      "cc": "uk",
+      "name": "Birleşik Krallık",
+      "slug": "birlesikkrallik",
+      "count": 197
+    },
+    {
+      "cc": "bo",
+      "name": "Bolivya",
+      "slug": "bolivya",
+      "count": 83
+    },
+    {
+      "cc": "ba",
+      "name": "Bosna-Hersek",
+      "slug": "bosnahersek",
+      "count": 16
+    },
+    {
+      "cc": "br",
+      "name": "Brezilya",
+      "slug": "brezilya",
+      "count": 277
+    },
+    {
+      "cc": "vg",
+      "name": "Britanya Virjin Adaları",
+      "slug": "britanyavirjinadalari",
+      "count": 2
+    },
+    {
+      "cc": "bn",
+      "name": "Brunei",
+      "slug": "brunei",
+      "count": 2
+    },
+    {
+      "cc": "bg",
+      "name": "Bulgaristan",
+      "slug": "bulgaristan",
+      "count": 74
+    },
+    {
+      "cc": "bf",
+      "name": "Burkina Faso",
+      "slug": "burkinafaso",
+      "count": 6
+    },
+    {
+      "cc": "bi",
+      "name": "Burundi",
+      "slug": "burundi",
+      "count": 3
+    },
+    {
+      "cc": "cv",
+      "name": "Cabo Verde",
+      "slug": "caboverde",
+      "count": 1
+    },
+    {
+      "cc": "dz",
+      "name": "Cezayir",
+      "slug": "cezayir",
+      "count": 15
+    },
+    {
+      "cc": "ci",
+      "name": "Côte d’Ivoire",
+      "slug": "cotedivoire",
+      "count": 19
+    },
+    {
+      "cc": "cw",
+      "name": "Curaçao",
+      "slug": "curacao",
+      "count": 5
+    },
+    {
+      "cc": "td",
+      "name": "Çad",
+      "slug": "cad",
+      "count": 1
+    },
+    {
+      "cc": "cz",
+      "name": "Çekya",
+      "slug": "cekya",
+      "count": 85
+    },
+    {
+      "cc": "cn",
+      "name": "Çin",
+      "slug": "cin",
+      "count": 166
+    },
+    {
+      "cc": "hk",
+      "name": "Çin Hong Kong ÖİB",
+      "slug": "cinhongkongoib",
+      "count": 21
+    },
+    {
+      "cc": "mo",
+      "name": "Çin Makao ÖİB",
+      "slug": "cinmakaooib",
+      "count": 7
+    },
+    {
+      "cc": "dk",
+      "name": "Danimarka",
+      "slug": "danimarka",
+      "count": 11
+    },
+    {
+      "cc": "do",
+      "name": "Dominik Cumhuriyeti",
+      "slug": "dominikcumhuriyeti",
+      "count": 236
+    },
+    {
+      "cc": "ec",
+      "name": "Ekvador",
+      "slug": "ekvador",
+      "count": 83
+    },
+    {
+      "cc": "gq",
+      "name": "Ekvator Ginesi",
+      "slug": "ekvatorginesi",
+      "count": 3
+    },
+    {
+      "cc": "sv",
+      "name": "El Salvador",
+      "slug": "elsalvador",
+      "count": 35
+    },
+    {
+      "cc": "id",
+      "name": "Endonezya",
+      "slug": "endonezya",
+      "count": 131
+    },
+    {
+      "cc": "er",
+      "name": "Eritre",
+      "slug": "eritre",
+      "count": 1
+    },
+    {
+      "cc": "am",
+      "name": "Ermenistan",
+      "slug": "ermenistan",
+      "count": 4
+    },
+    {
+      "cc": "ee",
+      "name": "Estonya",
+      "slug": "estonya",
+      "count": 22
+    },
+    {
+      "cc": "et",
+      "name": "Etiyopya",
+      "slug": "etiyopya",
+      "count": 3
+    },
+    {
+      "cc": "ma",
+      "name": "Fas",
+      "slug": "fas",
+      "count": 9
+    },
+    {
+      "cc": "ph",
+      "name": "Filipinler",
+      "slug": "filipinler",
+      "count": 13
+    },
+    {
+      "cc": "ps",
+      "name": "Filistin Bölgeleri",
+      "slug": "filistinbolgeleri",
+      "count": 21
+    },
+    {
+      "cc": "fi",
+      "name": "Finlandiya",
+      "slug": "finlandiya",
+      "count": 20
+    },
+    {
+      "cc": "fr",
+      "name": "Fransa",
+      "slug": "fransa",
+      "count": 224
+    },
+    {
+      "cc": "gf",
+      "name": "Fransız Guyanası",
+      "slug": "fransizguyanasi",
+      "count": 1
+    },
+    {
+      "cc": "gm",
+      "name": "Gambiya",
+      "slug": "gambiya",
+      "count": 1
+    },
+    {
+      "cc": "gh",
+      "name": "Gana",
+      "slug": "gana",
+      "count": 12
+    },
+    {
+      "cc": "gn",
+      "name": "Gine",
+      "slug": "gine",
+      "count": 10
+    },
+    {
+      "cc": "gp",
+      "name": "Guadeloupe",
+      "slug": "guadeloupe",
+      "count": 5
+    },
+    {
+      "cc": "gu",
+      "name": "Guam",
+      "slug": "guam",
+      "count": 2
+    },
+    {
+      "cc": "gt",
+      "name": "Guatemala",
+      "slug": "guatemala",
+      "count": 66
+    },
+    {
+      "cc": "gy",
+      "name": "Guyana",
+      "slug": "guyana",
+      "count": 4
+    },
+    {
+      "cc": "za",
+      "name": "Güney Afrika",
+      "slug": "guneyafrika",
+      "count": 25
+    },
+    {
+      "cc": "kr",
+      "name": "Güney Kore",
+      "slug": "guneykore",
+      "count": 73
+    },
+    {
+      "cc": "ss",
+      "name": "Güney Sudan",
+      "slug": "guneysudan",
+      "count": 1
+    },
+    {
+      "cc": "ge",
+      "name": "Gürcistan",
+      "slug": "gurcistan",
+      "count": 15
+    },
+    {
+      "cc": "ht",
+      "name": "Haiti",
+      "slug": "haiti",
+      "count": 13
+    },
+    {
+      "cc": "hr",
+      "name": "Hırvatistan",
+      "slug": "hirvatistan",
+      "count": 24
+    },
+    {
+      "cc": "in",
+      "name": "Hindistan",
+      "slug": "hindistan",
+      "count": 781
+    },
+    {
+      "cc": "nl",
+      "name": "Hollanda",
+      "slug": "hollanda",
+      "count": 159
+    },
+    {
+      "cc": "hn",
+      "name": "Honduras",
+      "slug": "honduras",
+      "count": 82
+    },
+    {
+      "cc": "iq",
+      "name": "Irak",
+      "slug": "irak",
+      "count": 58
+    },
+    {
+      "cc": "ir",
+      "name": "İran",
+      "slug": "iran",
+      "count": 114
+    },
+    {
+      "cc": "ie",
+      "name": "İrlanda",
+      "slug": "irlanda",
+      "count": 12
+    },
+    {
+      "cc": "es",
+      "name": "İspanya",
+      "slug": "ispanya",
+      "count": 263
+    },
+    {
+      "cc": "il",
+      "name": "İsrail",
+      "slug": "israil",
+      "count": 75
+    },
+    {
+      "cc": "se",
+      "name": "İsveç",
+      "slug": "isvec",
+      "count": 168
+    },
+    {
+      "cc": "ch",
+      "name": "İsviçre",
+      "slug": "isvicre",
+      "count": 34
+    },
+    {
+      "cc": "it",
+      "name": "İtalya",
+      "slug": "italya",
+      "count": 315
+    },
+    {
+      "cc": "is",
+      "name": "İzlanda",
+      "slug": "izlanda",
+      "count": 4
+    },
+    {
+      "cc": "jm",
+      "name": "Jamaika",
+      "slug": "jamaika",
+      "count": 8
+    },
+    {
+      "cc": "jp",
+      "name": "Japonya",
+      "slug": "japonya",
+      "count": 19
+    },
+    {
+      "cc": "kh",
+      "name": "Kamboçya",
+      "slug": "kambocya",
+      "count": 25
+    },
+    {
+      "cc": "cm",
+      "name": "Kamerun",
+      "slug": "kamerun",
+      "count": 19
+    },
+    {
+      "cc": "ca",
+      "name": "Kanada",
+      "slug": "kanada",
+      "count": 125
+    },
+    {
+      "cc": "me",
+      "name": "Karadağ",
+      "slug": "karadag",
+      "count": 7
+    },
+    {
+      "cc": "bq",
+      "name": "Karayip Hollandası",
+      "slug": "karayiphollandasi",
+      "count": 6
+    },
+    {
+      "cc": "qa",
+      "name": "Katar",
+      "slug": "katar",
+      "count": 62
+    },
+    {
+      "cc": "kz",
+      "name": "Kazakistan",
+      "slug": "kazakistan",
+      "count": 30
+    },
+    {
+      "cc": "ke",
+      "name": "Kenya",
+      "slug": "kenya",
+      "count": 40
+    },
+    {
+      "cc": "cy",
+      "name": "Kıbrıs",
+      "slug": "kibris",
+      "count": 18
+    },
+    {
+      "cc": "kg",
+      "name": "Kırgızistan",
+      "slug": "kirgizistan",
+      "count": 12
+    },
+    {
+      "cc": "co",
+      "name": "Kolombiya",
+      "slug": "kolombiya",
+      "count": 134
+    },
+    {
+      "cc": "cg",
+      "name": "Kongo - Brazavil",
+      "slug": "kongobrazavil",
+      "count": 5
+    },
+    {
+      "cc": "cd",
+      "name": "Kongo - Kinşasa",
+      "slug": "kongokinsasa",
+      "count": 18
+    },
+    {
+      "cc": "xk",
+      "name": "Kosova",
+      "slug": "kosova",
+      "count": 13
+    },
+    {
+      "cc": "cr",
+      "name": "Kosta Rika",
+      "slug": "kostarika",
+      "count": 66
+    },
+    {
+      "cc": "kw",
+      "name": "Kuveyt",
+      "slug": "kuveyt",
+      "count": 14
+    },
+    {
+      "cc": "kp",
+      "name": "Kuzey Kore",
+      "slug": "kuzeykore",
+      "count": 3
+    },
+    {
+      "cc": "mk",
+      "name": "Kuzey Makedonya",
+      "slug": "kuzeymakedonya",
+      "count": 29
+    },
+    {
+      "cc": "cu",
+      "name": "Küba",
+      "slug": "kuba",
+      "count": 4
+    },
+    {
+      "cc": "la",
+      "name": "Laos",
+      "slug": "laos",
+      "count": 9
+    },
+    {
+      "cc": "lv",
+      "name": "Letonya",
+      "slug": "letonya",
+      "count": 11
+    },
+    {
+      "cc": "ly",
+      "name": "Libya",
+      "slug": "libya",
+      "count": 4
+    },
+    {
+      "cc": "lt",
+      "name": "Litvanya",
+      "slug": "litvanya",
+      "count": 13
+    },
+    {
+      "cc": "lb",
+      "name": "Lübnan",
+      "slug": "lubnan",
+      "count": 31
+    },
+    {
+      "cc": "lu",
+      "name": "Lüksemburg",
+      "slug": "luksemburg",
+      "count": 12
+    },
+    {
+      "cc": "hu",
+      "name": "Macaristan",
+      "slug": "macaristan",
+      "count": 153
+    },
+    {
+      "cc": "mw",
+      "name": "Malavi",
+      "slug": "malavi",
+      "count": 1
+    },
+    {
+      "cc": "mv",
+      "name": "Maldivler",
+      "slug": "maldivler",
+      "count": 10
+    },
+    {
+      "cc": "my",
+      "name": "Malezya",
+      "slug": "malezya",
+      "count": 7
+    },
+    {
+      "cc": "ml",
+      "name": "Mali",
+      "slug": "mali",
+      "count": 4
+    },
+    {
+      "cc": "mt",
+      "name": "Malta",
+      "slug": "malta",
+      "count": 7
+    },
+    {
+      "cc": "mq",
+      "name": "Martinik",
+      "slug": "martinik",
+      "count": 6
+    },
+    {
+      "cc": "mx",
+      "name": "Meksika",
+      "slug": "meksika",
+      "count": 177
+    },
+    {
+      "cc": "eg",
+      "name": "Mısır",
+      "slug": "misir",
+      "count": 28
+    },
+    {
+      "cc": "mn",
+      "name": "Moğolistan",
+      "slug": "mogolistan",
+      "count": 37
+    },
+    {
+      "cc": "md",
+      "name": "Moldova",
+      "slug": "moldova",
+      "count": 21
+    },
+    {
+      "cc": "mc",
+      "name": "Monako",
+      "slug": "monako",
+      "count": 3
+    },
+    {
+      "cc": "mr",
+      "name": "Moritanya",
+      "slug": "moritanya",
+      "count": 1
+    },
+    {
+      "cc": "mz",
+      "name": "Mozambik",
+      "slug": "mozambik",
+      "count": 8
+    },
+    {
+      "cc": "mm",
+      "name": "Myanmar (Burma)",
+      "slug": "myanmarburma",
+      "count": 19
+    },
+    {
+      "cc": "na",
+      "name": "Namibya",
+      "slug": "namibya",
+      "count": 2
+    },
+    {
+      "cc": "np",
+      "name": "Nepal",
+      "slug": "nepal",
+      "count": 9
+    },
+    {
+      "cc": "ne",
+      "name": "Nijer",
+      "slug": "nijer",
+      "count": 4
+    },
+    {
+      "cc": "ng",
+      "name": "Nijerya",
+      "slug": "nijerya",
+      "count": 57
+    },
+    {
+      "cc": "ni",
+      "name": "Nikaragua",
+      "slug": "nikaragua",
+      "count": 20
+    },
+    {
+      "cc": "no",
+      "name": "Norveç",
+      "slug": "norvec",
+      "count": 12
+    },
+    {
+      "cc": "uz",
+      "name": "Özbekistan",
+      "slug": "ozbekistan",
+      "count": 8
+    },
+    {
+      "cc": "pk",
+      "name": "Pakistan",
+      "slug": "pakistan",
+      "count": 92
+    },
+    {
+      "cc": "pa",
+      "name": "Panama",
+      "slug": "panama",
+      "count": 23
+    },
+    {
+      "cc": "pg",
+      "name": "Papua Yeni Gine",
+      "slug": "papuayenigine",
+      "count": 1
+    },
+    {
+      "cc": "py",
+      "name": "Paraguay",
+      "slug": "paraguay",
+      "count": 68
+    },
+    {
+      "cc": "pe",
+      "name": "Peru",
+      "slug": "peru",
+      "count": 183
+    },
+    {
+      "cc": "pl",
+      "name": "Polonya",
+      "slug": "polonya",
+      "count": 121
+    },
+    {
+      "cc": "pt",
+      "name": "Portekiz",
+      "slug": "portekiz",
+      "count": 57
+    },
+    {
+      "cc": "pr",
+      "name": "Porto Riko",
+      "slug": "portoriko",
+      "count": 26
+    },
+    {
+      "cc": "ro",
+      "name": "Romanya",
+      "slug": "romanya",
+      "count": 208
+    },
+    {
+      "cc": "rw",
+      "name": "Ruanda",
+      "slug": "ruanda",
+      "count": 7
+    },
+    {
+      "cc": "ru",
+      "name": "Rusya",
+      "slug": "rusya",
+      "count": 442
+    },
+    {
+      "cc": "kn",
+      "name": "Saint Kitts ve Nevis",
+      "slug": "saintkittsvenevis",
+      "count": 3
+    },
+    {
+      "cc": "lc",
+      "name": "Saint Lucia",
+      "slug": "saintlucia",
+      "count": 2
+    },
+    {
+      "cc": "vc",
+      "name": "Saint Vincent ve Grenadinler",
+      "slug": "saintvincentvegrenadinler",
+      "count": 1
+    },
+    {
+      "cc": "ws",
+      "name": "Samoa",
+      "slug": "samoa",
+      "count": 1
+    },
+    {
+      "cc": "sm",
+      "name": "San Marino",
+      "slug": "sanmarino",
+      "count": 2
+    },
+    {
+      "cc": "sn",
+      "name": "Senegal",
+      "slug": "senegal",
+      "count": 15
+    },
+    {
+      "cc": "rs",
+      "name": "Sırbistan",
+      "slug": "sirbistan",
+      "count": 34
+    },
+    {
+      "cc": "sl",
+      "name": "Sierra Leone",
+      "slug": "sierraleone",
+      "count": 1
+    },
+    {
+      "cc": "sg",
+      "name": "Singapur",
+      "slug": "singapur",
+      "count": 24
+    },
+    {
+      "cc": "sx",
+      "name": "Sint Maarten",
+      "slug": "sintmaarten",
+      "count": 6
+    },
+    {
+      "cc": "sk",
+      "name": "Slovakya",
+      "slug": "slovakya",
+      "count": 63
+    },
+    {
+      "cc": "si",
+      "name": "Slovenya",
+      "slug": "slovenya",
+      "count": 11
+    },
+    {
+      "cc": "so",
+      "name": "Somali",
+      "slug": "somali",
+      "count": 8
+    },
+    {
+      "cc": "lk",
+      "name": "Sri Lanka",
+      "slug": "srilanka",
+      "count": 21
+    },
+    {
+      "cc": "sd",
+      "name": "Sudan",
+      "slug": "sudan",
+      "count": 5
+    },
+    {
+      "cc": "sr",
+      "name": "Surinam",
+      "slug": "surinam",
+      "count": 2
+    },
+    {
+      "cc": "sy",
+      "name": "Suriye",
+      "slug": "suriye",
+      "count": 11
+    },
+    {
+      "cc": "sa",
+      "name": "Suudi Arabistan",
+      "slug": "suudiarabistan",
+      "count": 61
+    },
+    {
+      "cc": "cl",
+      "name": "Şili",
+      "slug": "sili",
+      "count": 203
+    },
+    {
+      "cc": "tj",
+      "name": "Tacikistan",
+      "slug": "tacikistan",
+      "count": 14
+    },
+    {
+      "cc": "tz",
+      "name": "Tanzanya",
+      "slug": "tanzanya",
+      "count": 7
+    },
+    {
+      "cc": "th",
+      "name": "Tayland",
+      "slug": "tayland",
+      "count": 70
+    },
+    {
+      "cc": "tw",
+      "name": "Tayvan",
+      "slug": "tayvan",
+      "count": 28
+    },
+    {
+      "cc": "tg",
+      "name": "Togo",
+      "slug": "togo",
+      "count": 11
+    },
+    {
+      "cc": "tt",
+      "name": "Trinidad ve Tobago",
+      "slug": "trinidadvetobago",
+      "count": 8
+    },
+    {
+      "cc": "tn",
+      "name": "Tunus",
+      "slug": "tunus",
+      "count": 9
+    },
+    {
+      "cc": "tr",
+      "name": "Türkiye",
+      "slug": "turkiye",
+      "count": 170
+    },
+    {
+      "cc": "tm",
+      "name": "Türkmenistan",
+      "slug": "turkmenistan",
+      "count": 8
+    },
+    {
+      "cc": "ug",
+      "name": "Uganda",
+      "slug": "uganda",
+      "count": 27
+    },
+    {
+      "cc": "ua",
+      "name": "Ukrayna",
+      "slug": "ukrayna",
+      "count": 138
+    },
+    {
+      "cc": "om",
+      "name": "Umman",
+      "slug": "umman",
+      "count": 5
+    },
+    {
+      "cc": "uy",
+      "name": "Uruguay",
+      "slug": "uruguay",
+      "count": 12
+    },
+    {
+      "cc": "jo",
+      "name": "Ürdün",
+      "slug": "urdun",
+      "count": 20
+    },
+    {
+      "cc": "va",
+      "name": "Vatikan",
+      "slug": "vatikan",
+      "count": 1
+    },
+    {
+      "cc": "ve",
+      "name": "Venezuela",
+      "slug": "venezuela",
+      "count": 82
+    },
+    {
+      "cc": "vn",
+      "name": "Vietnam",
+      "slug": "vietnam",
+      "count": 99
+    },
+    {
+      "cc": "ye",
+      "name": "Yemen",
+      "slug": "yemen",
+      "count": 8
+    },
+    {
+      "cc": "nc",
+      "name": "Yeni Kaledonya",
+      "slug": "yenikaledonya",
+      "count": 1
+    },
+    {
+      "cc": "nz",
+      "name": "Yeni Zelanda",
+      "slug": "yenizelanda",
+      "count": 12
+    },
+    {
+      "cc": "gr",
+      "name": "Yunanistan",
+      "slug": "yunanistan",
+      "count": 73
+    },
+    {
+      "cc": "zw",
+      "name": "Zimbabve",
+      "slug": "zimbabve",
+      "count": 1
+    }
+  ]
+}

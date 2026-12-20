@@ -1,0 +1,117 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="ACNN.ng@SD" tvg-logo="https://i.imgur.com/91JLpxr.png" group-title="Religious",ACNN (480p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/acnn.ng
+#EXTINF:-1 tvg-id="AfricaTV3.ng@SD" tvg-logo="https://i.imgur.com/iibE9WL.png" group-title="Religious",Africa TV3 (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/world/africatv3.ng
+#EXTINF:-1 tvg-id="AMusicChannel.ng@SD" tvg-logo="https://i.imgur.com/06zuf64.png" group-title="Music",AMusic Channel (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/amusicchannel.ng
+#EXTINF:-1 tvg-id="ApprovalTV.ng@HD" tvg-logo="https://storage.approvaltv.com/2026/03/approvallogo.png" http-referrer="https://live.approvaltv.com/" group-title="General;Religious",Approval TV (720p)
+#EXTVLCOPT:http-referrer=https://live.approvaltv.com/
+https://echo-tv.mehmetbahar196842.workers.dev/world/approvaltv.ng
+#EXTINF:-1 tvg-id="BCSStarCrossTV.ng@SD" tvg-logo="https://i.imgur.com/VKv1Y6p.png" group-title="General",BCS StarCross TV (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/bcsstarcrosstv.ng
+#EXTINF:-1 tvg-id="BrideTV.ng@SD" tvg-logo="https://i.imgur.com/snZMucg.png" group-title="Undefined",Bride TV (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/bridetv.ng
+#EXTINF:-1 tvg-id="CaughtUpTV.ng@SD" tvg-logo="https://i.imgur.com/7jeoulU.png" group-title="Religious",Caught-Up TV (480p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/world/caughtuptv.ng
+#EXTINF:-1 tvg-id="Channels24.ng@SD" tvg-logo="https://i.imgur.com/ww5zNmY.png" group-title="News",Channels 24
+https://echo-tv.mehmetbahar196842.workers.dev/world/channels24.ng
+#EXTINF:-1 tvg-id="ChannelsTV.ng@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/7/76/Channels_TV.jpg" group-title="News",Channels TV
+https://echo-tv.mehmetbahar196842.workers.dev/world/channelstv.ng
+#EXTINF:-1 tvg-id="ChosenTVEnglish.ng@SD" tvg-logo="" group-title="Religious",Chosen TV English (360p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/chosentvenglish.ng
+#EXTINF:-1 tvg-id="cLoveworldTV.ng@SD" tvg-logo="https://i.imgur.com/MKKap2F.png" group-title="Religious",cLoveworld TV (480p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/cloveworldtv.ng
+#EXTINF:-1 tvg-id="CozaTV.ng@SD" tvg-logo="https://i.imgur.com/QVBdpuF.png" group-title="Religious",Coza TV (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/cozatv.ng
+#EXTINF:-1 tvg-id="DondeDieuTV.ng@SD" tvg-logo="https://fan-club-cine.dondedieu.live/assets/logo-tsA66aHQ.jpg" group-title="General",Don de Dieu TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/dondedieutv.ng
+#EXTINF:-1 tvg-id="DunamisTV.ng@SD" tvg-logo="https://i.imgur.com/thGAXeM.png" group-title="Religious",Dunamis TV (576p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/world/dunamistv.ng
+#EXTINF:-1 tvg-id="FlameTV.ng@SD" tvg-logo="https://i.imgur.com/ORKcnzr.png" group-title="Religious",Flame TV (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/flametv.ng
+#EXTINF:-1 tvg-id="FortisTV.ng@SD" tvg-logo="https://i.imgur.com/HoO9Urd.jpg" group-title="General",Fortis TV
+https://echo-tv.mehmetbahar196842.workers.dev/world/fortistv.ng
+#EXTINF:-1 tvg-id="FoursquareTV.ng@SD" tvg-logo="https://i.imgur.com/ORer9ag.png" group-title="Religious",Foursquare TV (360p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/world/foursquaretv.ng
+#EXTINF:-1 tvg-id="GalaxyTV.ng@SD" tvg-logo="https://i.imgur.com/BV0JuyX.png" group-title="News",Galaxy TV (Nigeria) (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/galaxytv.ng
+#EXTINF:-1 tvg-id="HMTV.ng@SD" tvg-logo="https://watchhmtv.com/hmtv_logo.svg" group-title="Music",HMTV (Nigeria) (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/hmtv.ng
+#EXTINF:-1 tvg-id="ItageTV.ng@SD" tvg-logo="https://i.imgur.com/FP1aUPw.jpg" group-title="Movies",Itage TV (480p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/itagetv.ng
+#EXTINF:-1 tvg-id="KingsviewTV.ng@SD" tvg-logo="https://i.imgur.com/py1XOXX.png" group-title="Entertainment",Kingsview TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/kingsviewtv.ng
+#EXTINF:-1 tvg-id="LN247.ng@SD" tvg-logo="https://i.imgur.com/s6PUehQ.jpg" group-title="News",LN247 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/ln247.ng
+#EXTINF:-1 tvg-id="LoveWorldArabic.ng@SD" tvg-logo="https://i.imgur.com/KYMjRjK.png" group-title="Religious",LoveWorld Arabic (360p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/loveworldarabic.ng
+#EXTINF:-1 tvg-id="LoveWorldPersia.ng@SD" tvg-logo="https://i.imgur.com/Vd2xPxh.png" group-title="Religious",LoveWorld Persia (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/loveworldpersia.ng
+#EXTINF:-1 tvg-id="LoveWorldUK.ng@SD" tvg-logo="https://i.imgur.com/JgHbDmF.png" group-title="Religious",LoveWorld UK (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/world/loveworlduk.ng
+#EXTINF:-1 tvg-id="LoveWorldUSA.ng@SD" tvg-logo="" group-title="Religious",LoveWorld USA (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/loveworldusa.ng
+#EXTINF:-1 tvg-id="LoveworldSAT.ng@SD" tvg-logo="https://i.imgur.com/Fg65XCS.png" group-title="Religious",LoveworldSAT (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/loveworldsat.ng
+#EXTINF:-1 tvg-id="MastersTV.ng@SD" tvg-logo="" group-title="Religious",Master's TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/masterstv.ng
+#EXTINF:-1 tvg-id="MoreGraceTV.ng@SD" tvg-logo="https://i.imgur.com/DNTeCQt.png" group-title="Religious",More Grace TV (410p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/world/moregracetv.ng
+#EXTINF:-1 tvg-id="NewVisionTV.ng@SD" tvg-logo="" group-title="Religious",New Vision TV (360p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/newvisiontv.ng
+#EXTINF:-1 tvg-id="NewsCentral.ng@SD" tvg-logo="https://i.imgur.com/qvCgI8N.png" group-title="News",News Central (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/newscentral.ng
+#EXTINF:-1 tvg-id="Nigbati.ng@SD" tvg-logo="" group-title="Culture",Nigbati (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/world/nigbati.ng
+#EXTINF:-1 tvg-id="NTAInternational.ng@SD" tvg-logo="https://i.imgur.com/mN8j8CR.png" group-title="Culture",NTA International (576p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/world/ntainternational.ng
+#EXTINF:-1 tvg-id="OgunStateTV.ng@SD" tvg-logo="https://i.imgur.com/5Rmj1Pc.png" group-title="General",Ogun State TV (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/ogunstatetv.ng
+#EXTINF:-1 tvg-id="OSBCTV.ng@SD" tvg-logo="https://i.imgur.com/lj9WEq8.png" http-referrer="https://odysee.com/" group-title="General",OSBC TV (480p)
+#EXTVLCOPT:http-referrer=https://odysee.com/
+https://echo-tv.mehmetbahar196842.workers.dev/world/osbctv.ng
+#EXTINF:-1 tvg-id="PhenomenalLifeTV.ng@SD" tvg-logo="https://i.imgur.com/JHbhLuK.jpg" group-title="Religious",Phenomenal Life TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/phenomenallifetv.ng
+#EXTINF:-1 tvg-id="PlusTVAfrica.ng@SD" tvg-logo="https://i.imgur.com/6RT3yao.png" group-title="Undefined",Plus TV Africa (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/world/plustvafrica.ng
+#EXTINF:-1 tvg-id="QausainTV.ng@SD" tvg-logo="https://i.ibb.co/N70QyQ7/Qausain-TV-logo.png" group-title="Culture",Qausain TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/qausaintv.ng
+#EXTINF:-1 tvg-id="QuestTV.ng@SD" tvg-logo="https://i.imgur.com/4ATTIQi.png" group-title="Undefined",Quest TV (240p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/world/questtv.ng
+#EXTINF:-1 tvg-id="RapidTV.ng@SD" tvg-logo="https://i.imgur.com/FkMNcj1.jpeg" group-title="General",Rapid TV (480p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/rapidtv.ng
+#EXTINF:-1 tvg-id="RaveTV.ng@SD" tvg-logo="https://i.imgur.com/pXKQE0G.png" group-title="Undefined",Rave TV (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/ravetv.ng
+#EXTINF:-1 tvg-id="SalvationTV.ng@SD" tvg-logo="https://i.imgur.com/Nb08dfK.png" group-title="Undefined",Salvation TV (Nigeria) (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/salvationtv.ng
+#EXTINF:-1 tvg-id="SilverbirdNews24.ng@SD" tvg-logo="https://i.imgur.com/9jcV9oG.png" group-title="News",Silverbird News 24 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/silverbirdnews24.ng
+#EXTINF:-1 tvg-id="SoundcityTV.ng@SD" tvg-logo="https://i.imgur.com/fKtPcT4.png" group-title="Undefined",Soundcity TV
+https://echo-tv.mehmetbahar196842.workers.dev/world/soundcitytv.ng
+#EXTINF:-1 tvg-id="SunnaTV.ng@SD" tvg-logo="https://i.imgur.com/K2Snk2T.png" group-title="Undefined",Sunna TV (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/sunnatv.ng
+#EXTINF:-1 tvg-id="SuperscreenTV.ng@SD" tvg-logo="https://i.imgur.com/uTNmSWE.png" group-title="Culture;Family",Superscreen TV (412p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/superscreentv.ng
+#EXTINF:-1 tvg-id="SynagogueTV.ng@SD" tvg-logo="https://i.imgur.com/MOaBr9M.png" group-title="Undefined",Synagogue TV (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/synagoguetv.ng
+#EXTINF:-1 tvg-id="TeleRegencyTV.ng@SD" tvg-logo="https://teleregency.tv/logo-white.png" group-title="General",Tele Regency TV (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/teleregencytv.ng
+#EXTINF:-1 tvg-id="TVWEST.ng@HD" tvg-logo="https://tvwest.ng/wp-content/uploads/2026/07/cropped-TW.jpg" group-title="General",TV-WEST (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/world/tvwest.ng
+#EXTINF:-1 tvg-id="TVC.ng@SD" tvg-logo="https://i.imgur.com/ReV8R5S.png" group-title="Undefined",TVC (Nigeria) (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/tvc.ng
+#EXTINF:-1 tvg-id="UTVAfrica.ng@SD" tvg-logo="https://www.utvafrica.com/images/utv-logo.png" group-title="General",UTV Africa (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/utvafrica.ng
+#EXTINF:-1 tvg-id="WaffiTV.ng@SD" tvg-logo="https://i.imgur.com/3uEuzVH.jpeg" group-title="General",Waffi TV (240p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/waffitv.ng
+#EXTINF:-1 tvg-id="WapTV.ng@SD" tvg-logo="https://i.imgur.com/Djng8pI.png" group-title="Undefined",Wap TV (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/world/waptv.ng
+#EXTINF:-1 tvg-id="WazobiaMaxTVNigeria.ng@SD" tvg-logo="https://i.imgur.com/IeioxBp.png" group-title="Undefined",Wazobia Max TV Nigeria (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/wazobiamaxtvnigeria.ng
+#EXTINF:-1 tvg-id="WazobiaMaxTVPortHarcourt.ng@SD" tvg-logo="https://rndcdn.dstv.com/dstvcms/2016/10/20/WazobiaMaz_new4-4logo_001_xlrg.png" group-title="Undefined",Wazobia Max TV Port-Harcourt (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/wazobiamaxtvportharcourt.ng
+#EXTINF:-1 tvg-id="WholeWordTV.ng@SD" tvg-logo="https://i.imgur.com/71MRtuK.png" group-title="Religious",Whole Word TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/wholewordtv.ng
+#EXTINF:-1 tvg-id="YobeTV.ng@SD" tvg-logo="https://ytv.ng/images/yobe/ytv-logo.jpg" group-title="General",Yobe TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/yobetv.ng

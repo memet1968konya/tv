@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="BujaTV.bi@SD" tvg-logo="https://i.imgur.com/uUTyqNO.png" group-title="Entertainment",Buja TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/bujatv.bi
+#EXTINF:-1 tvg-id="RTNBDivertissement.bi@SD" tvg-logo="https://i.imgur.com/vNCVLuO.png" group-title="Entertainment",RTNB Divertissement
+https://echo-tv.mehmetbahar196842.workers.dev/world/rtnbdivertissement.bi
+#EXTINF:-1 tvg-id="RTNBTV.bi@SD" tvg-logo="https://i.imgur.com/xfR5P9F.png" group-title="General",RTNB TV
+https://echo-tv.mehmetbahar196842.workers.dev/world/rtnbtv.bi

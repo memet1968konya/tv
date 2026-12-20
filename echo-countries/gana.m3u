@@ -1,0 +1,26 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="AdinkraTV.gh@SD" tvg-logo="https://i.imgur.com/uwuSXJ8.png" group-title="Undefined",Adinkra TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/adinkratv.gh
+#EXTINF:-1 tvg-id="AmenuveveTV.gh@SD" tvg-logo="https://i.imgur.com/dnnwFvd.png" group-title="Religious",Amenuveve TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/amenuvevetv.gh
+#EXTINF:-1 tvg-id="APTV.gh@SD" tvg-logo="https://i.imgur.com/Oky18bX.png" group-title="Entertainment",AP TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/aptv.gh
+#EXTINF:-1 tvg-id="GTV.gh@SD" tvg-logo="https://i.imgur.com/5cFLWKO.png" http-referrer="https://liveghanatv.com/" group-title="General",GTV (Ghana) (540p)
+#EXTVLCOPT:http-referrer=https://liveghanatv.com/
+https://echo-tv.mehmetbahar196842.workers.dev/world/gtv.gh
+#EXTINF:-1 tvg-id="HopeChannelGhana.gh@SD" tvg-logo="https://i.imgur.com/d1P9ekm.png" group-title="Religious",Hope Channel Ghana (480p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/hopechannelghana.gh
+#EXTINF:-1 tvg-id="LixdofTV.gh@SD" tvg-logo="https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Lixdof%20TV.jpeg" group-title="General",Lixdof TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/lixdoftv.gh
+#EXTINF:-1 tvg-id="MOGPATV.gh@SD" tvg-logo="https://i.imgur.com/34PmVAq.png" group-title="Religious",MOGPA TV
+https://echo-tv.mehmetbahar196842.workers.dev/world/mogpatv.gh
+#EXTINF:-1 tvg-id="MOGPATVPlus.gh@SD" tvg-logo="https://i.imgur.com/0YLSM3R.png" group-title="Religious",MOGPA TV Plus
+https://echo-tv.mehmetbahar196842.workers.dev/world/mogpatvplus.gh
+#EXTINF:-1 tvg-id="OTV.gh@SD" tvg-logo="https://pbs.twimg.com/profile_images/1034118312437919744/emeWo-ag_400x400.jpg" group-title="Entertainment",OTV (Ghana) (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/otv.gh
+#EXTINF:-1 tvg-id="PentTV.gh@SD" tvg-logo="https://i.imgur.com/Jw6d3dR.png" group-title="Religious",Pent TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/penttv.gh
+#EXTINF:-1 tvg-id="ResurrectionTV.gh@SD" tvg-logo="https://i.imgur.com/IncyJW8.png" group-title="Undefined",Resurrection TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/resurrectiontv.gh
+#EXTINF:-1 tvg-id="TV3.gh@SD" tvg-logo="https://i.imgur.com/8t967Hq.png" group-title="Undefined",TV3 (Ghana) (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/tv3.gh

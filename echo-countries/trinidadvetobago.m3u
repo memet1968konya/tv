@@ -1,0 +1,17 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="AtlanticTV.tt@SD" tvg-logo="https://trinicricket.com/logo" group-title="Entertainment",Atlantic TV [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/world/atlantictv.tt
+#EXTINF:-1 tvg-id="BizzTV.tt@SD" tvg-logo="https://i.imgur.com/UxHaJNR.png" group-title="Lifestyle",Bizz TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/bizztv.tt
+#EXTINF:-1 tvg-id="RiddimHopeTV.tt@SD" tvg-logo="https://i.imgur.com/c27k0Bd.png" group-title="Religious",Riddim & Hope TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/riddimhopetv.tt
+#EXTINF:-1 tvg-id="SankhyaTV.tt@SD" tvg-logo="https://i.ibb.co/Dgv6PvM/STV-NEW-LOGO-WITH-WHITE-SHADOW.png" group-title="Religious",Sankhya TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/sankhyatv.tt
+#EXTINF:-1 tvg-id="ScorchTV.tt@SD" tvg-logo="https://i.imgur.com/CNszwj1.png" group-title="Music",Scorch TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/scorchtv.tt
+#EXTINF:-1 tvg-id="SmashRadioTT.tt@HD" tvg-logo="https://webtv.smashradiott.com/__l5e/assets-v1/a6ab6eca-c330-4710-8e62-8dc07b29e91c/smash-logo.png" group-title="Entertainment;Music",Smash Radio TT (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/smashradiott.tt
+#EXTINF:-1 tvg-id="TheIslamicNetwork.tt@SD" tvg-logo="https://i.imgur.com/EtQolw6.png" group-title="Religious",The Islamic Network (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/theislamicnetwork.tt
+#EXTINF:-1 tvg-id="TrinityTV.tt@SD" tvg-logo="https://i.imgur.com/69igLlk.png" group-title="Religious",Trinity TV (480p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/world/trinitytv.tt

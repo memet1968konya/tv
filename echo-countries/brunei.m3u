@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="RTBGo.bn@SD" tvg-logo="https://i.imgur.com/CGlzsD5.png" group-title="General",RTB Go (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/rtbgo.bn
+#EXTINF:-1 tvg-id="RTBSukmaindera.bn@SD" tvg-logo="https://i.imgur.com/WpMGnTr.png" group-title="General",RTB Sukmaindera (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/rtbsukmaindera.bn

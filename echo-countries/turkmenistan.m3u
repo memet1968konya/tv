@@ -1,0 +1,17 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="AltynAsyr.tm@SD" tvg-logo="https://i.imgur.com/D7RBtZ2.png" group-title="General",Altyn Asyr (406p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/world/altynasyr.tm
+#EXTINF:-1 tvg-id="ArkadagTV.tm@SD" tvg-logo="https://i.imgur.com/JdEb4Ug.png" group-title="General",Arkadag TV (406p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/world/arkadagtv.tm
+#EXTINF:-1 tvg-id="Asgabat.tm@SD" tvg-logo="https://i.imgur.com/EzjR1vo.png" group-title="General",Asgabat (406p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/world/asgabat.tm
+#EXTINF:-1 tvg-id="Miras.tm@SD" tvg-logo="https://i.imgur.com/pWbJzr9.png" group-title="Culture",Miras (406p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/world/miras.tm
+#EXTINF:-1 tvg-id="TurkmenOwazy.tm@SD" tvg-logo="https://i.imgur.com/Ap7l2jC.png" group-title="Music",Turkmen Owazy (406p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/world/turkmenowazy.tm
+#EXTINF:-1 tvg-id="Turkmenistan.tm@SD" tvg-logo="https://i.imgur.com/iBBpBx4.png" group-title="General",Turkmenistan (406p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/world/turkmenistan.tm
+#EXTINF:-1 tvg-id="TurkmenistanSport.tm@SD" tvg-logo="https://i.imgur.com/n6vITLu.png" group-title="Sports",Turkmenistan Sport (406p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/world/turkmenistansport.tm
+#EXTINF:-1 tvg-id="Yaslyk.tm@SD" tvg-logo="https://i.imgur.com/QVWBNGM.png" group-title="Education",Yaslyk (406p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/world/yaslyk.tm

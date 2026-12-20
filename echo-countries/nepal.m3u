@@ -1,0 +1,19 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="CapitalTVHD.np@SD" tvg-logo="https://i.imgur.com/hb4bq1t.png" group-title="General",Capital TV HD (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/capitaltvhd.np
+#EXTINF:-1 tvg-id="DivyaDarshanTV.np@SD" tvg-logo="https://i.ibb.co/WWn5gFnp/Divya-Darshan-TV-HD.png" group-title="Religious",Divya Darshan TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/divyadarshantv.np
+#EXTINF:-1 tvg-id="IndigenousTelevision.np@SD" tvg-logo="https://i.ibb.co/2MByL1X/indigenous-television.png" group-title="General",Indigenous Television (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/indigenoustelevision.np
+#EXTINF:-1 tvg-id="KantipurMax.np@SD" tvg-logo="https://i.imgur.com/EZUyzhG.jpg" group-title="Movies",Kantipur Max [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/world/kantipurmax.np
+#EXTINF:-1 tvg-id="KantipurTV.np@HD" tvg-logo="https://i.imgur.com/HEVo2Gc.png" group-title="General",Kantipur TV
+https://echo-tv.mehmetbahar196842.workers.dev/world/kantipurtv.np
+#EXTINF:-1 tvg-id="MithilaNepalTV.np@SD" tvg-logo="https://i.ibb.co/CWn3fH9/1689333550464.jpg" group-title="General",Mithila Nepal TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/mithilanepaltv.np
+#EXTINF:-1 tvg-id="Public4KTV.np@HD" tvg-logo="https://i.imgur.com/JxEzgDP.png" group-title="Entertainment",Public 4K TV HD
+https://echo-tv.mehmetbahar196842.workers.dev/world/public4ktv.np
+#EXTINF:-1 tvg-id="RayTVHD.np@HD" tvg-logo="https://i.ibb.co/HpXHd5bQ/Ray-TV-HD.png" group-title="Entertainment;General",Ray TV HD
+https://echo-tv.mehmetbahar196842.workers.dev/world/raytvhd.np
+#EXTINF:-1 tvg-id="TVTodayJanakpur.np@SD" tvg-logo="https://i.imgur.com/5fZF69m.png" group-title="Entertainment;General",TV Today Janakpur
+https://echo-tv.mehmetbahar196842.workers.dev/world/tvtodayjanakpur.np

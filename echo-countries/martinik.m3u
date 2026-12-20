@@ -1,0 +1,13 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="FUSIONTV.mq@SD" tvg-logo="https://i.imgur.com/WMrYEgH.png" group-title="Music",FUSION TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/fusiontv.mq
+#EXTINF:-1 tvg-id="IdentiteTeleCaraibes.mq@SD" tvg-logo="https://i.imgur.com/Atsf6Cd.png" group-title="Music",Identite Tele Caraibes (548p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/identitetelecaraibes.mq
+#EXTINF:-1 tvg-id="TeleZoukla.mq@SD" tvg-logo="https://i.imgur.com/lWYKgPC.png" group-title="Music",Tele Zoukla
+https://echo-tv.mehmetbahar196842.workers.dev/world/telezoukla.mq
+#EXTINF:-1 tvg-id="TVFamille.mq@SD" tvg-logo="https://i.imgur.com/Kbfihk5.png" group-title="Family;Religious",TV Famille (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/tvfamille.mq
+#EXTINF:-1 tvg-id="ViaATV.mq@SD" tvg-logo="https://i.imgur.com/Ua6rOXo.png" group-title="General",ViaATV (1080p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/world/viaatv.mq
+#EXTINF:-1 tvg-id="ZitataTV.mq@SD" tvg-logo="https://i.imgur.com/KJmefse.png" group-title="General",Zitata TV
+https://echo-tv.mehmetbahar196842.workers.dev/world/zitatatv.mq
