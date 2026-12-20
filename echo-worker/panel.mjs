@@ -23,7 +23,7 @@ async function gate(req,env,url){
  const post=req.method==="POST";
  if(post && req.headers.get("Origin")!==url.origin)return reply(403,"İstek reddedildi.");
  if(url.pathname==="/cikis")return post?redirect("",0):reply(405,"");
- if(!env.PANEL_USER || env.PANEL_USER.length>100 || !env.PANEL_PASS || env.PANEL_PASS.length<20 || env.PANEL_PASS.length>256)return reply(503,"Panel giriş ayarları eksik.");
+ if(!env.PANEL_USER || env.PANEL_USER.length>100 || !env.PANEL_PASS || Array.from(env.PANEL_PASS).length<12 || env.PANEL_PASS.length>256)return reply(503,"Panel giriş ayarları eksik.");
  const hmac={name:"HMAC",hash:"SHA-256"};
  const key=await crypto.subtle.importKey("raw",enc.encode(env.PANEL_PASS),hmac,false,["sign","verify"]);
  const scope=JSON.stringify([url.origin,env.PANEL_USER]);
