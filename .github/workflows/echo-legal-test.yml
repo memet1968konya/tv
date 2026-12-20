@@ -14,8 +14,8 @@ jobs:
         shell: python
         run: |
           import subprocess, re, pathlib, os
-          for proto in ['https','http']:
-              url=proto+'://stream.tvcdn.net/lists/tr.m3u'
+          for proto in ['https']:
+              url=proto+'://streams.uzunmuhalefet.com/lists/tr.m3u'
               p=subprocess.run(['curl','-sSL','--proto','=http,https','--max-redirs','4','--max-time','40','--max-filesize','25000000','-o','test.tmp','-w','%{http_code}',url],capture_output=True,text=True)
               print(proto,'HTTP',p.stdout,'curl',p.returncode,flush=True)
               if p.returncode or p.stdout!='200':
