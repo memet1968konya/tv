@@ -17,11 +17,16 @@ h1{font-size:27px;margin:32px 0 22px;letter-spacing:-.7px}label{font-size:14px;c
 <p role="alert">${message}</p><button>Giriş yap</button></form><small>Oturum süresi 8 saat</small></main></html>`;
 
 async function gate(req,env,url){
- const headers={"Cache-Control":"private, no-store","X-Content-Type-Options":"nosniff","Referrer-Policy":"no-referrer","X-Frame-Options":"DENY","Content-Security-Policy":"default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src https://flagcdn.com; connect-src 'self'; form-action 'self'; frame-ancestors 'none'; base-uri 'none'","Content-Type":"text/html; charset=utf-8"};
+ const headers={"Cache-Control":"private, no-store","X-Content-Type-Options":"nosniff","Referrer-Policy":"same-origin","X-Frame-Options":"DENY","Content-Security-Policy":"default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src https://flagcdn.com; connect-src 'self'; form-action 'self'; frame-ancestors 'none'; base-uri 'none'","Content-Type":"text/html; charset=utf-8"};
  const reply=(s,msg)=>new Response(req.method==="HEAD"?null:msg,{status:s,headers});
  const redirect=(value,age)=>new Response(null,{status:303,headers:{...headers,Location:"/","Set-Cookie":cookieName+"="+value+"; Path=/; Secure; HttpOnly; SameSite=Lax; Max-Age="+age}});
  const post=req.method==="POST";
- if(post && req.headers.get("Origin")!==url.origin)return reply(403,"İstek reddedildi.");
+ if(post){
+   const origin=req.headers.get("Origin");
+   const site=req.headers.get("Sec-Fetch-Site");
+   const local=(origin===url.origin || ((origin===null || origin==="null") && site==="same-origin"));
+   if(!local || (site && site!=="same-origin"))return reply(403,login("İstek doğrulanamadı. Paneli yeni sekmede açıp tekrar deneyin."));
+ }
  if(url.pathname==="/cikis")return post?redirect("",0):reply(405,"");
  if(!env.PANEL_USER || env.PANEL_USER.length>100 || !env.PANEL_PASS || env.PANEL_PASS.length>256)return reply(503,"Panel giriş ayarları eksik.");
  const hmac={name:"HMAC",hash:"SHA-256"};
