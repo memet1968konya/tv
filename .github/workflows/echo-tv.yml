@@ -1,0 +1,146 @@
+name: ECHO TV
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 */6 * * *'
+  push:
+    branches: [master]
+    paths: ['.github/workflows/echo-tv.yml']
+permissions:
+  contents: read
+concurrency: echo-tv
+jobs:
+  collect:
+    if: github.repository == 'memet1968konya/tv' && github.ref == 'refs/heads/master'
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Fetch and check playlists
+        shell: python
+        run: |
+          import json, socket, ipaddress, hashlib, subprocess, time
+          from pathlib import Path
+          from urllib.request import urlopen
+          from urllib.parse import urlsplit
+          from concurrent.futures import ThreadPoolExecutor
+
+          def parse(text):
+              lines = text.lstrip('\ufeff').splitlines()
+              if not lines or not lines[0].startswith('#EXTM3U'):
+                  raise ValueError('M3U header missing')
+              rows, block = [], []
+              for line in lines[1:]:
+                  line = line.strip()
+                  if not line:
+                      continue
+                  if line.startswith('#EXTINF:'):
+                      if block:
+                          raise ValueError('Missing stream URL')
+                      block = [line]
+                  elif block:
+                      block.append(line)
+                      if not line.startswith('#'):
+                          rows.append(block)
+                          block = []
+              if block:
+                  raise ValueError('Truncated M3U')
+              return lines[0], rows
+
+          def probe(url):
+              # Check only public HTTP(S) endpoints, without credentials or redirects.
+              try:
+                  u = urlsplit(url)
+                  if u.scheme not in ('http','https') or u.username is not None or not u.hostname:
+                      return None
+                  host = u.hostname.encode('idna').decode()
+                  port = u.port or (443 if u.scheme == 'https' else 80)
+                  if port not in (80,443) or any(c not in 'abcdefghijklmnopqrstuvwxyz0123456789.-' for c in host):
+                      return None
+                  ip = socket.getaddrinfo(host,port,socket.AF_INET,socket.SOCK_STREAM)[0][4][0]
+                  addr = ipaddress.ip_address(ip)
+                  if not addr.is_global or addr.is_multicast or ip == '168.63.129.16':
+                      return None
+                  result = subprocess.run(['curl','-q','-gs','--proto','=http,https','--noproxy','*',
+                      '--resolve',f'{host}:{port}:{ip}','--connect-timeout','4','--max-time','8',
+                      '--max-filesize','131072','-o','/dev/null','-w','%{http_code}:%{size_download}',
+                      '--url',url],capture_output=True,timeout=11)
+                  code, size = result.stdout.decode().split(':')
+                  if code in ('404','410') or result.returncode in (7,28) and code == '000':
+                      return False
+                  if code in ('200','206') and int(size)>0:
+                      return True
+              except (OSError,ValueError,subprocess.TimeoutExpired):
+                  pass
+              return None
+
+          sources = {'almanya':'countries/de','turkiye':'countries/tr','dunya':'index'}
+          lists = {}
+          for name, src in sources.items():
+              with urlopen('https://iptv-org.github.io/iptv/'+src+'.m3u',timeout=60) as response:
+                  header, rows = parse(response.read().decode('utf-8-sig'))
+              if len(rows) < (1000 if name=='dunya' else 30):
+                  raise ValueError('Incomplete playlist '+name)
+              lists[name] = header, rows
+
+          urls = sorted({row[-1] for _, rows in lists.values() for row in rows})
+          state = Path('echo-health.json')
+          old = json.loads(state.read_text()) if state.exists() else {}
+          now = int(time.time())
+          def key(url):
+              return hashlib.sha256(url.encode()).hexdigest()
+          todo = [u for u in urls if now-old.get(key(u),[0,0])[1]>=14400]
+          import random
+          random.shuffle(todo)
+          with ThreadPoolExecutor(max_workers=12) as pool:
+              results = dict(zip(todo,pool.map(probe,todo)))
+          if todo and sum(v is True for v in results.values()) < len(todo)*0.20:
+              raise RuntimeError('Network check failed, keeping previous lists')
+          health = {}
+          for url in urls:
+              k = key(url)
+              count, stamp = old.get(k,[0,0])
+              if url in results:
+                  count = min(3,count+1) if results[url] is False else 0
+                  stamp = now
+              if count:
+                  health[k] = [count,stamp if count<3 else 0]
+          for name,(header,rows) in lists.items():
+              keep = [r for r in rows if health.get(key(r[-1]),[0])[0]<3]
+              target = Path(name+'.m3u')
+              if target.exists() and len(keep)<0.7*target.read_text().count('#EXTINF:'):
+                  raise RuntimeError('Unexpected drop in '+name)
+              target.write_text(header+'\n'+''.join('\n'.join(r)+'\n' for r in keep))
+              print(name,len(keep),'published,',len(rows)-len(keep),'hidden')
+          state.write_text(json.dumps(health,sort_keys=True,indent=1)+'\n')
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lists
+          retention-days: 1
+          path: |
+            almanya.m3u
+            turkiye.m3u
+            dunya.m3u
+            echo-health.json
+  publish:
+    needs: collect
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: master
+      - uses: actions/download-artifact@v4
+        with:
+          name: lists
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add --force -- almanya.m3u turkiye.m3u dunya.m3u echo-health.json
+          if ! git diff --cached --quiet; then
+            git commit -m "ECHO TV listelerini güncelle"
+            git push origin HEAD:master
+          fi
