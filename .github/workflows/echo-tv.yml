@@ -107,11 +107,46 @@ jobs:
                   stamp = now
               if count:
                   health[k] = [count,stamp if count<3 else 0]
+          def stable(name, header, rows):
+              import re
+              from urllib.parse import urlsplit
+              directory = Path('echo-links')
+              directory.mkdir(exist_ok=True)
+              zone = {'turkiye':'tr','almanya':'de','dunya':'world'}[name]
+              lines, links = [header], {}
+              for row in rows:
+                  try:
+                      u = urlsplit(row[-1])
+                      if u.scheme not in ('http','https') or not u.hostname or u.username is not None:
+                          continue
+                  except ValueError:
+                      continue
+                  match = re.search(r'\btvg-id="([^"]+)"',row[0])
+                  if match:
+                      identity = match[1].split('@')[0].lower()
+                      label = identity.removesuffix('.'+zone)
+                  else:
+                      title = re.sub(r'\s+\(\d+p\)','',row[0].rsplit(',',1)[-1]).strip()
+                      identity = 'name:'+title.casefold()
+                      label = ''
+                  if not re.fullmatch('[a-z0-9][a-z0-9._-]{0,150}',label) or label.startswith('id-'):
+                      label = 'id-'+key(identity)[:24]
+                  if label in links:
+                      continue
+                  links[label] = row[-1]
+                  lines.extend(row[:-1])
+                  lines.append('@@ECHO_ORIGIN@@/'+zone+'/'+label)
+              if not links:
+                  raise ValueError('No valid channels')
+              (directory/(zone+'.json')).write_text(json.dumps(links,sort_keys=True,indent=1)+'\n')
+              (directory/(name+'.m3u')).write_text('\n'.join(lines)+'\n')
+              print(zone,len(links),'stable links')
           for name,(header,rows) in lists.items():
               keep = [r for r in rows if health.get(key(r[-1]),[0])[0]<3]
               target = Path(name+'.m3u')
               if target.exists() and len(keep)<0.7*target.read_text().count('#EXTINF:'):
                   raise RuntimeError('Unexpected drop in '+name)
+              stable(name,header,keep)
               target.write_text(header+'\n'+''.join('\n'.join(r)+'\n' for r in keep))
               print(name,len(keep),'published,',len(rows)-len(keep),'hidden')
           state.write_text(json.dumps(health,sort_keys=True,indent=1)+'\n')
@@ -124,6 +159,7 @@ jobs:
             turkiye.m3u
             dunya.m3u
             echo-health.json
+            echo-links/
   publish:
     needs: collect
     runs-on: ubuntu-latest
@@ -139,7 +175,7 @@ jobs:
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add --force -- almanya.m3u turkiye.m3u dunya.m3u echo-health.json
+          git add --force -- almanya.m3u turkiye.m3u dunya.m3u echo-health.json echo-links/
           if ! git diff --cached --quiet; then
             git commit -m "ECHO TV listelerini güncelle"
             git push origin HEAD:master
