@@ -48,6 +48,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/tr/beinsports1turk
 https://echo-tv.mehmetbahar196842.workers.dev/tr/beinsports2turk
 #EXTINF:-1 tvg-id="beINSports3Turk.tr@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/53/BeIN_Sports_3_2017_Rectangle.png/revision/latest/scale-to-width-down/1000?cb=20251213114000" group-title="Sports",beIN Sports 3 Turk (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/tr/beinsports3turk
+#EXTINF:-1 tvg-id="beINSports4Turk.tr@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/96/Logo_bein_sports_4.png/revision/latest/scale-to-width-down/1000?cb=20251213115820" group-title="Sports",beIN Sports 4 Turk (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/tr/beinsports4turk
 #EXTINF:-1 tvg-id="BenguturkTV.tr@SD" tvg-logo="https://i.imgur.com/p3ON1oX.png" group-title="General",Benguturk TV (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/tr/benguturktv
 #EXTINF:-1 tvg-id="BeyazTV.tr@SD" tvg-logo="https://i.imgur.com/uykIdML.png" group-title="Undefined",Beyaz TV (1080p)
@@ -120,7 +122,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/tr/finansturktv
 https://echo-tv.mehmetbahar196842.workers.dev/tr/flashhabertv
 #EXTINF:-1 tvg-id="FortunaTV.tr@SD" tvg-logo="https://i.imgur.com/ZbUSlOC.png" group-title="Lifestyle",Fortuna TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/tr/fortunatv
-#EXTINF:-1 tvg-id="FX.tr@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png" group-title="Undefined",FX [Geo-blocked]
+#EXTINF:-1 tvg-id="FX.tr@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png" group-title="Undefined",FX (Turkiye) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/tr/fx
 #EXTINF:-1 tvg-id="GuneydoguTV.tr@SD" tvg-logo="https://i.imgur.com/JT5pp3Y.png" group-title="News",Guneydogu TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/tr/guneydogutv

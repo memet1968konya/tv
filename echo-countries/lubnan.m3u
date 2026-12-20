@@ -25,7 +25,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/lanatv.lb
 https://echo-tv.mehmetbahar196842.workers.dev/world/lbcinternational.lb
 #EXTINF:-1 tvg-id="mfm.lb@HD" tvg-logo="https://www.mtv.com.lb/images/header/mfm-logo.svg" group-title="Music",mfm (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/mfm.lb
-#EXTINF:-1 tvg-id="MTVLebanon.lb@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/75/Murr_tv.png" group-title="General",MTV Lebanon (1080p)
+#EXTINF:-1 tvg-id="MTVLebanon.lb@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/75/Murr_tv.png" group-title="General",MTV Lebanon (540p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/mtvlebanon.lb
 #EXTINF:-1 tvg-id="NabaaTV.lb@SD" tvg-logo="https://i.imgur.com/p8eRgSs.png" group-title="News",Nabaa TV (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/nabaatv.lb

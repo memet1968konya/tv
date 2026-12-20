@@ -954,8 +954,12 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/discoveryturbo.us
 https://echo-tv.mehmetbahar196842.workers.dev/world/discoveryturbolatinamerica.us
 #EXTINF:-1 tvg-id="DiscoveryWorld.us@LatinAmerica" tvg-logo="https://i.imgur.com/yNFmUkE.png" group-title="ABD",Discovery World (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/discoveryworld.us
+#EXTINF:-1 tvg-id="DisneyChannel.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/2024_Disney_Channel_text_logo.svg/960px-2024_Disney_Channel_text_logo.svg.png" group-title="ABD",Disney Channel (United States) (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/disneychannel.us
 #EXTINF:-1 tvg-id="DisneyJunior.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/2024_Disney_Jr._Logo.svg/960px-2024_Disney_Jr._Logo.svg.png" group-title="ABD",Disney Junior (United States) (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/disneyjunior.us
+#EXTINF:-1 tvg-id="DisneyXD.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/2015_Disney_XD_logo.svg/960px-2015_Disney_XD_logo.svg.png" group-title="ABD",Disney XD (United States) (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/disneyxd.us
 #EXTINF:-1 tvg-id="DistrictofColumbiaNetwork.us@SD" tvg-logo="https://i.imgur.com/GGZ8BQ8.png" group-title="ABD",District of Columbia Network (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/districtofcolumbianetwork.us
 #EXTINF:-1 tvg-id="DiyaTV.us@SD" tvg-logo="https://i.imgur.com/1fC7tqH.png" group-title="ABD",Diya TV (1080p)
@@ -1185,6 +1189,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/funroads.us
 https://echo-tv.mehmetbahar196842.workers.dev/world/funnyaf.us
 #EXTINF:-1 tvg-id="Fuse.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c2/Fuse_Black_Logo_2017.png" group-title="ABD",Fuse (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/fuse.us
+#EXTINF:-1 tvg-id="FX.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png" group-title="ABD",FX (United States) (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/fx.us
 #EXTINF:-1 tvg-id="FXLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png" group-title="ABD",FX Latin America (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/fxlatinamerica.us
 #EXTINF:-1 tvg-id="FXX.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/FXX_Logo.svg/960px-FXX_Logo.svg.png" group-title="ABD",FXX (1080p)
@@ -2782,6 +2788,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/stadium.us
 https://echo-tv.mehmetbahar196842.workers.dev/world/staraction.us
 #EXTINF:-1 tvg-id="StarChannelLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png" group-title="ABD",Star Channel Latin America (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/starchannellatinamerica.us
+#EXTINF:-1 tvg-id="STARRADIOSHOWTV.us@HD" tvg-logo="https://cbox.im/i/kE0Bz.png" group-title="ABD",STAR RADIO SHOW TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/starradioshowtv.us
 #EXTINF:-1 tvg-id="StarTrek.us@BR" tvg-logo="https://images.pluto.tv/channels/5efbd39f8c4ce900075d7698/colorLogoPNG.png" group-title="ABD",Star Trek
 https://echo-tv.mehmetbahar196842.workers.dev/world/startrek.us
 #EXTINF:-1 tvg-id="StarTrekDeepSpaceNine.us@SD" tvg-logo="https://images.pluto.tv/channels/65c69bbfd77d450008c7ffee/colorLogoPNG_1758310416057.png" group-title="ABD",Star Trek: Deep Space Nine
@@ -2790,7 +2798,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/startrekdeepspacenine.us
 https://echo-tv.mehmetbahar196842.workers.dev/world/startrekthenextgeneration.us
 #EXTINF:-1 tvg-id="StarTrekVoyager.us@SD" tvg-logo="https://images.pluto.tv/channels/634dacf51d90320007fcd5fa/colorLogoPNG_1758310287876.png" group-title="ABD",Star Trek: Voyager
 https://echo-tv.mehmetbahar196842.workers.dev/world/startrekvoyager.us
-#EXTINF:-1 tvg-id="Starz.us@West" tvg-logo="https://i.imgur.com/N7oSm4d.png" group-title="ABD",Starz West (720p)
+#EXTINF:-1 tvg-id="Starz.us@East" tvg-logo="https://i.imgur.com/N7oSm4d.png" group-title="ABD",Starz (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/starz.us
 #EXTINF:-1 tvg-id="StarzComedy.us@East" tvg-logo="https://i.imgur.com/JpKvjZe.png" group-title="ABD",Starz Comedy (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/starzcomedy.us
@@ -2866,7 +2874,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/tbnpacific.us
 https://echo-tv.mehmetbahar196842.workers.dev/world/tbnukraine.us
 #EXTINF:-1 tvg-id="TBS.us@East" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/TBS_2020.svg/960px-TBS_2020.svg.png" group-title="ABD",TBS (720p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/world/tbs.us
-#EXTINF:-1 tvg-id="TCM.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/TCM_2021.svg/960px-TCM_2021.svg.png" group-title="ABD",TCM (United States) (720p) [Geo-blocked]
+#EXTINF:-1 tvg-id="TCM.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/TCM_2021.svg/960px-TCM_2021.svg.png" group-title="ABD",TCM (United States) (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/tcm.us
 #EXTINF:-1 tvg-id="TCMLatinAmerica.us@Panregional" tvg-logo="https://i.imgur.com/QpDkrmT.png" group-title="ABD",TCM Latin America (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/tcmlatinamerica.us
@@ -3519,7 +3527,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/csicrimesceneinvestigation.d
 https://echo-tv.mehmetbahar196842.workers.dev/world/curiositychannel.de
 #EXTINF:-1 tvg-id="CuriosityNOW.de@EN" tvg-logo="https://i.imgur.com/gJ9eMaG.png" group-title="Almanya",Curiosity NOW EN (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/curiositynow.de
-#EXTINF:-1 tvg-id="DaVinciAsia.de@Vietnam" tvg-logo="https://i.imgur.com/iBx7K1M.png" group-title="Almanya",Da Vinci Asia Vietnam
+#EXTINF:-1 tvg-id="DaVinciAsia.de@Vietnam" tvg-logo="https://i.imgur.com/iBx7K1M.png" group-title="Almanya",Da Vinci Asia Vietnam (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/davinciasia.de
 #EXTINF:-1 tvg-id="DasErste.de@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/ARD_Dachmarke_2014.svg/960px-ARD_Dachmarke_2014.svg.png" group-title="Almanya",Das Erste HD (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/daserste.de
@@ -4183,6 +4191,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/bragadotv.ar
 https://echo-tv.mehmetbahar196842.workers.dev/world/bravotv.ar
 #EXTINF:-1 tvg-id="BVC.ar@SD" tvg-logo="https://i.imgur.com/I06TSx0.png" group-title="Arjantin",BVC
 https://echo-tv.mehmetbahar196842.workers.dev/world/bvc.ar
+#EXTINF:-1 tvg-id="C5N.ar@SD" tvg-logo="https://i.imgur.com/5ZNZYjO.png" group-title="Arjantin",C5N (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/c5n.ar
 #EXTINF:-1 tvg-id="CableImagenArmstrong.ar@SD" tvg-logo="https://i.imgur.com/U9NuJQC.png" group-title="Arjantin",Cable Imagen Armstrong (540p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/cableimagenarmstrong.ar
 #EXTINF:-1 tvg-id="Cadena103TV.ar@SD" tvg-logo="https://i.imgur.com/vBsry35.png" group-title="Arjantin",Cadena103.TV (720p)
@@ -5347,7 +5357,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/magnavisiontv.uk
 https://echo-tv.mehmetbahar196842.workers.dev/world/masterchefsacademytv.uk
 #EXTINF:-1 tvg-id="MiracleTV.uk@SD" tvg-logo="https://i.imgur.com/pTn8Vc3.png" group-title="Birleşik Krallık",Miracle TV (480p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/miracletv.uk
-#EXTINF:-1 tvg-id="MoonbugKids.uk@SD" tvg-logo="https://i.imgur.com/vZHtxQb.png" group-title="Birleşik Krallık",Moonbug Kids (1080p)
+#EXTINF:-1 tvg-id="MoonbugKids.uk@SD" tvg-logo="https://i.imgur.com/auecTS3.png" group-title="Birleşik Krallık",Moonbug Kids (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/moonbugkids.uk
 #EXTINF:-1 tvg-id="MostHaunted.uk@UK" tvg-logo="https://images.pluto.tv/channels/66d722d31878f200081c2c64/colorLogoPNG.png" group-title="Birleşik Krallık",Most Haunted (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/mosthaunted.uk
@@ -6922,7 +6932,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/guangdongsatellitetv.cn
 https://echo-tv.mehmetbahar196842.workers.dev/world/guangxivarietytravelchannel.cn
 #EXTINF:-1 tvg-id="GuangzhouTV.cn@SD" tvg-logo="https://i.imgur.com/ff3KQXp.png" group-title="Çin",Guangzhou TV
 https://echo-tv.mehmetbahar196842.workers.dev/world/guangzhoutv.cn
-#EXTINF:-1 tvg-id="GuizhouTV.cn@SD" tvg-logo="https://i.imgur.com/nkcKCdr.png" group-title="Çin",Guizhou TV (576p)
+#EXTINF:-1 tvg-id="GuizhouTV.cn@SD" tvg-logo="https://i.imgur.com/nkcKCdr.png" group-title="Çin",Guizhou TV (2160p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/guizhoutv.cn
 #EXTINF:-1 tvg-id="HarbinComprehensiveNewsChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/haerbin.jpg" group-title="Çin",Harbin Comprehensive News Channel
 https://echo-tv.mehmetbahar196842.workers.dev/world/harbincomprehensivenewschannel.cn
@@ -7281,7 +7291,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/cotubanamatv.do
 https://echo-tv.mehmetbahar196842.workers.dev/world/cromtv.do
 #EXTINF:-1 tvg-id="CTTCanal49.do@SD" tvg-logo="https://i.imgur.com/jsi4qVb.jpg" group-title="Dominik Cumhuriyeti",CTT Canal 49 (1080p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/cttcanal49.do
-#EXTINF:-1 tvg-id="CutupuTV.do@HD" tvg-logo="https://imgur.com/a/k8rUQlm.jpg" http-referrer="https://gplayer.hiesoft.net/" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/81.0.4044.138 Safari/537.36" group-title="Dominik Cumhuriyeti",Cutupu TV (720p) [Not 24/7]
+#EXTINF:-1 tvg-id="CutupuTV.do@HD" tvg-logo="https://i.imgur.com/vUWxvYw.jpeg" http-referrer="https://gplayer.hiesoft.net/" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/81.0.4044.138 Safari/537.36" group-title="Dominik Cumhuriyeti",Cutupu TV (720p) [Not 24/7]
 #EXTVLCOPT:http-referrer=https://gplayer.hiesoft.net/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/81.0.4044.138 Safari/537.36
 https://echo-tv.mehmetbahar196842.workers.dev/world/cutuputv.do
@@ -12966,10 +12976,20 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/tv4fakta.se
 https://echo-tv.mehmetbahar196842.workers.dev/world/tv4film.se
 #EXTINF:-1 tvg-id="TV4Guld.se@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c1/TV4_Guld_Logo_2023.svg" group-title="İsveç",TV4 Guld (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/tv4guld.se
+#EXTINF:-1 tvg-id="TV4Hits.se@SD" tvg-logo="https://i.imgur.com/EPYOSwZ.png" group-title="İsveç",TV4 Hits (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/tv4hits.se
 #EXTINF:-1 tvg-id="TV4Hockey.se@SD" tvg-logo="https://i.imgur.com/GZ0rLfa.png" group-title="İsveç",TV4 Hockey (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/tv4hockey.se
 #EXTINF:-1 tvg-id="TV4Motor.se@SD" tvg-logo="https://i.imgur.com/IWEOuwZ.png" group-title="İsveç",TV4 Motor (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/tv4motor.se
+#EXTINF:-1 tvg-id="TV4SportLive1.se@SD" tvg-logo="https://i.imgur.com/rveZPpn.png" group-title="İsveç",TV4 Sport Live 1 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/tv4sportlive1.se
+#EXTINF:-1 tvg-id="TV4SportLive2.se@SD" tvg-logo="https://i.imgur.com/a59DoEM.png" group-title="İsveç",TV4 Sport Live 2 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/tv4sportlive2.se
+#EXTINF:-1 tvg-id="TV4SportLive3.se@SD" tvg-logo="https://i.imgur.com/zkPpXQB.png" group-title="İsveç",TV4 Sport Live 3 (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/tv4sportlive3.se
+#EXTINF:-1 tvg-id="TV4SportLive4.se@SD" tvg-logo="https://i.imgur.com/KBHOg6D.png" group-title="İsveç",TV4 Sport Live 4 (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/tv4sportlive4.se
 #EXTINF:-1 tvg-id="TV4Sportkanalen.se@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/TV4_Sportkanalen_Logo_2023.svg/960px-TV4_Sportkanalen_Logo_2023.svg.png" group-title="İsveç",TV4 Sportkanalen
 https://echo-tv.mehmetbahar196842.workers.dev/world/tv4sportkanalen.se
 #EXTINF:-1 tvg-id="TV4Tennis.se@SD" tvg-logo="https://i.imgur.com/ZW4rCG1.png" group-title="İsveç",TV4 Tennis (1080p)
@@ -15161,7 +15181,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/lanatv.lb
 https://echo-tv.mehmetbahar196842.workers.dev/world/lbcinternational.lb
 #EXTINF:-1 tvg-id="mfm.lb@HD" tvg-logo="https://www.mtv.com.lb/images/header/mfm-logo.svg" group-title="Lübnan",mfm (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/mfm.lb
-#EXTINF:-1 tvg-id="MTVLebanon.lb@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/75/Murr_tv.png" group-title="Lübnan",MTV Lebanon (1080p)
+#EXTINF:-1 tvg-id="MTVLebanon.lb@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/75/Murr_tv.png" group-title="Lübnan",MTV Lebanon (540p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/mtvlebanon.lb
 #EXTINF:-1 tvg-id="NabaaTV.lb@SD" tvg-logo="https://i.imgur.com/p8eRgSs.png" group-title="Lübnan",Nabaa TV (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/nabaatv.lb
@@ -17304,7 +17324,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/discoverychannel.pl
 https://echo-tv.mehmetbahar196842.workers.dev/world/disneychannel.pl
 #EXTINF:-1 tvg-id="DisneyJunior.pl@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" group-title="Polonya",Disney Junior (Poland) (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/disneyjunior.pl
-#EXTINF:-1 tvg-id="DisneyXD.pl@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a8/2015_Disney_XD_logo.svg" group-title="Polonya",Disney XD (576p)
+#EXTINF:-1 tvg-id="DisneyXD.pl@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a8/2015_Disney_XD_logo.svg" group-title="Polonya",Disney XD (Poland) (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/disneyxd.pl
 #EXTINF:-1 tvg-id="dlaCiebietv.pl@SD" tvg-logo="https://i.imgur.com/Tf32BJa.png" group-title="Polonya",dlaCiebie.tv (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/dlaciebietv.pl
@@ -17791,10 +17811,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/crimeplusinvestigation.ro
 https://echo-tv.mehmetbahar196842.workers.dev/world/deparintiro.ro
 #EXTINF:-1 tvg-id="Digi24.ro@SD" tvg-logo="https://i.imgur.com/qmRnD0M.png" group-title="Romanya",Digi 24 (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/digi24.ro
-#EXTINF:-1 tvg-id="DigiAnimalWorld.ro@SD" tvg-logo="https://i.imgur.com/LUvGjAz.png" group-title="Romanya",Digi Animal World (480p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/digianimalworld.ro
-#EXTINF:-1 tvg-id="DigiLife.ro@SD" tvg-logo="https://i.imgur.com/YhKpUkd.png" group-title="Romanya",Digi Life (480p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/digilife.ro
 #EXTINF:-1 tvg-id="DigiSport1.ro@HD" tvg-logo="https://i.imgur.com/5zMxDYq.png" group-title="Romanya",Digi Sport 1 HD (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/digisport1.ro
 #EXTINF:-1 tvg-id="DigiSport2.ro@SD" tvg-logo="https://i.imgur.com/KWDUi3v.png" group-title="Romanya",Digi Sport 2 (1080i)
@@ -17803,8 +17819,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/digisport2.ro
 https://echo-tv.mehmetbahar196842.workers.dev/world/digisport3.ro
 #EXTINF:-1 tvg-id="DigiSport4.ro@SD" tvg-logo="https://i.imgur.com/Knj9I6f.png" group-title="Romanya",Digi Sport 4 (1080i)
 https://echo-tv.mehmetbahar196842.workers.dev/world/digisport4.ro
-#EXTINF:-1 tvg-id="DigiWorld.ro@SD" tvg-logo="https://i.imgur.com/pGICS9K.png" group-title="Romanya",Digi World (480p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/digiworld.ro
 #EXTINF:-1 tvg-id="DisneyChannel.ro@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" group-title="Romanya",Disney Channel (Romania) (576i)
 https://echo-tv.mehmetbahar196842.workers.dev/world/disneychannel.ro
 #EXTINF:-1 tvg-id="DisneyJunior.ro@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" group-title="Romanya",Disney Junior (Romania) (576i)
@@ -17954,8 +17968,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/observatornews.ro
 https://echo-tv.mehmetbahar196842.workers.dev/world/orizonttv.ro
 #EXTINF:-1 tvg-id="PartyMix.ro@HD" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_lCn4ThcMw7giX9jeLHURb1oqoNIYN3YlObhwLkrsSNfg=w226-c-h226-k-c0x00ffffff-no-l90-rj" group-title="Romanya",Party Mix HD (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/partymix.ro
-#EXTINF:-1 tvg-id="PrimaComedy.ro@SD" tvg-logo="https://static.wikia.nocookie.net/tvfanon6528/images/c/c6/Prima_Comedy_%282022-.n.v.%29.png" group-title="Romanya",Prima Comedy (480p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/primacomedy.ro
 #EXTINF:-1 tvg-id="PrimaNews.ro@SD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Prima_News_logo_2022.svg/1280px-Prima_News_logo_2022.svg.png" group-title="Romanya",Prima News
 https://echo-tv.mehmetbahar196842.workers.dev/world/primanews.ro
 #EXTINF:-1 tvg-id="PrimaSport1.ro@SD" tvg-logo="https://static.wikia.nocookie.net/tvfanon6528/images/5/52/Prima_Sport_1_%282022-.n.v.%29.png/revision/latest/scale-to-width-down/1000?cb=20240205121905" group-title="Romanya",Prima Sport 1 (576p)
@@ -17966,11 +17978,13 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/primasport2.ro
 https://echo-tv.mehmetbahar196842.workers.dev/world/primasport3.ro
 #EXTINF:-1 tvg-id="PrimaSport4.ro@SD" tvg-logo="https://i.imgur.com/lqaIIhc.png" group-title="Romanya",Prima Sport 4 (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/primasport4.ro
+#EXTINF:-1 tvg-id="PrimaSport5.ro@HD" tvg-logo="https://www.media-max.ro/wp-content/uploads/2022/11/Prima-Sport-5-HD-disponibil-in-grila-Vodafone.jpg" group-title="Romanya",Prima Sport 5 HD (1080i)
+https://echo-tv.mehmetbahar196842.workers.dev/world/primasport5.ro
 #EXTINF:-1 tvg-id="PrimaTV.ro@SD" tvg-logo="https://i.imgur.com/p2umWAT.png" group-title="Romanya",Prima TV (Romania)
 https://echo-tv.mehmetbahar196842.workers.dev/world/primatv.ro
 #EXTINF:-1 tvg-id="ProArena.ro@HD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/PRO_Arena_Logo_%282022-present%29.svg/960px-PRO_Arena_Logo_%282022-present%29.svg.png" group-title="Romanya",Pro Arena HD (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/proarena.ro
-#EXTINF:-1 tvg-id="ProCinema.ro@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a6/Pro_Cinema_logo_2022.svg/revision/latest/scale-to-width-down/1000?cb=20220419100521" group-title="Romanya",Pro Cinema (480p)
+#EXTINF:-1 tvg-id="ProCinema.ro@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a6/Pro_Cinema_logo_2022.svg/revision/latest/scale-to-width-down/1000?cb=20220419100521" group-title="Romanya",Pro Cinema (576i)
 https://echo-tv.mehmetbahar196842.workers.dev/world/procinema.ro
 #EXTINF:-1 tvg-id="PROTV.ro@HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/8a/Pro_TV_Aug_2025.svg/revision/latest/scale-to-width-down/1000?cb=20250810105837" group-title="Romanya",PRO TV HD (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/protv.ro
@@ -20346,6 +20360,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/beinsports1turk.tr
 https://echo-tv.mehmetbahar196842.workers.dev/world/beinsports2turk.tr
 #EXTINF:-1 tvg-id="beINSports3Turk.tr@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/53/BeIN_Sports_3_2017_Rectangle.png/revision/latest/scale-to-width-down/1000?cb=20251213114000" group-title="Türkiye",beIN Sports 3 Turk (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/beinsports3turk.tr
+#EXTINF:-1 tvg-id="beINSports4Turk.tr@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/96/Logo_bein_sports_4.png/revision/latest/scale-to-width-down/1000?cb=20251213115820" group-title="Türkiye",beIN Sports 4 Turk (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/beinsports4turk.tr
 #EXTINF:-1 tvg-id="BenguturkTV.tr@SD" tvg-logo="https://i.imgur.com/p3ON1oX.png" group-title="Türkiye",Benguturk TV (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/benguturktv.tr
 #EXTINF:-1 tvg-id="BeyazTV.tr@SD" tvg-logo="https://i.imgur.com/uykIdML.png" group-title="Türkiye",Beyaz TV (1080p)
@@ -20414,7 +20430,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/finansturktv.tr
 https://echo-tv.mehmetbahar196842.workers.dev/world/flashhabertv.tr
 #EXTINF:-1 tvg-id="FortunaTV.tr@SD" tvg-logo="https://i.imgur.com/ZbUSlOC.png" group-title="Türkiye",Fortuna TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/fortunatv.tr
-#EXTINF:-1 tvg-id="FX.tr@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png" group-title="Türkiye",FX [Geo-blocked]
+#EXTINF:-1 tvg-id="FX.tr@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png" group-title="Türkiye",FX (Turkiye) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/world/fx.tr
 #EXTINF:-1 tvg-id="GrandCinema.tr@SD" tvg-logo="" group-title="Türkiye",Grand Cinema
 https://echo-tv.mehmetbahar196842.workers.dev/world/grandcinema.tr
@@ -21475,10 +21491,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/channel200.nz
 https://echo-tv.mehmetbahar196842.workers.dev/world/firstlight.nz
 #EXTINF:-1 tvg-id="HGTV.nz@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/HGTV_US_Logo_2015.svg/960px-HGTV_US_Logo_2015.svg.png" group-title="Yeni Zelanda",HGTV (New Zealand) (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/hgtv.nz
-#EXTINF:-1 tvg-id="JuiceTV.nz@SD" tvg-logo="https://i.imgur.com/WaaaW0w.png" group-title="Yeni Zelanda",Juice TV (1080p) [Not 24/7]
+#EXTINF:-1 tvg-id="JuiceTV.nz@SD" tvg-logo="https://i.imgur.com/WaaaW0w.png" group-title="Yeni Zelanda",Juice TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/juicetv.nz
-#EXTINF:-1 tvg-id="KordiaTV.nz@SD" tvg-logo="https://i.imgur.com/BQ0qWzX.png" group-title="Yeni Zelanda",Kordia TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/kordiatv.nz
 #EXTINF:-1 tvg-id="ParliamentTV.nz@SD" tvg-logo="https://i.imgur.com/2aHW4q7.png" group-title="Yeni Zelanda",Parliament TV (New Zealand) (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/parliamenttv.nz
 #EXTINF:-1 tvg-id="TeReo.nz@SD" tvg-logo="https://i.imgur.com/3CNvYUN.png" group-title="Yeni Zelanda",Te Reo (1080p)

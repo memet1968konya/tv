@@ -40,7 +40,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/discoverychannel.pl
 https://echo-tv.mehmetbahar196842.workers.dev/world/disneychannel.pl
 #EXTINF:-1 tvg-id="DisneyJunior.pl@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" group-title="Kids",Disney Junior (Poland) (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/disneyjunior.pl
-#EXTINF:-1 tvg-id="DisneyXD.pl@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a8/2015_Disney_XD_logo.svg" group-title="Kids",Disney XD (576p)
+#EXTINF:-1 tvg-id="DisneyXD.pl@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a8/2015_Disney_XD_logo.svg" group-title="Kids",Disney XD (Poland) (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/disneyxd.pl
 #EXTINF:-1 tvg-id="dlaCiebietv.pl@SD" tvg-logo="https://i.imgur.com/Tf32BJa.png" group-title="General",dlaCiebie.tv (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/dlaciebietv.pl

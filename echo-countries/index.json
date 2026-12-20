@@ -1,11 +1,11 @@
 {
-  "total": 10466,
+  "total": 10473,
   "items": [
     {
       "cc": "us",
       "name": "ABD",
       "slug": "abd",
-      "count": 1676
+      "count": 1680
     },
     {
       "cc": "af",
@@ -41,7 +41,7 @@
       "cc": "ar",
       "name": "Arjantin",
       "slug": "arjantin",
-      "count": 183
+      "count": 184
     },
     {
       "cc": "al",
@@ -467,7 +467,7 @@
       "cc": "se",
       "name": "İsveç",
       "slug": "isvec",
-      "count": 168
+      "count": 173
     },
     {
       "cc": "ch",
@@ -833,7 +833,7 @@
       "cc": "ro",
       "name": "Romanya",
       "slug": "romanya",
-      "count": 208
+      "count": 205
     },
     {
       "cc": "rw",
@@ -1007,7 +1007,7 @@
       "cc": "tr",
       "name": "Türkiye",
       "slug": "turkiye",
-      "count": 170
+      "count": 171
     },
     {
       "cc": "tm",
@@ -1079,7 +1079,7 @@
       "cc": "nz",
       "name": "Yeni Zelanda",
       "slug": "yenizelanda",
-      "count": 12
+      "count": 11
     },
     {
       "cc": "gr",

@@ -309,10 +309,20 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/tv4fakta.se
 https://echo-tv.mehmetbahar196842.workers.dev/world/tv4film.se
 #EXTINF:-1 tvg-id="TV4Guld.se@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c1/TV4_Guld_Logo_2023.svg" group-title="Classic",TV4 Guld (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/tv4guld.se
+#EXTINF:-1 tvg-id="TV4Hits.se@SD" tvg-logo="https://i.imgur.com/EPYOSwZ.png" group-title="Undefined",TV4 Hits (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/tv4hits.se
 #EXTINF:-1 tvg-id="TV4Hockey.se@SD" tvg-logo="https://i.imgur.com/GZ0rLfa.png" group-title="Sports",TV4 Hockey (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/tv4hockey.se
 #EXTINF:-1 tvg-id="TV4Motor.se@SD" tvg-logo="https://i.imgur.com/IWEOuwZ.png" group-title="Sports",TV4 Motor (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/tv4motor.se
+#EXTINF:-1 tvg-id="TV4SportLive1.se@SD" tvg-logo="https://i.imgur.com/rveZPpn.png" group-title="Sports",TV4 Sport Live 1 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/tv4sportlive1.se
+#EXTINF:-1 tvg-id="TV4SportLive2.se@SD" tvg-logo="https://i.imgur.com/a59DoEM.png" group-title="Sports",TV4 Sport Live 2 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/tv4sportlive2.se
+#EXTINF:-1 tvg-id="TV4SportLive3.se@SD" tvg-logo="https://i.imgur.com/zkPpXQB.png" group-title="Sports",TV4 Sport Live 3 (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/tv4sportlive3.se
+#EXTINF:-1 tvg-id="TV4SportLive4.se@SD" tvg-logo="https://i.imgur.com/KBHOg6D.png" group-title="Sports",TV4 Sport Live 4 (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/tv4sportlive4.se
 #EXTINF:-1 tvg-id="TV4Sportkanalen.se@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/TV4_Sportkanalen_Logo_2023.svg/960px-TV4_Sportkanalen_Logo_2023.svg.png" group-title="Sports",TV4 Sportkanalen
 https://echo-tv.mehmetbahar196842.workers.dev/world/tv4sportkanalen.se
 #EXTINF:-1 tvg-id="TV4Tennis.se@SD" tvg-logo="https://i.imgur.com/ZW4rCG1.png" group-title="Sports",TV4 Tennis (1080p)

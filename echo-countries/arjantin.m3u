@@ -30,6 +30,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/bragadotv.ar
 https://echo-tv.mehmetbahar196842.workers.dev/world/bravotv.ar
 #EXTINF:-1 tvg-id="BVC.ar@SD" tvg-logo="https://i.imgur.com/I06TSx0.png" group-title="Undefined",BVC
 https://echo-tv.mehmetbahar196842.workers.dev/world/bvc.ar
+#EXTINF:-1 tvg-id="C5N.ar@SD" tvg-logo="https://i.imgur.com/5ZNZYjO.png" group-title="News",C5N (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/c5n.ar
 #EXTINF:-1 tvg-id="CableImagenArmstrong.ar@SD" tvg-logo="https://i.imgur.com/U9NuJQC.png" group-title="Undefined",Cable Imagen Armstrong (540p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/cableimagenarmstrong.ar
 #EXTINF:-1 tvg-id="Cadena103TV.ar@SD" tvg-logo="https://i.imgur.com/vBsry35.png" group-title="Undefined",Cadena103.TV (720p)
