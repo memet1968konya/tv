@@ -1,0 +1,41 @@
+name: Legal IPTV - liste testi
+on:
+  workflow_dispatch:
+  push:
+    branches: [master]
+    paths: ['.github/workflows/echo-legal-test.yml']
+permissions: {}
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: UzunMuhalefet Legal-IPTV Türkçe canlı listeyi indir ve doğrula
+        shell: python
+        run: |
+          import subprocess, re, pathlib, os
+          for proto in ['https','http']:
+              url=proto+'://stream.tvcdn.net/lists/tr.m3u'
+              p=subprocess.run(['curl','-sSL','--proto','=http,https','--max-redirs','4','--max-time','40','--max-filesize','25000000','-o','test.tmp','-w','%{http_code}',url],capture_output=True,text=True)
+              print(proto,'HTTP',p.stdout,'curl',p.returncode,flush=True)
+              if p.returncode or p.stdout!='200':
+                  continue
+              data=pathlib.Path('test.tmp').read_bytes()
+              lines=data.decode('utf-8-sig',errors='replace').strip().splitlines()
+              entries=[line.strip() for line in lines if line.startswith('#EXTINF:')]
+              urls=[line.strip() for line in lines if re.match('^https?://',line.strip())]
+              print('BYTES',len(data),'EXTINF',len(entries),'URL',len(urls),'UNIQUE',len(set(urls)),flush=True)
+              if not lines or not lines[0].startswith('#EXTM3U') or not entries or not urls:
+                  continue
+              pathlib.Path('legal-tr.m3u').write_bytes(data)
+              with open(os.environ['GITHUB_STEP_SUMMARY'],'w') as f:
+                  print('UzunMuhalefet Legal-IPTV · Türkçe canlı yayınlar ·',len(entries),'kayıt ·',len(set(urls)),'farklı HTTP(S) adresi ·',proto,file=f)
+              break
+          else:
+              raise SystemExit('Geçerli M3U alınamadı')
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Legal-IPTV-TR
+          path: legal-tr.m3u
+          retention-days: 3
+          if-no-files-found: error
