@@ -74,6 +74,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/maximatv.ve
 https://echo-tv.mehmetbahar196842.workers.dev/world/meridianotv.ve
 #EXTINF:-1 tvg-id="MonagasVision.ve@SD" tvg-logo="https://i.imgur.com/yfgTa2d.png" group-title="General",Monagas Vision (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/monagasvision.ve
+#EXTINF:-1 tvg-id="NortenaTv.ve@HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjxdsPdnBB5hs1XZHDHtf0p8T861Vl1UlHE1ljD_IEtI9KlFtEAYsesMHh8RLuW6nIFLY&usqp=CAU" group-title="Entertainment",Nortena Tv (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/nortenatv.ve
 #EXTINF:-1 tvg-id="OnzaTV.ve@SD" tvg-logo="https://i.imgur.com/usrP6T2.png" group-title="General",Onza TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/onzatv.ve
 #EXTINF:-1 tvg-id="OptiradioFM.ve@SD" tvg-logo="https://optiradiofm.oplustv.com/optiradio%20fm%20logo%20mas%20grande%20.png" group-title="Music",Optiradio FM SD (480i) [Not 24/7]
@@ -119,8 +121,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/televisoradeoriente.ve
 https://echo-tv.mehmetbahar196842.workers.dev/world/tnoradio.ve
 #EXTINF:-1 tvg-id="TorococoTV.ve@SD" tvg-logo="https://i.ibb.co/9N7Scn8/1400-Torococo-TV.png" group-title="General",Torococo TV (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/torococotv.ve
-#EXTINF:-1 tvg-id="TRT.ve@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/67/Canal_trt_logo.PNG" group-title="General",TRT (Venezuela) (410p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/trt.ve
 #EXTINF:-1 tvg-id="TuTV.ve@SD" tvg-logo="https://i.imgur.com/OBEmXQF.png" group-title="General",Tu TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/tutv.ve
 #EXTINF:-1 tvg-id="TVFANB.ve@SD" tvg-logo="https://i.imgur.com/yaEyv29.png" group-title="General",TV FANB (576p)
@@ -133,6 +133,9 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/tves.ve
 https://echo-tv.mehmetbahar196842.workers.dev/world/tvmparati.ve
 #EXTINF:-1 tvg-id="TVS.ve@SD" tvg-logo="https://i.imgur.com/J8ztiAN.png" group-title="General",TVS (Venezuela) (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/tvs.ve
+#EXTINF:-1 tvg-id="UN24.ve@SD" tvg-logo="https://i.imgur.com/nGJlulj.png" http-referrer="https://un24.tv/" group-title="News",UN24 (720p)
+#EXTVLCOPT:http-referrer=https://un24.tv/
+https://echo-tv.mehmetbahar196842.workers.dev/world/un24.ve
 #EXTINF:-1 tvg-id="UniTV.ve@SD" tvg-logo="https://i.imgur.com/KLGeznX.png" group-title="General",UniTV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/unitv.ve
 #EXTINF:-1 tvg-id="ValeTV.ve@SD" tvg-logo="https://i.imgur.com/NMI2Wed.png" group-title="General",Vale TV (480p) [Not 24/7]

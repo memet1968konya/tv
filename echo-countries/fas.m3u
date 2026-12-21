@@ -1,14 +1,20 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="2M.ma@SD" tvg-logo="https://i.imgur.com/PJYTfHi.png" group-title="General",2M (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/2m.ma
+#EXTINF:-1 tvg-id="2MMENA.ma@SD" tvg-logo="https://i.imgur.com/PJYTfHi.png" group-title="General",2M MENA (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/2mmena.ma
 #EXTINF:-1 tvg-id="2MMonde.ma@SD" tvg-logo="https://i.imgur.com/MvpntzA.png" http-referrer="http://www.radio2m.ma/" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:134.0) Gecko/20100101 Firefox/134.0" group-title="General",2M Monde (360p)
 #EXTVLCOPT:http-referrer=http://www.radio2m.ma/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:134.0) Gecko/20100101 Firefox/134.0
 https://echo-tv.mehmetbahar196842.workers.dev/world/2mmonde.ma
+#EXTINF:-1 tvg-id="AflamTV.ma@SD" tvg-logo="https://i.imgur.com/XqQxO9J.png" group-title="Movies",Aflam TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/aflamtv.ma
 #EXTINF:-1 tvg-id="Arryadia.ma@SD" tvg-logo="https://i.imgur.com/XjzK3gZ.png" group-title="Sports",Arryadia (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/arryadia.ma
 #EXTINF:-1 tvg-id="ChadaTV.ma@SD" tvg-logo="https://freebox.cdn.scw.iliad.fr/medium_Logo_chada_tv_2ee1412d38.png" group-title="General",Chada TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/chadatv.ma
+#EXTINF:-1 tvg-id="LaayouneTV.ma@SD" tvg-logo="https://www.snrt.ma/sites/default/files/2023-04/laayoune.png" group-title="General",Laayoune TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/laayounetv.ma
 #EXTINF:-1 tvg-id="Medi1TVAfrique.ma@SD" tvg-logo="https://i.imgur.com/a20DHnj.png" group-title="News",Medi1TV Afrique (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/medi1tvafrique.ma
 #EXTINF:-1 tvg-id="Medi1TVArabic.ma@SD" tvg-logo="https://i.imgur.com/3YsZPY6.jpeg" group-title="News",Medi1TV Arabic (1080p)
@@ -17,3 +23,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/medi1tvarabic.ma
 https://echo-tv.mehmetbahar196842.workers.dev/world/medi1tvmaghreb.ma
 #EXTINF:-1 tvg-id="StoryChannelTV.ma@SD" tvg-logo="https://i.imgur.com/ZBV6xph.png" group-title="Culture",StoryChannel TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/storychanneltv.ma
+#EXTINF:-1 tvg-id="TamazightTV.ma@SD" tvg-logo="https://i.imgur.com/fm6S7we.png" group-title="General",Tamazight TV (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/tamazighttv.ma
+#EXTINF:-1 tvg-id="TeleMaroc.ma@SD" tvg-logo="https://freebox.cdn.scw.iliad.fr/medium_Tele_Maroc_900x800_ffdee4d2e4.png" group-title="Culture;Entertainment;News",Tele Maroc (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/telemaroc.ma

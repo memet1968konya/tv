@@ -1,11 +1,11 @@
 {
-  "total": 9748,
+  "total": 9808,
   "items": [
     {
       "cc": "us",
       "name": "ABD",
       "slug": "abd",
-      "count": 1622
+      "count": 1637
     },
     {
       "cc": "af",
@@ -41,7 +41,7 @@
       "cc": "ar",
       "name": "Arjantin",
       "slug": "arjantin",
-      "count": 176
+      "count": 174
     },
     {
       "cc": "al",
@@ -71,7 +71,7 @@
       "cc": "az",
       "name": "Azerbaycan",
       "slug": "azerbaycan",
-      "count": 7
+      "count": 8
     },
     {
       "cc": "bs",
@@ -119,19 +119,19 @@
       "cc": "bj",
       "name": "Benin",
       "slug": "benin",
-      "count": 9
+      "count": 10
     },
     {
       "cc": "ae",
       "name": "Birleşik Arap Emirlikleri",
       "slug": "birlesikarapemirlikleri",
-      "count": 61
+      "count": 63
     },
     {
       "cc": "uk",
       "name": "Birleşik Krallık",
       "slug": "birlesikkrallik",
-      "count": 194
+      "count": 202
     },
     {
       "cc": "bo",
@@ -143,7 +143,7 @@
       "cc": "ba",
       "name": "Bosna-Hersek",
       "slug": "bosnahersek",
-      "count": 10
+      "count": 11
     },
     {
       "cc": "br",
@@ -167,13 +167,13 @@
       "cc": "bg",
       "name": "Bulgaristan",
       "slug": "bulgaristan",
-      "count": 73
+      "count": 74
     },
     {
       "cc": "bf",
       "name": "Burkina Faso",
       "slug": "burkinafaso",
-      "count": 4
+      "count": 5
     },
     {
       "cc": "bi",
@@ -191,13 +191,13 @@
       "cc": "dz",
       "name": "Cezayir",
       "slug": "cezayir",
-      "count": 15
+      "count": 16
     },
     {
       "cc": "ci",
       "name": "Côte d’Ivoire",
       "slug": "cotedivoire",
-      "count": 18
+      "count": 19
     },
     {
       "cc": "cw",
@@ -245,7 +245,7 @@
       "cc": "do",
       "name": "Dominik Cumhuriyeti",
       "slug": "dominikcumhuriyeti",
-      "count": 229
+      "count": 230
     },
     {
       "cc": "ec",
@@ -269,7 +269,7 @@
       "cc": "id",
       "name": "Endonezya",
       "slug": "endonezya",
-      "count": 109
+      "count": 108
     },
     {
       "cc": "er",
@@ -299,13 +299,13 @@
       "cc": "ma",
       "name": "Fas",
       "slug": "fas",
-      "count": 8
+      "count": 13
     },
     {
       "cc": "ph",
       "name": "Filipinler",
       "slug": "filipinler",
-      "count": 13
+      "count": 14
     },
     {
       "cc": "ps",
@@ -317,7 +317,7 @@
       "cc": "fi",
       "name": "Finlandiya",
       "slug": "finlandiya",
-      "count": 19
+      "count": 22
     },
     {
       "cc": "fr",
@@ -389,7 +389,7 @@
       "cc": "ge",
       "name": "Gürcistan",
       "slug": "gurcistan",
-      "count": 15
+      "count": 12
     },
     {
       "cc": "ht",
@@ -407,13 +407,13 @@
       "cc": "in",
       "name": "Hindistan",
       "slug": "hindistan",
-      "count": 766
+      "count": 767
     },
     {
       "cc": "nl",
       "name": "Hollanda",
       "slug": "hollanda",
-      "count": 138
+      "count": 145
     },
     {
       "cc": "hn",
@@ -431,19 +431,19 @@
       "cc": "ir",
       "name": "İran",
       "slug": "iran",
-      "count": 110
+      "count": 112
     },
     {
       "cc": "ie",
       "name": "İrlanda",
       "slug": "irlanda",
-      "count": 12
+      "count": 14
     },
     {
       "cc": "es",
       "name": "İspanya",
       "slug": "ispanya",
-      "count": 254
+      "count": 264
     },
     {
       "cc": "il",
@@ -455,7 +455,7 @@
       "cc": "se",
       "name": "İsveç",
       "slug": "isvec",
-      "count": 172
+      "count": 174
     },
     {
       "cc": "ch",
@@ -467,7 +467,7 @@
       "cc": "it",
       "name": "İtalya",
       "slug": "italya",
-      "count": 287
+      "count": 288
     },
     {
       "cc": "is",
@@ -485,7 +485,7 @@
       "cc": "jp",
       "name": "Japonya",
       "slug": "japonya",
-      "count": 19
+      "count": 18
     },
     {
       "cc": "kh",
@@ -551,7 +551,7 @@
       "cc": "co",
       "name": "Kolombiya",
       "slug": "kolombiya",
-      "count": 128
+      "count": 127
     },
     {
       "cc": "cg",
@@ -563,7 +563,7 @@
       "cc": "cd",
       "name": "Kongo - Kinşasa",
       "slug": "kongokinsasa",
-      "count": 15
+      "count": 16
     },
     {
       "cc": "xk",
@@ -629,7 +629,7 @@
       "cc": "lb",
       "name": "Lübnan",
       "slug": "lubnan",
-      "count": 31
+      "count": 30
     },
     {
       "cc": "lu",
@@ -683,7 +683,7 @@
       "cc": "mx",
       "name": "Meksika",
       "slug": "meksika",
-      "count": 162
+      "count": 161
     },
     {
       "cc": "eg",
@@ -755,13 +755,13 @@
       "cc": "ni",
       "name": "Nikaragua",
       "slug": "nikaragua",
-      "count": 18
+      "count": 17
     },
     {
       "cc": "no",
       "name": "Norveç",
       "slug": "norvec",
-      "count": 11
+      "count": 12
     },
     {
       "cc": "uz",
@@ -791,19 +791,19 @@
       "cc": "py",
       "name": "Paraguay",
       "slug": "paraguay",
-      "count": 49
+      "count": 48
     },
     {
       "cc": "pe",
       "name": "Peru",
       "slug": "peru",
-      "count": 169
+      "count": 168
     },
     {
       "cc": "pl",
       "name": "Polonya",
       "slug": "polonya",
-      "count": 116
+      "count": 115
     },
     {
       "cc": "pt",
@@ -833,7 +833,7 @@
       "cc": "ru",
       "name": "Rusya",
       "slug": "rusya",
-      "count": 348
+      "count": 349
     },
     {
       "cc": "kn",
@@ -863,13 +863,13 @@
       "cc": "sn",
       "name": "Senegal",
       "slug": "senegal",
-      "count": 11
+      "count": 10
     },
     {
       "cc": "rs",
       "name": "Sırbistan",
       "slug": "sirbistan",
-      "count": 32
+      "count": 33
     },
     {
       "cc": "sl",
@@ -941,7 +941,7 @@
       "cc": "cl",
       "name": "Şili",
       "slug": "sili",
-      "count": 196
+      "count": 195
     },
     {
       "cc": "tj",
@@ -989,7 +989,7 @@
       "cc": "tr",
       "name": "Türkiye",
       "slug": "turkiye",
-      "count": 169
+      "count": 170
     },
     {
       "cc": "tm",
@@ -1037,13 +1037,13 @@
       "cc": "ve",
       "name": "Venezuela",
       "slug": "venezuela",
-      "count": 75
+      "count": 76
     },
     {
       "cc": "vn",
       "name": "Vietnam",
       "slug": "vietnam",
-      "count": 97
+      "count": 100
     },
     {
       "cc": "ye",
@@ -1067,7 +1067,7 @@
       "cc": "gr",
       "name": "Yunanistan",
       "slug": "yunanistan",
-      "count": 73
+      "count": 74
     },
     {
       "cc": "zw",

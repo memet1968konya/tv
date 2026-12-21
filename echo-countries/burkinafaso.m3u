@@ -5,5 +5,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/canal3.bf
 https://echo-tv.mehmetbahar196842.workers.dev/world/filinfotv.bf
 #EXTINF:-1 tvg-id="RTB3.bf@SD" tvg-logo="https://i.imgur.com/OFZm8ic.png" group-title="Culture",RTB 3
 https://echo-tv.mehmetbahar196842.workers.dev/world/rtb3.bf
+#EXTINF:-1 tvg-id="RTB.bf@SD" tvg-logo="https://i.imgur.com/BFfLV0y.png" group-title="Undefined",RTB (360p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/world/rtb.bf
 #EXTINF:-1 tvg-id="SavaneTV.bf@SD" tvg-logo="https://i.imgur.com/mv3S1Zc.png" group-title="General",Savane TV
 https://echo-tv.mehmetbahar196842.workers.dev/world/savanetv.bf

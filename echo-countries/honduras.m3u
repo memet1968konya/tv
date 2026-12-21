@@ -47,7 +47,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/girasoltv.hn
 https://echo-tv.mehmetbahar196842.workers.dev/world/globotv.hn
 #EXTINF:-1 tvg-id="GuayapeTV.hn@SD" tvg-logo="https://i.imgur.com/cteBdAJ.jpg" group-title="General",Guayape TV
 https://echo-tv.mehmetbahar196842.workers.dev/world/guayapetv.hn
-#EXTINF:-1 tvg-id="HCH.hn@SD" tvg-logo="https://i.imgur.com/2CB5ezq.png" group-title="News",HCH (720p)
+#EXTINF:-1 tvg-id="HCH.hn@SD" tvg-logo="https://i.imgur.com/2CB5ezq.png" group-title="News",HCH (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/hch.hn
 #EXTINF:-1 tvg-id="ICNDigital.hn@SD" tvg-logo="https://i.imgur.com/UCZVQgj.png" group-title="News",ICN Digital
 https://echo-tv.mehmetbahar196842.workers.dev/world/icndigital.hn

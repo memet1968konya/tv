@@ -29,7 +29,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/bestofparadisehotelkyssarkar
 https://echo-tv.mehmetbahar196842.workers.dev/world/bestofparadisehotelpandorasask.se
 #EXTINF:-1 tvg-id="BestofParadiseHotelSkolveckan.se@SE" tvg-logo="https://images.pluto.tv/channels/65e97cd118036500082ed0ce/colorLogoPNG.png" group-title="Entertainment",Best of Paradise Hotel: Skolveckan
 https://echo-tv.mehmetbahar196842.workers.dev/world/bestofparadisehotelskolveckan.se
-#EXTINF:-1 tvg-id="BET.se@SE" tvg-logo="https://images.pluto.tv/channels/61c1939b8929e40007ff6382/colorLogoPNG.png" group-title="Series",BET
+#EXTINF:-1 tvg-id="BET.se@SE" tvg-logo="https://images.pluto.tv/channels/61c1939b8929e40007ff6382/colorLogoPNG.png" group-title="Series",BET (Sweden)
 https://echo-tv.mehmetbahar196842.workers.dev/world/bet.se
 #EXTINF:-1 tvg-id="Boligjakten.se@NO" tvg-logo="https://images.pluto.tv/channels/61c1dc21b9587d0007e3fc15/colorLogoPNG.png" group-title="Entertainment",Boligjakten
 https://echo-tv.mehmetbahar196842.workers.dev/world/boligjakten.se
@@ -151,6 +151,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/nationalgeographic.se
 https://echo-tv.mehmetbahar196842.workers.dev/world/ncisdetbedstemedgibbs.se
 #EXTINF:-1 tvg-id="NCISDetbedstemedTonyZiva.se@DK" tvg-logo="https://images.pluto.tv/channels/68921b2f4fa995eff24df6c8/colorLogoPNG_1756105299557.png" group-title="Series",NCIS: Det bedste med Tony & Ziva
 https://echo-tv.mehmetbahar196842.workers.dev/world/ncisdetbedstemedtonyziva.se
+#EXTINF:-1 tvg-id="Nickelodeon.se@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Nickelodeon_2009_logo.svg/960px-Nickelodeon_2009_logo.svg.png" group-title="Kids",Nickelodeon (Sweden) (540p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/nickelodeon.se
 #EXTINF:-1 tvg-id="NonStopKungFu.se@SE" tvg-logo="https://images.pluto.tv/channels/6728d2be529ac9000830dc15/colorLogoPNG_1732110461260.png" group-title="Movies",NonStop Kung Fu
 https://echo-tv.mehmetbahar196842.workers.dev/world/nonstopkungfu.se
 #EXTINF:-1 tvg-id="NordiskkrimfraViaplay.se@NO" tvg-logo="https://images.pluto.tv/channels/64eca23c9c1e390008524ae6/colorLogoPNG.png" group-title="Series",Nordisk krim fra Viaplay
@@ -285,6 +287,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/svenskatruckers.se
 https://echo-tv.mehmetbahar196842.workers.dev/world/svt1.se
 #EXTINF:-1 tvg-id="SVT2.se@SD" tvg-logo="https://i.imgur.com/pGWvCxp.png" group-title="Undefined",SVT2 (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/svt2.se
+#EXTINF:-1 tvg-id="SVTBarnSVT24.se@SD" tvg-logo="https://i.imgur.com/uMEwuTH.png" group-title="Undefined",SVT Barn/SVT24 (1080p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/world/svtbarnsvt24.se
 #EXTINF:-1 tvg-id="TheDailyShow.se@SE" tvg-logo="https://images.pluto.tv/channels/65c096d23ba51e0008305a75/colorLogoPNG.png" group-title="Entertainment",The Daily Show
 https://echo-tv.mehmetbahar196842.workers.dev/world/thedailyshow.se
 #EXTINF:-1 tvg-id="TheLWord.se@SE" tvg-logo="https://images.pluto.tv/channels/693ae48864476d678e9b6235/colorLogoPNG_1768226798170.png" group-title="Series",The L Word

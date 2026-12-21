@@ -3,7 +3,9 @@
 https://echo-tv.mehmetbahar196842.workers.dev/world/5tv.ar
 #EXTINF:-1 tvg-id="247CanaldeNoticias.ar@SD" tvg-logo="https://i.imgur.com/4hDCB1M.png" group-title="News",24/7 Canal de Noticias (360p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/247canaldenoticias.ar
-#EXTINF:-1 tvg-id="A24.ar@SD" tvg-logo="https://i.imgur.com/LnXQkIU.png" group-title="News",A24 (1080p)
+#EXTINF:-1 tvg-id="A24.ar@SD" tvg-logo="https://i.imgur.com/LnXQkIU.png" http-referrer="https://vmf.edge-apps.net/" http-user-agent="Mozilla/5.0 (Windows NT 10.0 Win64 x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/109.0.0.0 Safari/537.36" group-title="News",A24 (720p)
+#EXTVLCOPT:http-referrer=https://vmf.edge-apps.net/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0 Win64 x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/109.0.0.0 Safari/537.36
 https://echo-tv.mehmetbahar196842.workers.dev/world/a24.ar
 #EXTINF:-1 tvg-id="ABTVBariloche.ar@SD" tvg-logo="https://i.imgur.com/l4TSfDr.png" group-title="General",ABTV Bariloche
 https://echo-tv.mehmetbahar196842.workers.dev/world/abtvbariloche.ar
@@ -203,8 +205,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/elsiete.ar
 https://echo-tv.mehmetbahar196842.workers.dev/world/eltrece.ar
 #EXTINF:-1 tvg-id="ElTreceInternacionalLatinAmerica.ar@SD" tvg-logo="https://i.imgur.com/Vo6prbh.png" group-title="General",El Trece Internacional Latin America (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/eltreceinternacionallatinamerica.ar
-#EXTINF:-1 tvg-id="Encuentro.ar@SD" tvg-logo="https://i.imgur.com/uBBZR1X.png" group-title="Culture",Encuentro (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/encuentro.ar
 #EXTINF:-1 tvg-id="ESPNPremium.ar@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/ESPN_Premium_logo.svg/960px-ESPN_Premium_logo.svg.png" group-title="Sports",ESPN Premium HD
 https://echo-tv.mehmetbahar196842.workers.dev/world/espnpremium.ar
 #EXTINF:-1 tvg-id="EuropaEuropa.ar@SD" tvg-logo="https://i.imgur.com/w5SOfyJ.png" group-title="Series",Europa Europa (1080p)
@@ -213,8 +213,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/europaeuropa.ar
 https://echo-tv.mehmetbahar196842.workers.dev/world/filmarts.ar
 #EXTINF:-1 tvg-id="FolcloreandoTV.ar@SD" tvg-logo="https://folcloreando.com/wp-content/uploads/elementor/thumbs/logo-qvcz16ulfxe7qqvftihvlcoku8l2hux59qcndiy3qo.png" group-title="General",Folcloreando TV
 https://echo-tv.mehmetbahar196842.workers.dev/world/folcloreandotv.ar
-#EXTINF:-1 tvg-id="FoxSports.ar@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/FOX_Sports_logo.svg/960px-FOX_Sports_logo.svg.png" group-title="Sports",Fox Sports (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/foxsports.ar
 #EXTINF:-1 tvg-id="GarageTVLatinAmerica.ar@SD" tvg-logo="https://i.imgur.com/FqFxog1.png" group-title="Auto",Garage TV Latin America
 https://echo-tv.mehmetbahar196842.workers.dev/world/garagetvlatinamerica.ar
 #EXTINF:-1 tvg-id="ItelTVCanal2.ar@SD" tvg-logo="https://i.imgur.com/OxmpRDx.png" group-title="General",Itel TV Canal 2
@@ -230,6 +228,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/lamil35tv.ar
 https://echo-tv.mehmetbahar196842.workers.dev/world/litustv.ar
 #EXTINF:-1 tvg-id="MasFM.ar@SD" tvg-logo="https://i.imgur.com/TJ4gWQM.png" group-title="Music",Mas FM (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/masfm.ar
+#EXTINF:-1 tvg-id="MercurioNoticias.ar@SD" tvg-logo="https://i.imgur.com/sfd87LX.png" group-title="News",Mercurio Noticias
+https://echo-tv.mehmetbahar196842.workers.dev/world/mercurionoticias.ar
 #EXTINF:-1 tvg-id="MetroTV.ar@SD" tvg-logo="https://i.imgur.com/7f7M7zl.png" group-title="Entertainment",Metro TV (Argentina) (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/metrotv.ar
 #EXTINF:-1 tvg-id="MisionesCuatro.ar@SD" tvg-logo="https://i.imgur.com/HXRpRlK.png" group-title="General",Misiones Cuatro
@@ -248,8 +248,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/nettv.ar
 https://echo-tv.mehmetbahar196842.workers.dev/world/ngfederal.ar
 #EXTINF:-1 tvg-id="NorteTV.ar@SD" tvg-logo="https://i.imgur.com/jTX2vp0.png" group-title="General",Norte TV (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/nortetv.ar
-#EXTINF:-1 tvg-id="Pakapaka.ar@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Paka-Paka-2025.svg/1920px-Paka-Paka-2025.svg.png" group-title="Kids",Pakapaka (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/pakapaka.ar
 #EXTINF:-1 tvg-id="PancTV.ar@SD" tvg-logo="https://i.imgur.com/u1dnEVv.png" group-title="General",Panc TV (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/panctv.ar
 #EXTINF:-1 tvg-id="PlimPlim.ar@SD" tvg-logo="https://i.imgur.com/MYc8srh.png" group-title="Animation;Kids",Plim Plim (1080p)
@@ -302,7 +300,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/sonychannel.ar
 https://echo-tv.mehmetbahar196842.workers.dev/world/space.ar
 #EXTINF:-1 tvg-id="T5Satelital.ar@SD" tvg-logo="https://i.imgur.com/ZcD0rUP.png" group-title="Undefined",T5 Satelital
 https://echo-tv.mehmetbahar196842.workers.dev/world/t5satelital.ar
-#EXTINF:-1 tvg-id="Telecinco.ar@SD" tvg-logo="https://i.imgur.com/ZDenyAE.png" group-title="Undefined",Telecinco (240p)
+#EXTINF:-1 tvg-id="Telecinco.ar@SD" tvg-logo="https://i.imgur.com/ZDenyAE.png" group-title="Undefined",Telecinco (Argentina) (240p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/telecinco.ar
 #EXTINF:-1 tvg-id="Telefe.ar@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Telefe_%28nuevo_logo%29.png/960px-Telefe_%28nuevo_logo%29.png" group-title="General",Telefe (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/telefe.ar

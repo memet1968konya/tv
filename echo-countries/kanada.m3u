@@ -147,6 +147,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/sikhspiritualcentrerexdale.c
 https://echo-tv.mehmetbahar196842.workers.dev/world/sohailtv.ca
 #EXTINF:-1 tvg-id="SooriyanTV.ca@SD" tvg-logo="https://i.ibb.co/LSyydKj/Sooriyan-TV-Tamil.jpg" group-title="Entertainment",Sooriyan TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/sooriyantv.ca
+#EXTINF:-1 tvg-id="StingrayAlternative.ca@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png" group-title="Music",Stingray Alternative (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/stingrayalternative.ca
 #EXTINF:-1 tvg-id="StingrayCityscapes.ca@HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZlXPCl4ze9lr2DnadYazKxuyyEEWmgO1O1Q&s" group-title="Music",Stingray Cityscapes (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/stingraycityscapes.ca
 #EXTINF:-1 tvg-id="StingrayClassicRock.ca@SD" tvg-logo="https://i.imgur.com/FBgu8yB.png" group-title="Music",Stingray Classic Rock (1080p)
@@ -185,8 +187,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/stingraynothinbut90s.ca
 https://echo-tv.mehmetbahar196842.workers.dev/world/stingraypopadult.ca
 #EXTINF:-1 tvg-id="StingrayRememberthe80s.ca@SD" tvg-logo="https://i.imgur.com/duwc8E8.png" group-title="Music",Stingray Remember the 80s
 https://echo-tv.mehmetbahar196842.workers.dev/world/stingrayrememberthe80s.ca
-#EXTINF:-1 tvg-id="StingrayRockAlternative.ca@SD" tvg-logo="https://i.imgur.com/mt8ulVX.png" group-title="Music",Stingray Rock Alternative (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/stingrayrockalternative.ca
 #EXTINF:-1 tvg-id="StingrayRomanceLatino.ca@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png" group-title="Music",Stingray Romance Latino (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/stingrayromancelatino.ca
 #EXTINF:-1 tvg-id="StingraySmoothJazz.ca@SD" tvg-logo="https://i.imgur.com/h1DsOzH.png" group-title="Music",Stingray Smooth Jazz (1080p)

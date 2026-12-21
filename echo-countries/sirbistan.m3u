@@ -35,6 +35,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/rtssvet.rs
 https://echo-tv.mehmetbahar196842.workers.dev/world/rtv1.rs
 #EXTINF:-1 tvg-id="RTV2.rs@SD" tvg-logo="https://i.imgur.com/skpr66t.png" group-title="General",RTV 2 (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/rtv2.rs
+#EXTINF:-1 tvg-id="RTV21Sat.rs@SD" tvg-logo="https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/RTV%2021%20Sat.jpeg" group-title="General",RTV 21 Sat (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/rtv21sat.rs
 #EXTINF:-1 tvg-id="RTVBap.rs@SD" tvg-logo="https://i.imgur.com/TBAtPH6.png" group-title="General",RTV Bap (768p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/rtvbap.rs
 #EXTINF:-1 tvg-id="RTVNoviPazar.rs@SD" tvg-logo="https://i.imgur.com/NpyRVyC.png" group-title="General",RTV Novi Pazar (1080p)

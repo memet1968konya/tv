@@ -3,8 +3,6 @@
 https://echo-tv.mehmetbahar196842.workers.dev/world/canal6.ni
 #EXTINF:-1 tvg-id="Canal10.ni@SD" tvg-logo="https://i.imgur.com/ztp781b.png" group-title="General",Canal 10 (Nicaragua) (480p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/canal10.ni
-#EXTINF:-1 tvg-id="Canal12.ni@SD" tvg-logo="https://i.imgur.com/UhEW8cj.png" group-title="General",Canal 12 (576p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/canal12.ni
 #EXTINF:-1 tvg-id="Canal15.ni@SD" tvg-logo="https://i.imgur.com/DGBMuEs.png" group-title="Education",Canal 15 (1080p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/canal15.ni
 #EXTINF:-1 tvg-id="CanalCvision.ni@SD" tvg-logo="https://i.imgur.com/WUq3NlG.png" group-title="General",Canal Cvision (720p) [Not 24/7]

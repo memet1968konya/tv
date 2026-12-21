@@ -39,12 +39,16 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/fatafeat.ae
 https://echo-tv.mehmetbahar196842.workers.dev/world/fujairahtv.ae
 #EXTINF:-1 tvg-id="MBC1.ae@SD" tvg-logo="https://i.imgur.com/CiA3plN.png" group-title="General",MBC 1 (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/mbc1.ae
+#EXTINF:-1 tvg-id="MBC2.ae@SD" tvg-logo="https://i.imgur.com/n9mSHuP.png" group-title="Movies",MBC 2 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/mbc2.ae
 #EXTINF:-1 tvg-id="MBC3.ae@SD" tvg-logo="https://i.imgur.com/PVt8OPN.png" group-title="Kids",MBC 3 (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/mbc3.ae
 #EXTINF:-1 tvg-id="MBC4.ae@SD" tvg-logo="https://i.imgur.com/BcXASJp.png" group-title="Entertainment",MBC 4 (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/mbc4.ae
 #EXTINF:-1 tvg-id="MBC5.ae@SD" tvg-logo="https://i.imgur.com/fRWaDyF.png" group-title="Family",MBC 5 (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/mbc5.ae
+#EXTINF:-1 tvg-id="MBCAction.ae@SD" tvg-logo="https://i.imgur.com/OWZAghw.png" group-title="Entertainment",MBC Action (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/mbcaction.ae
 #EXTINF:-1 tvg-id="MBCBollywood.ae@SD" tvg-logo="https://i.imgur.com/TTAGFHG.png" group-title="Movies",MBC Bollywood (1080p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/world/mbcbollywood.ae
 #EXTINF:-1 tvg-id="MBCDrama.ae@SD" tvg-logo="https://i.imgur.com/g5PWnqp.png" group-title="Entertainment",MBC Drama (United Arab Emirates) (1080p)

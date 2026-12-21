@@ -146,8 +146,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/nstv.co
 https://echo-tv.mehmetbahar196842.workers.dev/world/ntn24.co
 #EXTINF:-1 tvg-id="NuestraTeleInternacional.co@SD" tvg-logo="https://i.imgur.com/JoGQqmP.png" group-title="General",Nuestra Tele Internacional (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/nuestrateleinternacional.co
-#EXTINF:-1 tvg-id="OasisTV.co@SD" tvg-logo="https://i.imgur.com/VKYzFpZ.png" group-title="Religious",Oasis TV (Colombia) (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/oasistv.co
 #EXTINF:-1 tvg-id="OndambientalTV.co@SD" tvg-logo="https://i.imgur.com/u5804Au.jpg" group-title="Culture;Music",Ondambiental TV (360p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/ondambientaltv.co
 #EXTINF:-1 tvg-id="OrigenChannel.co@SD" tvg-logo="https://i.imgur.com/QI3b4HI.png" group-title="Culture",Origen Channel (1080p) [Geo-blocked]

@@ -254,8 +254,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/peertvsouthtyrol.it
 https://echo-tv.mehmetbahar196842.workers.dev/world/peertvsudtirol.it
 #EXTINF:-1 tvg-id="PescaeCaccia.it@SD" tvg-logo="https://i.imgur.com/nW5dJBl.png" group-title="Outdoor",Pesca e Caccia (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/pescaecaccia.it
-#EXTINF:-1 tvg-id="PrimaFree.it@SD" tvg-logo="https://irp.cdn-website.com/184bfd6a/MOBILE/jpg/477.jpg" group-title="General",Prima Free (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/primafree.it
 #EXTINF:-1 tvg-id="Primocanale.it@SD" tvg-logo="https://i.imgur.com/eunZ2Sa.png" group-title="Undefined",Primocanale (1080p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/primocanale.it
 #EXTINF:-1 tvg-id="QuartoCanaleFlegreo.it@SD" tvg-logo="https://i.imgur.com/XfNSWp0.png" group-title="General",Quarto Canale Flegreo (720p)
@@ -274,6 +272,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/radiobrunotv.it
 https://echo-tv.mehmetbahar196842.workers.dev/world/radiocapitaltivu.it
 #EXTINF:-1 tvg-id="RadioIbizaTV.it@SD" tvg-logo="https://i.imgur.com/KfFqYQi.png" group-title="Undefined",Radio Ibiza TV (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/radioibizatv.it
+#EXTINF:-1 tvg-id="RadioItaliaTrendTV.it@SD" tvg-logo="https://i.imgur.com/HNrKqGM.png" group-title="Music",Radio Italia Trend TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/radioitaliatrendtv.it
 #EXTINF:-1 tvg-id="RadioItaliaTV.it@SD" tvg-logo="https://i.imgur.com/XqNhQp6.png" group-title="Music",Radio Italia TV (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/radioitaliatv.it
 #EXTINF:-1 tvg-id="RadioMonteCarloTV.it@SD" tvg-logo="https://i.imgur.com/by9XvWF.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Undefined",Radio Monte Carlo TV
@@ -291,6 +291,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/radioradiotv.it
 https://echo-tv.mehmetbahar196842.workers.dev/world/radiostudiodeltatv.it
 #EXTINF:-1 tvg-id="RadioTaorminaSicilia.it@SD" tvg-logo="https://i.imgur.com/SrhtocV.png" group-title="Undefined",Radio Taormina Sicilia (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/radiotaorminasicilia.it
+#EXTINF:-1 tvg-id="RadioTicinoChannel.it@SD" tvg-logo="https://i.imgur.com/aY715xZ.png" group-title="Undefined",Radio Ticino Channel (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/radioticinochannel.it
 #EXTINF:-1 tvg-id="RadioTVSerieA.it@SD" tvg-logo="https://www.legaseriea.it/assets/radiotv-logo.svg" group-title="Sports",Radio TV Serie A
 https://echo-tv.mehmetbahar196842.workers.dev/world/radiotvseriea.it
 #EXTINF:-1 tvg-id="RadioZeta.it@SD" tvg-logo="https://i.imgur.com/K2xLMin.png" group-title="Music",Radio Zeta (1080p)

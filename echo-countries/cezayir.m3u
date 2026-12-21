@@ -25,6 +25,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/elwataniatv.dz
 https://echo-tv.mehmetbahar196842.workers.dev/world/ennahartv.dz
 #EXTINF:-1 tvg-id="OneTV.dz@SD" tvg-logo="https://i.imgur.com/wluVKm3.png" group-title="Entertainment",One TV (Algeria) (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/onetv.dz
+#EXTINF:-1 tvg-id="TV1.dz@SD" tvg-logo="https://i.imgur.com/F0DOrxX.png" group-title="General",TV1 (Algeria) (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/tv1.dz
 #EXTINF:-1 tvg-id="TV2.dz@SD" tvg-logo="https://i.imgur.com/VEb631f.png" group-title="General",TV2 (Algeria) (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/tv2.dz
 #EXTINF:-1 tvg-id="TV3.dz@SD" tvg-logo="https://i.imgur.com/EQTGCbm.png" group-title="News",TV3 (Algeria) (1080p)

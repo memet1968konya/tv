@@ -53,6 +53,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/cafetradetv.ir
 https://echo-tv.mehmetbahar196842.workers.dev/world/classictv.ir
 #EXTINF:-1 tvg-id="DatisTV.ir@SD" tvg-logo="" group-title="Undefined",Datis TV
 https://echo-tv.mehmetbahar196842.workers.dev/world/datistv.ir
+#EXTINF:-1 tvg-id="DejTV.ir@SD" tvg-logo="" group-title="Undefined",Dej TV
+https://echo-tv.mehmetbahar196842.workers.dev/world/dejtv.ir
 #EXTINF:-1 tvg-id="DenaTV.ir@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/1/1c/Yasuj_DENA.svg/960px-Yasuj_DENA.svg.png" group-title="General",Dena TV (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/denatv.ir
 #EXTINF:-1 tvg-id="Energy.ir@SD" tvg-logo="https://static.telewebion.com/channelsLogo/9c150d8a-c4ab-4f72-9fb6-4e3fb65fc5ee/default" group-title="Undefined",Energy (1080p)
@@ -220,3 +222,5 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/yazdtv.ir
 https://echo-tv.mehmetbahar196842.workers.dev/world/yourtimetv.ir
 #EXTINF:-1 tvg-id="ZagrosTV.ir@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/e/e4/Kermanshah_Zaghros.svg/960px-Kermanshah_Zaghros.svg.png" group-title="General",Zagros TV (Iran) (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/zagrostv.ir
+#EXTINF:-1 tvg-id="ZedTV.ir@SD" tvg-logo="" group-title="Undefined",Zed TV
+https://echo-tv.mehmetbahar196842.workers.dev/world/zedtv.ir

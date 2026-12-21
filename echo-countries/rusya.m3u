@@ -519,6 +519,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/sibir24.ru
 https://echo-tv.mehmetbahar196842.workers.dev/world/simferopol24.ru
 #EXTINF:-1 tvg-id="Skorayapomoshch.ru@SD" tvg-logo="https://cdn2-static.ntv.ru/home/promo/24740/skoraya_pom_llive.jpg" group-title="Series",Skoraya pomoshch (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/skorayapomoshch.ru
+#EXTINF:-1 tvg-id="SmileTV.ru@HD" tvg-logo="https://static.tildacdn.com/tild3936-3138-4234-b536-326531343933/-_13x.png" group-title="Kids",Smile TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/smiletv.ru
 #EXTINF:-1 tvg-id="Smotrim100Detskoe.ru@SD" tvg-logo="https://i.imgur.com/1hsNeTa.png" group-title="Kids",Smotrim 100% Detskoe (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/smotrim100detskoe.ru
 #EXTINF:-1 tvg-id="Smotrim100Fakty.ru@SD" tvg-logo="https://i.imgur.com/dB3cJzO.png" group-title="Documentary",Smotrim 100% Fakty (1080p)

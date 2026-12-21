@@ -64,6 +64,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/alacantitv.es
 https://echo-tv.mehmetbahar196842.workers.dev/world/alcarriatv.es
 #EXTINF:-1 tvg-id="Almeria24hTV.es@SD" tvg-logo="https://i.imgur.com/GFjWtrV.png" group-title="News",Almeria 24h TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/almeria24htv.es
+#EXTINF:-1 tvg-id="AMCBreak.es@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/d3/AMC_Break_Print.svg/revision/latest/scale-to-width-down/512" group-title="Entertainment",AMC Break (540p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/amcbreak.es
 #EXTINF:-1 tvg-id="AnimeVision.es@SD" tvg-logo="https://i.imgur.com/pUpKznl.png" group-title="Animation",Anime Vision (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/animevision.es
 #EXTINF:-1 tvg-id="AnimeVisionClassics.es@SD" tvg-logo="https://i.imgur.com/mTaiEE1.png" group-title="Animation",Anime Vision Classics (1080p)
@@ -94,7 +96,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/bdnbadalona.es
 https://echo-tv.mehmetbahar196842.workers.dev/world/beteve.es
 #EXTINF:-1 tvg-id="BetisTV.es@SD" tvg-logo="https://i.imgur.com/OI7kQzs.png" group-title="Sports",Betis TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/betistv.es
-#EXTINF:-1 tvg-id="Boing.es@SD" tvg-logo="https://i.imgur.com/nUYuCAP.png" group-title="Kids",Boing (Spain)
+#EXTINF:-1 tvg-id="Boing.es@SD" tvg-logo="https://i.imgur.com/nUYuCAP.png" group-title="Kids",Boing (Spain) (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/boing.es
 #EXTINF:-1 tvg-id="BomCine.es@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Logo-bom.svg/960px-Logo-bom.svg.png" group-title="Movies",Bom Cine (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/bomcine.es
@@ -104,6 +106,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/bondiatv.es
 https://echo-tv.mehmetbahar196842.workers.dev/world/burrianateve.es
 #EXTINF:-1 tvg-id="CadenaEliteGranada.es@SD" tvg-logo="https://i.imgur.com/3yeGDTP.png" group-title="Music",Cadena Elite Granada (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/cadenaelitegranada.es
+#EXTINF:-1 tvg-id="Calle13Universal.es@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2c/Calle13_logo.svg" group-title="Undefined",Calle 13 Universal (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/calle13universal.es
 #EXTINF:-1 tvg-id="Canal3TVBiar.es@SD" tvg-logo="https://i.imgur.com/cnKCZkK.png" group-title="General",Canal 3 TV Biar (480p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/canal3tvbiar.es
 #EXTINF:-1 tvg-id="Canal4Catalunya.es@SD" tvg-logo="https://i.imgur.com/tQh8C3s.png" group-title="General",Canal 4 Catalunya (1080p)
@@ -189,6 +193,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/congresodelosdiputados5.es
 https://echo-tv.mehmetbahar196842.workers.dev/world/costanoroestetvsanlucardebarrameda.es
 #EXTINF:-1 tvg-id="CrimenHistoria.es@SD" tvg-logo="https://images.pluto.tv/channels/64ddcbb14c5ed80008fad416/colorLogoPNG.png" group-title="Documentary",Crimen & Historia (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/crimenhistoria.es
+#EXTINF:-1 tvg-id="Cuatro.es@SD" tvg-logo="https://i.imgur.com/NYLnABb.png" group-title="General",Cuatro (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/cuatro.es
 #EXTINF:-1 tvg-id="DejatedeHistoriasTV.es@SD" tvg-logo="https://i.imgur.com/Vortgm7.png" group-title="Entertainment",Dejate de Historias TV
 https://echo-tv.mehmetbahar196842.workers.dev/world/dejatedehistoriastv.es
 #EXTINF:-1 tvg-id="DiezTVLasVillas.es@SD" tvg-logo="https://i.imgur.com/QTA40lP.png" group-title="General",Diez TV Las Villas (1080p)
@@ -197,6 +203,10 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/dieztvlasvillas.es
 https://echo-tv.mehmetbahar196842.workers.dev/world/dieztvubeda.es
 #EXTINF:-1 tvg-id="DistritoTV.es@SD" tvg-logo="https://i.imgur.com/AqGIoIt.png" group-title="General",Distrito TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/distritotv.es
+#EXTINF:-1 tvg-id="Divinity.es@SD" tvg-logo="https://i.imgur.com/o7fvEr6.png" group-title="Lifestyle",Divinity (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/divinity.es
+#EXTINF:-1 tvg-id="DKISS.es@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/DKISS_2019_logo.svg/960px-DKISS_2019_logo.svg.png" group-title="General",DKISS (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/dkiss.es
 #EXTINF:-1 tvg-id="DMAX.es@SD" tvg-logo="https://i.imgur.com/En2sLlW.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Lifestyle",DMAX (Spain)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://echo-tv.mehmetbahar196842.workers.dev/world/dmax.es
@@ -283,6 +293,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/la2catalunya.es
 https://echo-tv.mehmetbahar196842.workers.dev/world/la8mediterraneo.es
 #EXTINF:-1 tvg-id="LaSeptima.es@HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/8d/La_S%C3%A9ptima_2026_II.svg/revision/latest?cb=20261106050649" group-title="General",La Septima (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/laseptima.es
+#EXTINF:-1 tvg-id="LaSexta.es@SD" tvg-logo="https://i.imgur.com/aKV5voq.png" group-title="Entertainment",La Sexta (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/lasexta.es
 #EXTINF:-1 tvg-id="LancelotTVLanzarote.es@SD" tvg-logo="https://i.imgur.com/RlzVIJP.png" group-title="General",Lancelot TV Lanzarote (404p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/lancelottvlanzarote.es
 #EXTINF:-1 tvg-id="LiraTV.es@SD" tvg-logo="https://i.imgur.com/hBswXYZ.png" group-title="Music",LiraTV (720p)
@@ -315,6 +327,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/musictvgranada.es
 https://echo-tv.mehmetbahar196842.workers.dev/world/mytimemovienetwork.es
 #EXTINF:-1 tvg-id="NegociosTV.es@SD" tvg-logo="https://m.media-amazon.com/images/I/21HEgSJn2gL.png" group-title="Business",Negocios TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/negociostv.es
+#EXTINF:-1 tvg-id="Neox.es@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Neox_2023_logo.svg/500px-Neox_2023_logo.svg.png" group-title="Entertainment",Neox (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/neox.es
 #EXTINF:-1 tvg-id="Nickelodeon.es@HD" tvg-logo="https://i.imgur.com/E84jnP8.png" group-title="Kids",Nickelodeon (Spain) HD (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/nickelodeon.es
 #EXTINF:-1 tvg-id="Nortevision.es@SD" tvg-logo="https://i.imgur.com/C5SYw7B.png" group-title="News",Nortevision (1080p)
@@ -406,10 +420,14 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/spektratv.es
 https://echo-tv.mehmetbahar196842.workers.dev/world/squirrel2.es
 #EXTINF:-1 tvg-id="Squirrel.es@SD" tvg-logo="https://i.imgur.com/9y8VcBr.png" group-title="Movies;Series",Squirrel (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/squirrel.es
+#EXTINF:-1 tvg-id="StarChannel.es@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png" group-title="Undefined",Star Channel (Spain) (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/starchannel.es
 #EXTINF:-1 tvg-id="StorieCriminali.es@IT" tvg-logo="https://images.pluto.tv/channels/66177d18c8311c0008d077d0/colorLogoPNG.png" group-title="Documentary",Storie Criminali
 https://echo-tv.mehmetbahar196842.workers.dev/world/storiecriminali.es
 #EXTINF:-1 tvg-id="SX3.es@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/SX3_logo.svg/960px-SX3_logo.svg.png" group-title="Animation;Kids;Public",SX3 (1080p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/world/sx3.es
+#EXTINF:-1 tvg-id="Syfy.es@SD" tvg-logo="https://i.imgur.com/4fMWhUE.png" group-title="Undefined",Syfy (Spain) (406p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/syfy.es
 #EXTINF:-1 tvg-id="Tac12CampdeTarragona.es@SD" tvg-logo="https://i.imgur.com/XHOVbSu.png" group-title="General",Tac12 Camp de Tarragona (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/tac12campdetarragona.es
 #EXTINF:-1 tvg-id="Taroteame.es@SD" tvg-logo="" group-title="Religious",Taroteame (576p)
@@ -427,6 +445,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/tele7bizkaia.es
 https://echo-tv.mehmetbahar196842.workers.dev/world/teleelx.es
 #EXTINF:-1 tvg-id="TeleSafor.es@SD" tvg-logo="https://i.imgur.com/EowJfr0.png" group-title="General",Tele Safor (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/telesafor.es
+#EXTINF:-1 tvg-id="Telecinco.es@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Telecinco.svg/500px-Telecinco.svg.png" group-title="General",Telecinco (Spain) (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/telecinco.es
 #EXTINF:-1 tvg-id="Teledeporte.es@SD" tvg-logo="https://i.ibb.co/0jxLdjnY/TDP.png" group-title="Sports",Teledeporte (720p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/world/teledeporte.es
 #EXTINF:-1 tvg-id="Teleganes.es@SD" tvg-logo="https://i.imgur.com/BXyplMX.png" group-title="General",Teleganes (720p)

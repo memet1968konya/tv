@@ -92,6 +92,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/clarovisiontv.do
 https://echo-tv.mehmetbahar196842.workers.dev/world/cntmastv.do
 #EXTINF:-1 tvg-id="COCOTV.do@SD" tvg-logo="https://i.imgur.com/CnAc7jU.png" group-title="Entertainment",COCO TV (1080p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/cocotv.do
+#EXTINF:-1 tvg-id="CodigoTV.do@HD" tvg-logo="https://imgur.com/DbjywI3.png" group-title="General",Codigo TV (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/world/codigotv.do
 #EXTINF:-1 tvg-id="ColimdoTV.do@SD" tvg-logo="https://i.imgur.com/ZeUgLCa.png" group-title="Sports",Colimdo TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/colimdotv.do
 #EXTINF:-1 tvg-id="ColomeTV.do@HD" tvg-logo="https://colometv.com/assets/images/logo.png" group-title="General",Colome TV (614p) [Not 24/7]

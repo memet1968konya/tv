@@ -19,6 +19,10 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/oireachtastvcommitteeroom4.i
 https://echo-tv.mehmetbahar196842.workers.dev/world/oireachtastvdaileireann.ie
 #EXTINF:-1 tvg-id="OireachtasTVSeanadEireann.ie@SD" tvg-logo="https://i.imgur.com/c5TI2DT.jpg" group-title="Legislative",Oireachtas TV Seanad Eireann (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/oireachtastvseanadeireann.ie
+#EXTINF:-1 tvg-id="PremierSports1.ie@SD" tvg-logo="https://i.imgur.com/eOybZMU.png" group-title="Sports",Premier Sports 1 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/premiersports1.ie
+#EXTINF:-1 tvg-id="PremierSports2.ie@SD" tvg-logo="https://i.imgur.com/Fx1n84p.png" group-title="Sports",Premier Sports 2 (Ireland) (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/premiersports2.ie
 #EXTINF:-1 tvg-id="RTEjr.ie@SD" tvg-logo="https://i.imgur.com/E3jxqu9.png" http-referrer="https://www.rte.ie/" http-user-agent="Win64" group-title="Undefined",RTEjr [Not 24/7]
 #EXTVLCOPT:http-referrer=https://www.rte.ie/
 #EXTVLCOPT:http-user-agent=Win64

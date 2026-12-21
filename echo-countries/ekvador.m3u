@@ -43,8 +43,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/laperlaradiotv.ec
 https://echo-tv.mehmetbahar196842.workers.dev/world/latacungatv.ec
 #EXTINF:-1 tvg-id="LoretoTV.ec@SD" tvg-logo="https://i.imgur.com/3qGSAT3.png" group-title="General",Loreto TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/loretotv.ec
-#EXTINF:-1 tvg-id="MagicaTv.ec@SD" tvg-logo="https://magicatv.com/magicatv-logo-512.png" group-title="Entertainment",Magica Tv (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/magicatv.ec
 #EXTINF:-1 tvg-id="MajestadTelevision.ec@SD" tvg-logo="https://i.imgur.com/d1GWRnm.png" group-title="General",Majestad Television (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/majestadtelevision.ec
 #EXTINF:-1 tvg-id="MakroDigitalTelevision.ec@SD" tvg-logo="https://makrodigitaltelevision.com/logo.jpg" group-title="Entertainment",MakroDigital Television (1080p)
@@ -99,6 +97,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/radiocuencaestereo.ec
 https://echo-tv.mehmetbahar196842.workers.dev/world/radiofantastica989fmtulcan.ec
 #EXTINF:-1 tvg-id="RadioFMMundoQuito.ec@SD" tvg-logo="https://i.imgur.com/1nNnYQO.png" group-title="Music",Radio FM Mundo Quito (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/radiofmmundoquito.ec
+#EXTINF:-1 tvg-id="RadioLaNueva977FMTulcan.ec@SD" tvg-logo="https://i.imgur.com/19FN4Lp.png" group-title="Entertainment",Radio La Nueva 97.7 FM Tulcan (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/radiolanueva977fmtulcan.ec
 #EXTINF:-1 tvg-id="RadioOnlineEC.ec@SD" tvg-logo="https://i.imgur.com/mZUtvkW.png" group-title="Music",Radio Online EC (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/radioonlineec.ec
 #EXTINF:-1 tvg-id="RadioPuntoRojo897FMGuayaquil.ec@SD" tvg-logo="https://i.imgur.com/x98pulH.png" group-title="Music",Radio Punto Rojo 89.7 FM Guayaquil (1080p)

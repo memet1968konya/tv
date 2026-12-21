@@ -13,6 +13,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/benietv.ci
 https://echo-tv.mehmetbahar196842.workers.dev/world/championtv.ci
 #EXTINF:-1 tvg-id="EcclesiaTV.ci@SD" tvg-logo="https://i.imgur.com/mgabVFd.png" group-title="Religious",Ecclesia TV (Ivory Coast)
 https://echo-tv.mehmetbahar196842.workers.dev/world/ecclesiatv.ci
+#EXTINF:-1 tvg-id="ExploitsTV.ci@SD" tvg-logo="https://i.imgur.com/3wC7tSG.jpeg" group-title="Religious",Exploits TV
+https://echo-tv.mehmetbahar196842.workers.dev/world/exploitstv.ci
 #EXTINF:-1 tvg-id="GuideLoveTV.ci@SD" tvg-logo="https://i.ibb.co/9gS2Y4G/guidelove-logo.png" group-title="Lifestyle",Guide Love TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/guidelovetv.ci
 #EXTINF:-1 tvg-id="IvoireChannel.ci@SD" tvg-logo="https://i.imgur.com/gKbNqQv.png" group-title="Music",Ivoire Channel (720p)
