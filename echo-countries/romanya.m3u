@@ -42,6 +42,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/antenasport.ro
 https://echo-tv.mehmetbahar196842.workers.dev/world/ardealtv.ro
 #EXTINF:-1 tvg-id="ArgesTV.ro@SD" tvg-logo="https://i.imgur.com/qufz6nk.png" group-title="General",Arges TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/argestv.ro
+#EXTINF:-1 tvg-id="ASTV.ro@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/1d/AS_TV_2025.png/revision/latest?cb=20250412121320" group-title="General",AS TV (Romania) (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/astv.ro
 #EXTINF:-1 tvg-id="AtomicAcademyTV.ro@SD" tvg-logo="https://i.imgur.com/ZbrDIbZ.png" group-title="Music",Atomic Academy TV (480p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/atomicacademytv.ro
 #EXTINF:-1 tvg-id="AtomicTV.ro@SD" tvg-logo="https://i.imgur.com/O4uI0Uy.png" group-title="Music",Atomic TV (360p)
@@ -276,6 +278,10 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/radiofxnet.ro
 https://echo-tv.mehmetbahar196842.workers.dev/world/radioromania3net.ro
 #EXTINF:-1 tvg-id="RadioRomaniaAntenaSatelor.ro@720p" tvg-logo="https://www.antenasatelor.ro/templates/default/images/custom/logo-main.svg" group-title="Music",Radio Romania Antena Satelor (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/radioromaniaantenasatelor.ro
+#EXTINF:-1 tvg-id="RadioRomaniaIasi.ro@SD" tvg-logo="https://www.radioiasi.ro/wp-content/themes/radioiasi/images/custom/logo-iasi.svg" group-title="General;Music",Radio Romania Iasi (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/radioromaniaiasi.ro
+#EXTINF:-1 tvg-id="RadioRomaniaOlteniaCraiova.ro@SD" tvg-logo="https://www.rador.ro/wp-content/uploads/2017/06/logo-radio-oltenia-craiova.png" group-title="General;Music",Radio Romania Oltenia-Craiova (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/radioromaniaolteniacraiova.ro
 #EXTINF:-1 tvg-id="RadioRomaniaTarguMures.ro@SD" tvg-logo="https://myradioonline.ro/public/uploads/radio_img/radio-romania-targu-mures/fb_cover.jpg" group-title="General;Music",Radio Romania Targu Mures (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/radioromaniatargumures.ro
 #EXTINF:-1 tvg-id="RadioZU.ro@720p" tvg-logo="https://radiozu.ro/img/logo-zu.png" group-title="Music",Radio ZU (720p)

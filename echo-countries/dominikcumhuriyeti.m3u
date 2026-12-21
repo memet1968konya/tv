@@ -305,6 +305,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/santacruztv.do
 https://echo-tv.mehmetbahar196842.workers.dev/world/santiagotv.do
 #EXTINF:-1 tvg-id="SenalDigitalTV.do@HD" tvg-logo="https://imgur.com/KGqUu1X.jpg" group-title="General",Senal Digital TV [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/senaldigitaltv.do
+#EXTINF:-1 tvg-id="SenalesTV.do@SD" tvg-logo="https://i.imgur.com/7Zr79F2.png" group-title="Lifestyle",Senales TV
+https://echo-tv.mehmetbahar196842.workers.dev/world/senalestv.do
 #EXTINF:-1 tvg-id="SiembraTV.do@SD" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3226-294x165-FFFFFF.jpg" group-title="Music",Siembra TV (Dominican Republic) (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/siembratv.do
 #EXTINF:-1 tvg-id="SimavisionCanal18.do@SD" tvg-logo="https://i.imgur.com/io9o30K.jpg" group-title="General",Simavision Canal 18 (1080p)

@@ -121,6 +121,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/televisoradeoriente.ve
 https://echo-tv.mehmetbahar196842.workers.dev/world/tnoradio.ve
 #EXTINF:-1 tvg-id="TorococoTV.ve@SD" tvg-logo="https://i.ibb.co/9N7Scn8/1400-Torococo-TV.png" group-title="General",Torococo TV (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/torococotv.ve
+#EXTINF:-1 tvg-id="TRT.ve@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/67/Canal_trt_logo.PNG" group-title="General",TRT (Venezuela) (410p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/world/trt.ve
 #EXTINF:-1 tvg-id="TuTV.ve@SD" tvg-logo="https://i.imgur.com/OBEmXQF.png" group-title="General",Tu TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/tutv.ve
 #EXTINF:-1 tvg-id="TVFANB.ve@SD" tvg-logo="https://i.imgur.com/yaEyv29.png" group-title="General",TV FANB (576p)

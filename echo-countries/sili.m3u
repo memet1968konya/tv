@@ -135,6 +135,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/fortalezatv.cl
 https://echo-tv.mehmetbahar196842.workers.dev/world/frecuencia7tv.cl
 #EXTINF:-1 tvg-id="FunBox.cl@SD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfA8c7azvObSS8VcFnd-xuHh3mcXezXPqgz5R0BFtxuZhYQ8Kovg5DMsY&s=10" group-title="Kids",FunBox (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/funbox.cl
+#EXTINF:-1 tvg-id="GenialTV.cl@SD" tvg-logo="https://i.imgur.com/uBC8e96.png" group-title="Music",Genial TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/genialtv.cl
 #EXTINF:-1 tvg-id="Girovisual.cl@SD" tvg-logo="https://i.imgur.com/BYBMuhf.png" group-title="Entertainment",Girovisual (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/girovisual.cl
 #EXTINF:-1 tvg-id="GVision.cl@SD" tvg-logo="https://i.imgur.com/jUPHG21.png" group-title="Education",GVision (288p)
@@ -327,6 +329,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/tendenciasprime.cl
 https://echo-tv.mehmetbahar196842.workers.dev/world/tevex.cl
 #EXTINF:-1 tvg-id="ThemaTelevision.cl@SD" tvg-logo="https://www.thematelevision.cl/wp-content/uploads/2019/08/fffffffff.png" group-title="Undefined",Thema Television (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/thematelevision.cl
+#EXTINF:-1 tvg-id="TNE.cl@SD" tvg-logo="https://i.imgur.com/8QbvXva.png" group-title="Religious",TNE (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/world/tne.cl
 #EXTINF:-1 tvg-id="TNTSports.cl@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/TNT_Sports_2021_logo.svg/960px-TNT_Sports_2021_logo.svg.png" group-title="Sports",TNT Sports (480p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/tntsports.cl
 #EXTINF:-1 tvg-id="TNTSportsPremium.cl@ArgentinaHD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/TNT_Sports_Premium_%28Argentina%29.png/960px-TNT_Sports_Premium_%28Argentina%29.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Sports",TNT Sports Premium ArgentinaHD (1080p)

@@ -1,11 +1,11 @@
 {
-  "total": 9808,
+  "total": 9832,
   "items": [
     {
       "cc": "us",
       "name": "ABD",
       "slug": "abd",
-      "count": 1637
+      "count": 1639
     },
     {
       "cc": "af",
@@ -137,7 +137,7 @@
       "cc": "bo",
       "name": "Bolivya",
       "slug": "bolivya",
-      "count": 74
+      "count": 78
     },
     {
       "cc": "ba",
@@ -149,7 +149,7 @@
       "cc": "br",
       "name": "Brezilya",
       "slug": "brezilya",
-      "count": 234
+      "count": 236
     },
     {
       "cc": "vg",
@@ -167,7 +167,7 @@
       "cc": "bg",
       "name": "Bulgaristan",
       "slug": "bulgaristan",
-      "count": 74
+      "count": 75
     },
     {
       "cc": "bf",
@@ -245,13 +245,13 @@
       "cc": "do",
       "name": "Dominik Cumhuriyeti",
       "slug": "dominikcumhuriyeti",
-      "count": 230
+      "count": 231
     },
     {
       "cc": "ec",
       "name": "Ekvador",
       "slug": "ekvador",
-      "count": 77
+      "count": 78
     },
     {
       "cc": "gq",
@@ -263,7 +263,7 @@
       "cc": "sv",
       "name": "El Salvador",
       "slug": "elsalvador",
-      "count": 32
+      "count": 33
     },
     {
       "cc": "id",
@@ -467,7 +467,7 @@
       "cc": "it",
       "name": "İtalya",
       "slug": "italya",
-      "count": 288
+      "count": 286
     },
     {
       "cc": "is",
@@ -515,7 +515,7 @@
       "cc": "bq",
       "name": "Karayip Hollandası",
       "slug": "karayiphollandasi",
-      "count": 3
+      "count": 4
     },
     {
       "cc": "qa",
@@ -551,7 +551,7 @@
       "cc": "co",
       "name": "Kolombiya",
       "slug": "kolombiya",
-      "count": 127
+      "count": 128
     },
     {
       "cc": "cg",
@@ -719,7 +719,7 @@
       "cc": "mz",
       "name": "Mozambik",
       "slug": "mozambik",
-      "count": 6
+      "count": 5
     },
     {
       "cc": "mm",
@@ -791,13 +791,13 @@
       "cc": "py",
       "name": "Paraguay",
       "slug": "paraguay",
-      "count": 48
+      "count": 50
     },
     {
       "cc": "pe",
       "name": "Peru",
       "slug": "peru",
-      "count": 168
+      "count": 171
     },
     {
       "cc": "pl",
@@ -809,7 +809,7 @@
       "cc": "pt",
       "name": "Portekiz",
       "slug": "portekiz",
-      "count": 55
+      "count": 56
     },
     {
       "cc": "pr",
@@ -821,7 +821,7 @@
       "cc": "ro",
       "name": "Romanya",
       "slug": "romanya",
-      "count": 199
+      "count": 202
     },
     {
       "cc": "rw",
@@ -863,7 +863,7 @@
       "cc": "sn",
       "name": "Senegal",
       "slug": "senegal",
-      "count": 10
+      "count": 11
     },
     {
       "cc": "rs",
@@ -941,7 +941,7 @@
       "cc": "cl",
       "name": "Şili",
       "slug": "sili",
-      "count": 195
+      "count": 197
     },
     {
       "cc": "tj",
@@ -1037,7 +1037,7 @@
       "cc": "ve",
       "name": "Venezuela",
       "slug": "venezuela",
-      "count": 76
+      "count": 77
     },
     {
       "cc": "vn",

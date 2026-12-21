@@ -225,9 +225,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/nickelodeon.it
 https://echo-tv.mehmetbahar196842.workers.dev/world/nove.it
 #EXTINF:-1 tvg-id="NTN.it@SD" tvg-logo="https://i.imgur.com/AW5fJwa.png" group-title="General",NTN (Italy) (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/ntn.it
-#EXTINF:-1 tvg-id="Odeon24.it@SD" tvg-logo="https://i.imgur.com/Ho7SdXY.png" http-referrer="https://www.grupposciscione.it/odeon-2/#/?playlistId=0&videoId=0" group-title="General",Odeon 24 (576p)
-#EXTVLCOPT:http-referrer=https://www.grupposciscione.it/odeon-2/#/?playlistId=0&videoId=0
-https://echo-tv.mehmetbahar196842.workers.dev/world/odeon24.it
 #EXTINF:-1 tvg-id="OndaNovaraTV.it@SD" tvg-logo="https://i.imgur.com/DTxhOhT.png" group-title="General",Onda Novara TV (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/ondanovaratv.it
 #EXTINF:-1 tvg-id="OndaTV.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/it/thumb/9/99/Ondatv.jpg/512px-Ondatv.jpg" group-title="General",Onda TV (Italy) (568p)
@@ -254,6 +251,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/peertvsouthtyrol.it
 https://echo-tv.mehmetbahar196842.workers.dev/world/peertvsudtirol.it
 #EXTINF:-1 tvg-id="PescaeCaccia.it@SD" tvg-logo="https://i.imgur.com/nW5dJBl.png" group-title="Outdoor",Pesca e Caccia (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/pescaecaccia.it
+#EXTINF:-1 tvg-id="PrimaFree.it@SD" tvg-logo="https://irp.cdn-website.com/184bfd6a/MOBILE/jpg/477.jpg" group-title="General",Prima Free (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/primafree.it
 #EXTINF:-1 tvg-id="Primocanale.it@SD" tvg-logo="https://i.imgur.com/eunZ2Sa.png" group-title="Undefined",Primocanale (1080p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/primocanale.it
 #EXTINF:-1 tvg-id="QuartoCanaleFlegreo.it@SD" tvg-logo="https://i.imgur.com/XfNSWp0.png" group-title="General",Quarto Canale Flegreo (720p)
@@ -291,8 +290,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/radioradiotv.it
 https://echo-tv.mehmetbahar196842.workers.dev/world/radiostudiodeltatv.it
 #EXTINF:-1 tvg-id="RadioTaorminaSicilia.it@SD" tvg-logo="https://i.imgur.com/SrhtocV.png" group-title="Undefined",Radio Taormina Sicilia (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/radiotaorminasicilia.it
-#EXTINF:-1 tvg-id="RadioTicinoChannel.it@SD" tvg-logo="https://i.imgur.com/aY715xZ.png" group-title="Undefined",Radio Ticino Channel (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/radioticinochannel.it
 #EXTINF:-1 tvg-id="RadioTVSerieA.it@SD" tvg-logo="https://www.legaseriea.it/assets/radiotv-logo.svg" group-title="Sports",Radio TV Serie A
 https://echo-tv.mehmetbahar196842.workers.dev/world/radiotvseriea.it
 #EXTINF:-1 tvg-id="RadioZeta.it@SD" tvg-logo="https://i.imgur.com/K2xLMin.png" group-title="Music",Radio Zeta (1080p)
@@ -461,8 +458,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/supertvoristano.it
 https://echo-tv.mehmetbahar196842.workers.dev/world/super.it
 #EXTINF:-1 tvg-id="SuperTennis.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/it/thumb/6/6a/SuperTennis_-_Logo_2016.svg/960px-SuperTennis_-_Logo_2016.svg.png" group-title="Sports",SuperTennis (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/supertennis.it
-#EXTINF:-1 tvg-id="T9.it@SD" tvg-logo="https://i.imgur.com/kQKzpYj.png" group-title="General",T9 (288p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/t9.it
 #EXTINF:-1 tvg-id="TaurianovaTV.it@HD" tvg-logo="https://www.taurianovatv.it/wp-content/uploads/2024/04/cropped-FotoJet-2-HD15.jpg" group-title="General",Taurianova TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/taurianovatv.it
 #EXTINF:-1 tvg-id="TeatroTV.it@SD" tvg-logo="https://i.imgur.com/GbyLSc2.png" group-title="Culture",Teatro TV (720p)

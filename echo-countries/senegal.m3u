@@ -15,6 +15,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/gmstv.sn
 https://echo-tv.mehmetbahar196842.workers.dev/world/lougatv.sn
 #EXTINF:-1 tvg-id="SenewebTV.sn@SD" tvg-logo="https://i.imgur.com/i9P2qjs.png" group-title="General",Seneweb TV [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/world/senewebtv.sn
+#EXTINF:-1 tvg-id="SenJeunesTV.sn@SD" tvg-logo="https://i.imgur.com/MeCSPsI.jpg" group-title="General",SenJeunes TV (480p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/world/senjeunestv.sn
 #EXTINF:-1 tvg-id="SunuLabelTV.sn@SD" tvg-logo="https://i.imgur.com/Ibp7IBk.jpeg" group-title="News",SunuLabel TV (480p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/sunulabeltv.sn
 #EXTINF:-1 tvg-id="TeleMusikSenegal.sn@SD" tvg-logo="https://i.imgur.com/dPAPLsd.png" group-title="Music",TeleMusik Senegal (720p)

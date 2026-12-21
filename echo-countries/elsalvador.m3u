@@ -19,6 +19,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/canal11tutv.sv
 https://echo-tv.mehmetbahar196842.workers.dev/world/canal15elzamorano.sv
 #EXTINF:-1 tvg-id="Canal65.sv@SD" tvg-logo="https://i.imgur.com/P15QovY.png" group-title="Religious",Canal 65 (1080p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/canal65.sv
+#EXTINF:-1 tvg-id="CanalTRV.sv@SD" tvg-logo="https://i.imgur.com/g5QKQ2E.png" group-title="General",Canal TRV (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/canaltrv.sv
 #EXTINF:-1 tvg-id="El15TV.sv@SD" tvg-logo="https://i.imgur.com/LsrCVy3.jpg" group-title="General",El 15 TV (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/el15tv.sv
 #EXTINF:-1 tvg-id="ElCaminoTV.sv@SD" tvg-logo="https://i.imgur.com/ZSktjGB.png" group-title="Religious",El Camino TV (480p)

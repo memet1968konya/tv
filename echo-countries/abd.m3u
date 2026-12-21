@@ -1083,6 +1083,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/fairgroundaicreatortv.us
 https://echo-tv.mehmetbahar196842.workers.dev/world/faithtv.us
 #EXTINF:-1 tvg-id="FamilyTies.us@SD" tvg-logo="https://i.imgur.com/WJEkKCb.png" group-title="Series",Family Ties
 https://echo-tv.mehmetbahar196842.workers.dev/world/familyties.us
+#EXTINF:-1 tvg-id="FanDuelTV.us@SD" tvg-logo="https://i.imgur.com/YPHrFU0.png" group-title="Sports",FanDuel TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/fandueltv.us
 #EXTINF:-1 tvg-id="Farscape.us@SD" tvg-logo="https://i.imgur.com/2WH4lSc.png" group-title="Series",Farscape
 https://echo-tv.mehmetbahar196842.workers.dev/world/farscape.us
 #EXTINF:-1 tvg-id="FashionFinds.us@SD" tvg-logo="https://i.imgur.com/GvDRZgq.png" group-title="Lifestyle;Shop",Fashion Finds (720p)
@@ -1377,7 +1379,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/hsn.us
 https://echo-tv.mehmetbahar196842.workers.dev/world/htv1houstontelevision.us
 #EXTINF:-1 tvg-id="HTV2HoustonTelevision.us@SD" tvg-logo="https://i.imgur.com/zvj1boM.jpg" group-title="Legislative",HTV 2 Houston Television (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/htv2houstontelevision.us
-#EXTINF:-1 tvg-id="HTV.us@SD" tvg-logo="https://i.imgur.com/NlKFNHS.png" group-title="Music",HTV (720p)
+#EXTINF:-1 tvg-id="HTV.us@SD" tvg-logo="https://i.imgur.com/NlKFNHS.png" group-title="Music",HTV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/htv.us
 #EXTINF:-1 tvg-id="HumorMill.us@SD" tvg-logo="https://i.imgur.com/e5W91v2.png" group-title="Comedy",Humor Mill (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/humormill.us
@@ -2018,6 +2020,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/olelo53.us
 https://echo-tv.mehmetbahar196842.workers.dev/world/olelo54.us
 #EXTINF:-1 tvg-id="Olelo55.us@SD" tvg-logo="https://i.imgur.com/0qe2R8b.png" group-title="Entertainment",Olelo 55 (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/olelo55.us
+#EXTINF:-1 tvg-id="OmideIranTV.us@SD" tvg-logo="https://i.imgur.com/CeMf68L.png" group-title="Entertainment",Omid e Iran TV
+https://echo-tv.mehmetbahar196842.workers.dev/world/omideirantv.us
 #EXTINF:-1 tvg-id="OnPatrolLive.us@HD" tvg-logo="https://i.imgur.com/OAThfQx.png" group-title="Series",On Patrol: Live (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/onpatrollive.us
 #EXTINF:-1 tvg-id="OnTheCase.us@UK" tvg-logo="https://i.imgur.com/TAmVjUL.png" group-title="Documentary",On The Case

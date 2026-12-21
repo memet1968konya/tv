@@ -208,6 +208,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/televid.co
 https://echo-tv.mehmetbahar196842.workers.dev/world/teleandes.co
 #EXTINF:-1 tvg-id="Teleantioquia.co@SD" tvg-logo="https://i.imgur.com/6WMV2Az.png" group-title="General",Teleantioquia (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/teleantioquia.co
+#EXTINF:-1 tvg-id="Telebolivar.co@SD" tvg-logo="https://i.imgur.com/dYhnVoV.png" group-title="General",Telebolivar (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/telebolivar.co
 #EXTINF:-1 tvg-id="Telecafe.co@SD" tvg-logo="https://i.imgur.com/28XmS1J.png" group-title="General",Telecafe (Colombia) (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/telecafe.co
 #EXTINF:-1 tvg-id="Telecaribe.co@SD" tvg-logo="https://i.imgur.com/E35cXHt.png" group-title="General",Telecaribe (1080p)

@@ -5,6 +5,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/5diastv.py
 https://echo-tv.mehmetbahar196842.workers.dev/world/a24paraguay.py
 #EXTINF:-1 tvg-id="ABCTVParaguay.py@SD" tvg-logo="https://i.imgur.com/OqfBMGy.png" group-title="News",ABC-TV Paraguay
 https://echo-tv.mehmetbahar196842.workers.dev/world/abctvparaguay.py
+#EXTINF:-1 tvg-id="AGRFMTV.py@SD" tvg-logo="https://i.imgur.com/tg6EjTU.png" group-title="General",AGR FM TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/agrfmtv.py
 #EXTINF:-1 tvg-id="AlcanceFMPLAYTV.py@SD" tvg-logo="https://i.imgur.com/ymcWecA.png" group-title="Music",Alcance FM PLAY TV
 https://echo-tv.mehmetbahar196842.workers.dev/world/alcancefmplaytv.py
 #EXTINF:-1 tvg-id="AltMediaTV.py@SD" tvg-logo="https://i.imgur.com/YkOgWMc.png" group-title="Entertainment",Alt Media TV
@@ -27,6 +29,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/cosmostv.py
 #EXTINF:-1 tvg-id="DelReyTV.py@SD" tvg-logo="https://i.imgur.com/Zjxvg9u.jpeg" http-referrer="https://tvonline.com.py/" group-title="Entertainment",Del Rey TV (1080p)
 #EXTVLCOPT:http-referrer=https://tvonline.com.py/
 https://echo-tv.mehmetbahar196842.workers.dev/world/delreytv.py
+#EXTINF:-1 tvg-id="FarraPlay.py@SD" tvg-logo="https://i.imgur.com/bXWzstH.png" group-title="Music",Farra Play (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/farraplay.py
 #EXTINF:-1 tvg-id="Gen.py@SD" tvg-logo="https://i.imgur.com/vEMnZF4.png" http-referrer="https%3A//gentv.desdepylabs.com/External/gentv" group-title="General",Gen
 #EXTVLCOPT:http-referrer=https%3A//gentv.desdepylabs.com/External/gentv
 https://echo-tv.mehmetbahar196842.workers.dev/world/gen.py
