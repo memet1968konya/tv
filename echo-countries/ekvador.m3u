@@ -115,8 +115,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/rtrtv.ec
 https://echo-tv.mehmetbahar196842.workers.dev/world/rts.ec
 #EXTINF:-1 tvg-id="RTU.ec@SD" tvg-logo="https://i.imgur.com/1OWvMP4.png" group-title="News",RTU (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/rtu.ec
-#EXTINF:-1 tvg-id="RTV.ec@SD" tvg-logo="https://i.imgur.com/DzxGHRZ.png" group-title="General",RTV (Ecuador) (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/rtv.ec
 #EXTINF:-1 tvg-id="SonoOndaTV.ec@SD" tvg-logo="https://i.imgur.com/HWHeqWY.png" group-title="Undefined",Sono Onda TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/sonoondatv.ec
 #EXTINF:-1 tvg-id="Sonovision.ec@SD" tvg-logo="https://i.imgur.com/W5eOKif.png" group-title="General",Sonovision (614p)

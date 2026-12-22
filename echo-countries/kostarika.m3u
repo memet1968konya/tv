@@ -98,8 +98,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/supercable.cr
 https://echo-tv.mehmetbahar196842.workers.dev/world/tdtv.cr
 #EXTINF:-1 tvg-id="TeleUno.cr@SD" tvg-logo="https://i.imgur.com/eRwYxc2.png" group-title="Undefined",Tele Uno (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/teleuno.cr
-#EXTINF:-1 tvg-id="TeleBrunca.cr@SD" tvg-logo="https://i.imgur.com/m3xu6Ms.png" group-title="General",TeleBrunca (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/telebrunca.cr
 #EXTINF:-1 tvg-id="TeleMas.cr@SD" tvg-logo="https://i.imgur.com/5Rc8mA5.png" group-title="Entertainment",TeleMas (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/telemas.cr
 #EXTINF:-1 tvg-id="TeleredTelevision.cr@SD" tvg-logo="https://i.imgur.com/cIvfnsa.jpg" http-referrer="https://teleredtelevision.com/" group-title="General",Telered Television (576p) [Geo-blocked]

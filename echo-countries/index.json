@@ -1,11 +1,11 @@
 {
-  "total": 9832,
+  "total": 9813,
   "items": [
     {
       "cc": "us",
       "name": "ABD",
       "slug": "abd",
-      "count": 1639
+      "count": 1638
     },
     {
       "cc": "af",
@@ -71,7 +71,7 @@
       "cc": "az",
       "name": "Azerbaycan",
       "slug": "azerbaycan",
-      "count": 8
+      "count": 7
     },
     {
       "cc": "bs",
@@ -137,7 +137,7 @@
       "cc": "bo",
       "name": "Bolivya",
       "slug": "bolivya",
-      "count": 78
+      "count": 79
     },
     {
       "cc": "ba",
@@ -191,7 +191,7 @@
       "cc": "dz",
       "name": "Cezayir",
       "slug": "cezayir",
-      "count": 16
+      "count": 15
     },
     {
       "cc": "ci",
@@ -245,13 +245,13 @@
       "cc": "do",
       "name": "Dominik Cumhuriyeti",
       "slug": "dominikcumhuriyeti",
-      "count": 231
+      "count": 233
     },
     {
       "cc": "ec",
       "name": "Ekvador",
       "slug": "ekvador",
-      "count": 78
+      "count": 77
     },
     {
       "cc": "gq",
@@ -467,7 +467,7 @@
       "cc": "it",
       "name": "İtalya",
       "slug": "italya",
-      "count": 286
+      "count": 287
     },
     {
       "cc": "is",
@@ -575,7 +575,7 @@
       "cc": "cr",
       "name": "Kosta Rika",
       "slug": "kostarika",
-      "count": 65
+      "count": 64
     },
     {
       "cc": "kw",
@@ -725,7 +725,7 @@
       "cc": "mm",
       "name": "Myanmar (Burma)",
       "slug": "myanmarburma",
-      "count": 14
+      "count": 13
     },
     {
       "cc": "na",
@@ -797,13 +797,13 @@
       "cc": "pe",
       "name": "Peru",
       "slug": "peru",
-      "count": 171
+      "count": 173
     },
     {
       "cc": "pl",
       "name": "Polonya",
       "slug": "polonya",
-      "count": 115
+      "count": 114
     },
     {
       "cc": "pt",
@@ -821,7 +821,7 @@
       "cc": "ro",
       "name": "Romanya",
       "slug": "romanya",
-      "count": 202
+      "count": 203
     },
     {
       "cc": "rw",
@@ -833,7 +833,7 @@
       "cc": "ru",
       "name": "Rusya",
       "slug": "rusya",
-      "count": 349
+      "count": 331
     },
     {
       "cc": "kn",
@@ -941,7 +941,7 @@
       "cc": "cl",
       "name": "Şili",
       "slug": "sili",
-      "count": 197
+      "count": 198
     },
     {
       "cc": "tj",
@@ -959,7 +959,7 @@
       "cc": "th",
       "name": "Tayland",
       "slug": "tayland",
-      "count": 69
+      "count": 68
     },
     {
       "cc": "tw",
@@ -989,7 +989,7 @@
       "cc": "tr",
       "name": "Türkiye",
       "slug": "turkiye",
-      "count": 170
+      "count": 169
     },
     {
       "cc": "tm",
@@ -1001,7 +1001,7 @@
       "cc": "ug",
       "name": "Uganda",
       "slug": "uganda",
-      "count": 25
+      "count": 24
     },
     {
       "cc": "ua",

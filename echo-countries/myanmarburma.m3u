@@ -15,8 +15,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/mrtvfarmer.mm
 https://echo-tv.mehmetbahar196842.workers.dev/world/mrtvnews.mm
 #EXTINF:-1 tvg-id="MRTVNRC.mm@SD" tvg-logo="https://i.imgur.com/5aLFslk.jpg" group-title="Culture",MRTV NRC
 https://echo-tv.mehmetbahar196842.workers.dev/world/mrtvnrc.mm
-#EXTINF:-1 tvg-id="MRTVSports.mm@SD" tvg-logo="https://i.imgur.com/cFTR4kC.png" group-title="Sports",MRTV Sports [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/mrtvsports.mm
 #EXTINF:-1 tvg-id="MWD.mm@SD" tvg-logo="https://i.imgur.com/zyTQG9F.png" group-title="General",MWD (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/mwd.mm
 #EXTINF:-1 tvg-id="MWDMovies.mm@SD" tvg-logo="https://i.imgur.com/5KRsqeF.png" group-title="Movies",MWD Movies [Not 24/7]

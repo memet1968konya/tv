@@ -103,6 +103,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/disneyjunior.ro
 https://echo-tv.mehmetbahar196842.workers.dev/world/diva.ro
 #EXTINF:-1 tvg-id="DottoTV.ro@SD" tvg-logo="https://i.imgur.com/pfs882Z.png" group-title="News",Dotto TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/dottotv.ro
+#EXTINF:-1 tvg-id="DuckTV.ro@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/bc/Duck_TV.svg/revision/latest?cb=20191212111607" group-title="Kids",Duck TV
+https://echo-tv.mehmetbahar196842.workers.dev/world/ducktv.ro
 #EXTINF:-1 tvg-id="EMITV.ro@SD" tvg-logo="https://i.imgur.com/B5zssCz.png" group-title="Music",EMI TV (576i)
 https://echo-tv.mehmetbahar196842.workers.dev/world/emitv.ro
 #EXTINF:-1 tvg-id="EtnoTV.ro@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/ec/ETNOTV.svg/revision/latest?cb=20240313112928" group-title="General",Etno TV

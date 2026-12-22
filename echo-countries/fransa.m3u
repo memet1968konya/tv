@@ -39,7 +39,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/antennereunion.fr
 https://echo-tv.mehmetbahar196842.workers.dev/world/arte.fr
 #EXTINF:-1 tvg-id="Automotolachaine.fr@SD" tvg-logo="https://i.imgur.com/ebf2uc7.png" group-title="Auto",Automoto la chaine (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/automotolachaine.fr
-#EXTINF:-1 tvg-id="BerbereTV.fr@SD" tvg-logo="https://i.imgur.com/Uc2PAmL.png" group-title="Culture",Berbere TV (720p)
+#EXTINF:-1 tvg-id="BerbereTV.fr@SD" tvg-logo="https://i.imgur.com/Uc2PAmL.png" group-title="Culture",Berbere TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/berberetv.fr
 #EXTINF:-1 tvg-id="BFM2.fr@HD" tvg-logo="https://alloforfait.fr/wp-content/uploads/2024/03/logo-bfm2-300x200.jpg" group-title="News",BFM2 (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/bfm2.fr
@@ -91,13 +91,13 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/cstar.fr
 https://echo-tv.mehmetbahar196842.workers.dev/world/caillou.fr
 #EXTINF:-1 tvg-id="CanalJ.fr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Canal_J_2019_Logo.png/960px-Canal_J_2019_Logo.png" group-title="Kids",Canal J (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/canalj.fr
-#EXTINF:-1 tvg-id="CanalPlus.fr@SD" tvg-logo="https://i.imgur.com/5HcyMnW.png" group-title="Entertainment",Canal+ (720p)
+#EXTINF:-1 tvg-id="CanalPlus.fr@SD" tvg-logo="https://i.imgur.com/5HcyMnW.png" group-title="Entertainment",Canal+ (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/canalplus.fr
-#EXTINF:-1 tvg-id="CanalPlusBoxOffice.fr@French" tvg-logo="https://i.imgur.com/RPZFpcH.png" group-title="Movies",Canal+ Box Office (720p)
+#EXTINF:-1 tvg-id="CanalPlusBoxOffice.fr@French" tvg-logo="https://i.imgur.com/RPZFpcH.png" group-title="Movies",Canal+ Box Office (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/canalplusboxoffice.fr
-#EXTINF:-1 tvg-id="CanalPlusDocs.fr@SD" tvg-logo="https://i.imgur.com/WFXhE8f.png" group-title="Documentary",Canal+ Docs (720p)
+#EXTINF:-1 tvg-id="CanalPlusDocs.fr@SD" tvg-logo="https://i.imgur.com/WFXhE8f.png" group-title="Documentary",Canal+ Docs (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/canalplusdocs.fr
-#EXTINF:-1 tvg-id="CanalPlusFoot.fr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/eb/Canal%2BFoot.png" group-title="Sports",Canal+ Foot
+#EXTINF:-1 tvg-id="CanalPlusFoot.fr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/eb/Canal%2BFoot.png" group-title="Sports",Canal+ Foot (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/canalplusfoot.fr
 #EXTINF:-1 tvg-id="CannesLerinsTV.fr@SD" tvg-logo="https://i.imgur.com/atlgnum.png" group-title="General",Cannes Lerins TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/canneslerinstv.fr
@@ -111,7 +111,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/cinewestern.fr
 https://echo-tv.mehmetbahar196842.workers.dev/world/cineplusclassic.fr
 #EXTINF:-1 tvg-id="CinePlusEmotion.fr@SD" tvg-logo="https://i.imgur.com/upYjPvc.jpeg" group-title="Movies",Cine+ Emotion (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/cineplusemotion.fr
-#EXTINF:-1 tvg-id="CinePlusFrisson.fr@SD" tvg-logo="https://i.imgur.com/MwFtbnR.jpeg" group-title="Movies",Cine+ Frisson (720p)
+#EXTINF:-1 tvg-id="CinePlusFrisson.fr@SD" tvg-logo="https://i.imgur.com/MwFtbnR.jpeg" group-title="Movies",Cine+ Frisson (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/cineplusfrisson.fr
 #EXTINF:-1 tvg-id="CNews.fr@SD" tvg-logo="https://i.imgur.com/sSNhk2g.png" group-title="News",CNews (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/cnews.fr
@@ -123,7 +123,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/comedycentral.fr
 https://echo-tv.mehmetbahar196842.workers.dev/world/crimedistrict.fr
 #EXTINF:-1 tvg-id="DBMTV.fr@SD" tvg-logo="https://i.imgur.com/ab6p2SW.png" group-title="Music",DBM TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/dbmtv.fr
-#EXTINF:-1 tvg-id="DiscoveryChannel.fr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" group-title="Entertainment",Discovery Channel (France)
+#EXTINF:-1 tvg-id="DiscoveryChannel.fr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" group-title="Entertainment",Discovery Channel (France) (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/discoverychannel.fr
 #EXTINF:-1 tvg-id="DisneyJr.fr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" group-title="Kids",Disney Jr. (France) (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/disneyjr.fr
@@ -218,7 +218,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/m6music.fr
 https://echo-tv.mehmetbahar196842.workers.dev/world/mangas.fr
 #EXTINF:-1 tvg-id="MCMPop.fr@SD" tvg-logo="https://i.imgur.com/j31lBL7.png" group-title="Music",MCM Pop
 https://echo-tv.mehmetbahar196842.workers.dev/world/mcmpop.fr
-#EXTINF:-1 tvg-id="MCMTop.fr@SD" tvg-logo="https://i.imgur.com/EVtWQLd.png" group-title="Music",MCM Top (France) (576p)
+#EXTINF:-1 tvg-id="MCMTop.fr@SD" tvg-logo="https://i.imgur.com/EVtWQLd.png" group-title="Music",MCM Top (France) (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/mcmtop.fr
 #EXTINF:-1 tvg-id="MDL.fr@SD" tvg-logo="https://i.imgur.com/REN30bx.png" group-title="Undefined",MDL (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/mdl.fr
@@ -244,7 +244,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/nickelodeon.fr
 https://echo-tv.mehmetbahar196842.workers.dev/world/nickelodeonjunior.fr
 #EXTINF:-1 tvg-id="Nicktoons.fr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/be/Nicktoons_Logo_2023.svg" group-title="Kids",Nicktoons (France) (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/nicktoons.fr
-#EXTINF:-1 tvg-id="NovelasTV.fr@SD" tvg-logo="https://i.imgur.com/HZw19jM.png" group-title="Series",Novelas TV (504p)
+#EXTINF:-1 tvg-id="NovelasTV.fr@SD" tvg-logo="https://i.imgur.com/HZw19jM.png" group-title="Series",Novelas TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/novelastv.fr
 #EXTINF:-1 tvg-id="NOVO19.fr@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Logo_NOVO19_-_2025.svg/960px-Logo_NOVO19_-_2025.svg.png" group-title="General",NOVO19 (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/novo19.fr
@@ -290,13 +290,13 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/persianatravel.fr
 https://echo-tv.mehmetbahar196842.workers.dev/world/persianaturkiye.fr
 #EXTINF:-1 tvg-id="PersianaVibe.fr@HD" tvg-logo="" group-title="Music",Persiana Vibe
 https://echo-tv.mehmetbahar196842.workers.dev/world/persianavibe.fr
-#EXTINF:-1 tvg-id="PiwiPlus.fr@SD" tvg-logo="https://i.imgur.com/Ahckjj2.png" group-title="Undefined",Piwi+ (720p)
+#EXTINF:-1 tvg-id="PiwiPlus.fr@SD" tvg-logo="https://i.imgur.com/Ahckjj2.png" group-title="Undefined",Piwi+ (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/piwiplus.fr
 #EXTINF:-1 tvg-id="PlanetePlus.fr@SD" tvg-logo="https://i.imgur.com/RMbMGMg.png" group-title="Undefined",Planete+ (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/planeteplus.fr
 #EXTINF:-1 tvg-id="PlanetePlusAventure.fr@SD" tvg-logo="https://i.imgur.com/h09sbN0.png" group-title="Undefined",Planete+ Aventure (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/planeteplusaventure.fr
-#EXTINF:-1 tvg-id="PlanetePlusCrime.fr@SD" tvg-logo="https://i.imgur.com/xGGBbun.png" group-title="Series",Planete+ Crime (504p)
+#EXTINF:-1 tvg-id="PlanetePlusCrime.fr@SD" tvg-logo="https://i.imgur.com/xGGBbun.png" group-title="Series",Planete+ Crime (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/planetepluscrime.fr
 #EXTINF:-1 tvg-id="PuissanceTV.fr@SD" tvg-logo="https://pbs.twimg.com/profile_images/1274572654016675842/A6v8Qo_X_400x400.jpg" group-title="General",Puissance TV
 https://echo-tv.mehmetbahar196842.workers.dev/world/puissancetv.fr
@@ -304,7 +304,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/puissancetv.fr
 https://echo-tv.mehmetbahar196842.workers.dev/world/qwesttv.fr
 #EXTINF:-1 tvg-id="QwestTVJazzBeyond.fr@SD" tvg-logo="https://i.imgur.com/89yWH5L.png" group-title="Music",Qwest TV Jazz & Beyond (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/qwesttvjazzbeyond.fr
-#EXTINF:-1 tvg-id="RFMTV.fr@SD" tvg-logo="https://i.imgur.com/FVDTJxW.png" group-title="Undefined",RFM TV (504p)
+#EXTINF:-1 tvg-id="RFMTV.fr@SD" tvg-logo="https://i.imgur.com/FVDTJxW.png" group-title="Undefined",RFM TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/rfmtv.fr
 #EXTINF:-1 tvg-id="RMCDecouverte.fr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/b/b3/RMC_D%C3%A9couverte_logo_2017.svg/960px-RMC_D%C3%A9couverte_logo_2017.svg.png" group-title="Undefined",RMC Decouverte (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/rmcdecouverte.fr
@@ -339,13 +339,13 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/sud1ere.fr
 https://echo-tv.mehmetbahar196842.workers.dev/world/syfy.fr
 #EXTINF:-1 tvg-id="T18.fr@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Logo_de_la_chaine_T18.svg/500px-Logo_de_la_chaine_T18.svg.png" group-title="General",T18 (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/t18.fr
-#EXTINF:-1 tvg-id="TCMCinema.fr@SD" tvg-logo="https://i.imgur.com/fT4XxM6.png" group-title="Movies",TCM Cinema (720p)
+#EXTINF:-1 tvg-id="TCMCinema.fr@SD" tvg-logo="https://i.imgur.com/fT4XxM6.png" group-title="Movies",TCM Cinema (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/tcmcinema.fr
 #EXTINF:-1 tvg-id="TebeoTV.fr@SD" tvg-logo="https://i.imgur.com/WdZWBEd.png" group-title="General",Tebeo TV (576i)
 https://echo-tv.mehmetbahar196842.workers.dev/world/tebeotv.fr
 #EXTINF:-1 tvg-id="TeleGohelle.fr@SD" tvg-logo="https://i.imgur.com/Oa3Pwbf.png" group-title="General",TeleGohelle
 https://echo-tv.mehmetbahar196842.workers.dev/world/telegohelle.fr
-#EXTINF:-1 tvg-id="TeletoonPlus.fr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/T%C3%A9l%C3%A9toon%2B_Logo.png/960px-T%C3%A9l%C3%A9toon%2B_Logo.png" group-title="Animation;Kids",Teletoon+
+#EXTINF:-1 tvg-id="TeletoonPlus.fr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/T%C3%A9l%C3%A9toon%2B_Logo.png/960px-T%C3%A9l%C3%A9toon%2B_Logo.png" group-title="Animation;Kids",Teletoon+ (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/teletoonplus.fr
 #EXTINF:-1 tvg-id="Teva.fr@SD" tvg-logo="https://i.imgur.com/kDW0hN5.png" group-title="Undefined",Teva (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/teva.fr
@@ -355,7 +355,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/tf1.fr
 https://echo-tv.mehmetbahar196842.workers.dev/world/tf1seriesfilms.fr
 #EXTINF:-1 tvg-id="TFX.fr@SD" tvg-logo="https://i.imgur.com/d91GcVf.png" group-title="Undefined",TFX (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/tfx.fr
-#EXTINF:-1 tvg-id="TiJi.fr@SD" tvg-logo="https://i.imgur.com/ZjsfAGb.png" group-title="Kids",TiJi (France)
+#EXTINF:-1 tvg-id="TiJi.fr@SD" tvg-logo="https://i.imgur.com/ZjsfAGb.png" group-title="Kids",TiJi (France) (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/tiji.fr
 #EXTINF:-1 tvg-id="TiVi5Monde.fr@SD" tvg-logo="https://i.imgur.com/fVVKpmk.png" group-title="Undefined",TiVi5 Monde [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/world/tivi5monde.fr

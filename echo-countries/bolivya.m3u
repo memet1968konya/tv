@@ -81,6 +81,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/plustlt.bo
 https://echo-tv.mehmetbahar196842.workers.dev/world/poderdediostv.bo
 #EXTINF:-1 tvg-id="PTV.bo@SD" tvg-logo="https://i.imgur.com/vPvR7dX.png" group-title="Undefined",PTV (Bolivia) (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/ptv.bo
+#EXTINF:-1 tvg-id="RATelevision.bo@SD" tvg-logo="https://i.imgur.com/dDg3jbh.jpeg" group-title="General",RA Television (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/ratelevision.bo
 #EXTINF:-1 tvg-id="RadioCentro.bo@SD" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/574/radio-centro-fm.e939fb1e.png" group-title="General",Radio Centro (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/radiocentro.bo
 #EXTINF:-1 tvg-id="RadioClasicaTV.bo@SD" tvg-logo="https://radioclasicapotosi.com/players/nexoplayer/assets/logo.png" group-title="Music",Radio Clasica TV (720p)

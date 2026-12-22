@@ -25,8 +25,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/a1.ru
 https://echo-tv.mehmetbahar196842.workers.dev/world/a2.ru
 #EXTINF:-1 tvg-id="AbazaTV.ru@SD" tvg-logo="https://i.imgur.com/7Jo7UAf.png" group-title="General",Abaza TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/abazatv.ru
-#EXTINF:-1 tvg-id="Afontovo.ru@SD" tvg-logo="https://i.imgur.com/StFfPaI.png" group-title="General",Afontovo
-https://echo-tv.mehmetbahar196842.workers.dev/world/afontovo.ru
 #EXTINF:-1 tvg-id="AISTTV.ru@SD" tvg-logo="https://i.imgur.com/bcw0s4V.png" group-title="General",AIST TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/aisttv.ru
 #EXTINF:-1 tvg-id="alphaCinema.ru@HD" tvg-logo="https://i.imgur.com/146OgfU.png" group-title="Comedy;Family;Movies",alpha Cinema (1080p)
@@ -173,42 +171,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/channelone.ru
 https://echo-tv.mehmetbahar196842.workers.dev/world/channelonecis.ru
 #EXTINF:-1 tvg-id="Channel16.ru@SD" tvg-logo="https://i.imgur.com/7tNDKHe.png" group-title="General",Channel-16 (406p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/channel16.ru
-#EXTINF:-1 tvg-id="CityEdenAutoGid.ru@HD" tvg-logo="https://i.imgur.com/qpe8L27.png" group-title="Auto",City Eden AutoGid [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/cityedenautogid.ru
-#EXTINF:-1 tvg-id="CityEdenBirmaPlay.ru@HD" tvg-logo="https://i.imgur.com/38Q5L5W.png" group-title="Music",City Eden Birma Play [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/cityedenbirmaplay.ru
-#EXTINF:-1 tvg-id="CityEdenClassicMusic.ru@HD" tvg-logo="https://i.imgur.com/l7BE8l6.png" group-title="Music",City Eden Classic Music [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/cityedenclassicmusic.ru
-#EXTINF:-1 tvg-id="CityEdenKinoAction.ru@HD" tvg-logo="https://i.imgur.com/uuzuvD0.png" group-title="Movies",City Eden KinoAction [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/cityedenkinoaction.ru
-#EXTINF:-1 tvg-id="CityEdenKinoArt.ru@HD" tvg-logo="https://i.imgur.com/67CWCtz.png" group-title="Movies",City Eden KinoArt [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/cityedenkinoart.ru
-#EXTINF:-1 tvg-id="CityEdenKinoAsia.ru@HD" tvg-logo="https://i.imgur.com/gaket4B.png" group-title="Movies",City Eden KinoAsia [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/cityedenkinoasia.ru
-#EXTINF:-1 tvg-id="CityEdenKinoDetektiv.ru@HD" tvg-logo="https://i.imgur.com/9rKHwBV.png" group-title="Movies",City Eden KinoDetektiv [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/cityedenkinodetektiv.ru
-#EXTINF:-1 tvg-id="CityEdenKinoDok.ru@HD" tvg-logo="https://i.imgur.com/itRbMX3.png" group-title="Documentary;Series",City Eden KinoDok [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/cityedenkinodok.ru
-#EXTINF:-1 tvg-id="CityEdenKinoDrama.ru@HD" tvg-logo="https://i.imgur.com/29ddffh.png" group-title="Movies",City Eden KinoDrama [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/cityedenkinodrama.ru
-#EXTINF:-1 tvg-id="CityEdenKinoFantastika.ru@HD" tvg-logo="https://i.imgur.com/I64FeIO.png" group-title="Movies",City Eden KinoFantastika [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/cityedenkinofantastika.ru
-#EXTINF:-1 tvg-id="CityEdenKinoKlassika.ru@HD" tvg-logo="https://i.imgur.com/0qGCS1S.png" group-title="Movies",City Eden KinoKlassika [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/cityedenkinoklassika.ru
-#EXTINF:-1 tvg-id="CityEdenKinoKomediya.ru@HD" tvg-logo="https://i.imgur.com/Aga2XVA.png" group-title="Movies",City Eden KinoKomediya [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/cityedenkinokomediya.ru
-#EXTINF:-1 tvg-id="CityEdenKinoMistika.ru@HD" tvg-logo="https://i.imgur.com/s1Pid0K.png" group-title="Movies",City Eden KinoMistika [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/cityedenkinomistika.ru
 #EXTINF:-1 tvg-id="CityEdenKinoSemya.ru@HD" tvg-logo="https://i.imgur.com/YoWOZMx.png" group-title="Movies",City Eden KinoSemya [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/cityedenkinosemya.ru
-#EXTINF:-1 tvg-id="CityEdenMedZdrav.ru@HD" tvg-logo="https://i.imgur.com/BM4E0Kr.png" group-title="Lifestyle",City Eden MedZdrav [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/cityedenmedzdrav.ru
-#EXTINF:-1 tvg-id="CityEdenPlay.ru@HD" tvg-logo="https://i.imgur.com/ozEqob9.png" group-title="Music",City Eden Play [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/cityedenplay.ru
-#EXTINF:-1 tvg-id="CityEdenReceptyGurmana.ru@HD" tvg-logo="https://i.imgur.com/wR0pvRc.png" group-title="Cooking",City Eden Recepty Gurmana [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/cityedenreceptygurmana.ru
-#EXTINF:-1 tvg-id="CityEdenSirtakiTV.ru@HD" tvg-logo="https://i.imgur.com/V3MTfyc.png" group-title="Music",City Eden Sirtaki TV [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/cityedensirtakitv.ru
 #EXTINF:-1 tvg-id="CityEdenTeleNovella.ru@HD" tvg-logo="https://i.imgur.com/mT5liTh.png" group-title="Series",City Eden TeleNovella [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/cityedentelenovella.ru
 #EXTINF:-1 tvg-id="CityEdenTV.ru@HD" tvg-logo="https://i.imgur.com/X9kACKi.png" group-title="General;Religious",City Eden TV [Not 24/7]

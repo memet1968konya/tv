@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="AlMamlakaTV.jo@SD" tvg-logo="https://i.imgur.com/UeTseMV.png" group-title="News",Al Mamlaka TV (720p)
+#EXTINF:-1 tvg-id="AlMamlakaTV.jo@SD" tvg-logo="https://i.imgur.com/UeTseMV.png" group-title="News",Al Mamlaka TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/almamlakatv.jo
 #EXTINF:-1 tvg-id="AlerthAlnabawiChannel.jo@SD" tvg-logo="https://i.imgur.com/iYibJxK.png" group-title="Religious",Alerth Alnabawi Channel (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/alerthalnabawichannel.jo
@@ -7,7 +7,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/alerthalnabawichannel.jo
 https://echo-tv.mehmetbahar196842.workers.dev/world/alhaqeqaaldawlia.jo
 #EXTINF:-1 tvg-id="AltaghierTV.jo@SD" tvg-logo="https://i.imgur.com/YTyCBvB.png" group-title="News",Altaghier TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/altaghiertv.jo
-#EXTINF:-1 tvg-id="AmmanTV.jo@SD" tvg-logo="https://i.imgur.com/5l7kw0b.png" group-title="General",Amman TV (720p)
+#EXTINF:-1 tvg-id="AmmanTV.jo@SD" tvg-logo="https://i.imgur.com/5l7kw0b.png" group-title="General",Amman TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/ammantv.jo
 #EXTINF:-1 tvg-id="JordanArchive.jo@SD" tvg-logo="https://i.imgur.com/8UrCl4k.png" group-title="Undefined",Jordan Archive (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/jordanarchive.jo

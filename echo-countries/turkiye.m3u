@@ -68,8 +68,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/tr/brtv
 https://echo-tv.mehmetbahar196842.workers.dev/tr/cartoonnetwork
 #EXTINF:-1 tvg-id="CayTV.tr@SD" tvg-logo="https://i.imgur.com/ndupxwu.png" group-title="General",Cay TV (720p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/tr/caytv
-#EXTINF:-1 tvg-id="CBC.az@SD" tvg-logo="https://i.imgur.com/wVT0dwO.png" group-title="News",CBC (Azerbaijan) [Geo-blocked]
-https://echo-tv.mehmetbahar196842.workers.dev/tr/cbc.az
 #EXTINF:-1 tvg-id="CiftciTV.tr@SD" tvg-logo="https://i.imgur.com/CLzP4vL.png" group-title="Culture;Education",Ciftci TV (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/tr/ciftcitv
 #EXTINF:-1 tvg-id="Cine1.tr@SD" tvg-logo="https://www.cine1.com.tr/img/cine1loogo.png" group-title="General",Cine 1 (1080p)
