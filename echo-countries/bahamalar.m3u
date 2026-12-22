@@ -1,7 +1,7 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="GuardianTalkRadio.bs@SD" tvg-logo="https://i.imgur.com/o3cWUwL.png" group-title="News",Guardian Talk Radio (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/guardiantalkradio.bs
-#EXTINF:-1 tvg-id="IslandLuckTV.bs@SD" tvg-logo="https://i.imgur.com/P0gDN5n.png" group-title="Entertainment",Island Luck TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/islandlucktv.bs
 #EXTINF:-1 tvg-id="ZNSTV.bs@SD" tvg-logo="https://i.imgur.com/h6nC8fe.png" group-title="General",ZNS-TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/znstv.bs
+#EXTINF:-1 tvg-id="IslandLuckTV.bs@SD" tvg-logo="https://i.imgur.com/P0gDN5n.png" group-title="Entertainment",Island Luck TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/islandlucktv.bs

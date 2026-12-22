@@ -1,8 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="apartTV.lu@SD" tvg-logo="https://i.imgur.com/IBcMIcZ.png" group-title="Business;Culture;Lifestyle",apart TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/aparttv.lu
-#EXTINF:-1 tvg-id="DudelangeTV.lu@SD" tvg-logo="https://i.imgur.com/2dLYZsc.png" group-title="General",Dudelange TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/dudelangetv.lu
 #EXTINF:-1 tvg-id="eldoTV.lu@SD" tvg-logo="https://i.imgur.com/vCMQLlt.png" group-title="Entertainment",eldo.TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/eldotv.lu
 #EXTINF:-1 tvg-id="LuxeTV.lu@SD" tvg-logo="https://i.imgur.com/24ehonx.png" group-title="Lifestyle",Luxe TV (1080p)
@@ -11,15 +9,17 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/luxetv.lu
 https://echo-tv.mehmetbahar196842.workers.dev/world/luxembourgglobalradiotv.lu
 #EXTINF:-1 tvg-id="MierschTV.lu@SD" tvg-logo="https://i.imgur.com/Vdc1GYP.jpg" group-title="General",MierschTV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/mierschtv.lu
-#EXTINF:-1 tvg-id="RTL9.lu@SD" tvg-logo="https://i.imgur.com/nFqjVNW.png" group-title="Entertainment",RTL9 (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/rtl9.lu
-#EXTINF:-1 tvg-id="RTLGold.lu@SD" tvg-logo="https://i.imgur.com/LzHQoUv.png" group-title="Music",RTL Gold (Luxembourg) (1080p)
+#EXTINF:-1 tvg-id="RTLGold.lu@SD" tvg-logo="https://i.imgur.com/LzHQoUv.png" group-title="Music",RTL Gold (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/rtlgold.lu
-#EXTINF:-1 tvg-id="RTLTeleLetzebuerg.lu@SD" tvg-logo="https://i.imgur.com/fkW5Gbl.png" group-title="General",RTL Tele Letzebuerg (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/rtlteleletzebuerg.lu
 #EXTINF:-1 tvg-id="RTLWebRadioTV.lu@SD" tvg-logo="https://i.imgur.com/qyc8LsE.png" group-title="General",RTL Web Radio TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/rtlwebradiotv.lu
+#EXTINF:-1 tvg-id="RTLTeleLetzebuerg.lu@SD" tvg-logo="https://i.imgur.com/fkW5Gbl.png" group-title="General",RTL Tele Letzebuerg (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/rtlteleletzebuerg.lu
 #EXTINF:-1 tvg-id="RTLZwee.lu@SD" tvg-logo="https://i.imgur.com/7SmCtyy.png" group-title="General",RTL Zwee (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/rtlzwee.lu
+#EXTINF:-1 tvg-id="DudelangeTV.lu@SD" tvg-logo="https://i.imgur.com/2dLYZsc.png" group-title="General",Dudelange TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/dudelangetv.lu
+#EXTINF:-1 tvg-id="RTL9.lu@SD" tvg-logo="https://i.imgur.com/nFqjVNW.png" group-title="Entertainment",RTL9 (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/rtl9.lu
 #EXTINF:-1 tvg-id="TodayRadio.lu@SD" tvg-logo="https://i.imgur.com/O1c6wpt.png" group-title="Music",Today Radio (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/todayradio.lu

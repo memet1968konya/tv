@@ -5,11 +5,11 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/bizcinema.uz
 https://echo-tv.mehmetbahar196842.workers.dev/world/bizmusic.uz
 #EXTINF:-1 tvg-id="BIZTV.uz@SD" tvg-logo="https://biztv.uz/static/media/logo.5f993187.png" group-title="Entertainment",BIZ TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/biztv.uz
-#EXTINF:-1 tvg-id="CheksizTV.uz@SD" tvg-logo="https://i.imgur.com/f7hHmmR.jpeg" group-title="Entertainment",Cheksiz TV
-https://echo-tv.mehmetbahar196842.workers.dev/world/cheksiztv.uz
-#EXTINF:-1 tvg-id="Kinoteatr.uz@SD" tvg-logo="https://i.imgur.com/emH1BgC.png" group-title="Movies",Kinoteatr (576p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/kinoteatr.uz
 #EXTINF:-1 tvg-id="MiMiTV.uz@SD" tvg-logo="https://i.imgur.com/NmQglPa.png" group-title="Kids",MiMi TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/mimitv.uz
+#EXTINF:-1 tvg-id="Kinoteatr.uz@SD" tvg-logo="https://i.imgur.com/emH1BgC.png" group-title="Movies",Kinoteatr (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/kinoteatr.uz
 #EXTINF:-1 tvg-id="Navo.uz@SD" tvg-logo="https://i.imgur.com/7dZ64y9.png" group-title="General",Navo (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/navo.uz
+#EXTINF:-1 tvg-id="CheksizTV.uz@SD" tvg-logo="https://i.imgur.com/f7hHmmR.jpeg" group-title="Entertainment",Cheksiz TV
+https://echo-tv.mehmetbahar196842.workers.dev/world/cheksiztv.uz

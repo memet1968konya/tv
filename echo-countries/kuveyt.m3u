@@ -1,10 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="AlBawadiTV.kw@SD" tvg-logo="https://i.imgur.com/i3FRml2.png" group-title="General",Al-Bawadi TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/albawaditv.kw
-#EXTINF:-1 tvg-id="AlraiTV.kw@SD" tvg-logo="https://i.imgur.com/ZohZFuq.png" group-title="Entertainment",Alrai TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/alraitv.kw
-#EXTINF:-1 tvg-id="AlshahedTV.kw@SD" tvg-logo="https://i.imgur.com/aiK384O.png" group-title="Undefined",Alshahed TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/alshahedtv.kw
 #EXTINF:-1 tvg-id="Ch4TeenDocumentary.kw@SD" tvg-logo="https://i.imgur.com/pHpFGeg.png" group-title="Religious",Ch4Teen Documentary (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/ch4teendocumentary.kw
 #EXTINF:-1 tvg-id="KTV1.kw@SD" tvg-logo="https://i.imgur.com/kG0d8Ay.png" group-title="General",KTV 1 (1080p)
@@ -25,5 +19,11 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/ktvsport.kw
 https://echo-tv.mehmetbahar196842.workers.dev/world/ktvsportplus.kw
 #EXTINF:-1 tvg-id="MarinaTV.kw@SD" tvg-logo="https://i.imgur.com/F2PzEaw.png" group-title="Music",Marina TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/marinatv.kw
+#EXTINF:-1 tvg-id="AlraiTV.kw@SD" tvg-logo="https://i.imgur.com/ZohZFuq.png" group-title="Entertainment",Alrai TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/alraitv.kw
+#EXTINF:-1 tvg-id="AlshahedTV.kw@SD" tvg-logo="https://i.imgur.com/aiK384O.png" group-title="Undefined",Alshahed TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/alshahedtv.kw
+#EXTINF:-1 tvg-id="AlBawadiTV.kw@SD" tvg-logo="https://i.imgur.com/i3FRml2.png" group-title="General",Al-Bawadi TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/albawaditv.kw
 #EXTINF:-1 tvg-id="RitmuTV.kw@SD" tvg-logo="https://play-lh.googleusercontent.com/aO-2614npPjbJny21ljgGDRqfixPUG39uLfXwG-xX6fd2y5sxjp_SR6ty92d9l08yt10" group-title="Entertainment",Ritmu TV
 https://echo-tv.mehmetbahar196842.workers.dev/world/ritmutv.kw

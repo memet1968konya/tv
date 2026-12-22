@@ -1,14 +1,20 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="Canal6.ni@SD" tvg-logo="https://i.imgur.com/6BWAZdq.png" group-title="General",Canal 6 (Nicaragua) (480p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/canal6.ni
-#EXTINF:-1 tvg-id="Canal10.ni@SD" tvg-logo="https://i.imgur.com/ztp781b.png" group-title="General",Canal 10 (Nicaragua) (480p)
+#EXTINF:-1 tvg-id="TN8.ni@SD" tvg-logo="https://i.imgur.com/m0Zdxiz.png" group-title="General",TN8 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/tn8.ni
+#EXTINF:-1 tvg-id="WTVCanal20.ni@SD" tvg-logo="https://i.imgur.com/nb81xeU.png" group-title="Entertainment",WTV Canal 20 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/wtvcanal20.ni
+#EXTINF:-1 tvg-id="OlamMetroTV.ni@SD" tvg-logo="https://i.imgur.com/dDZnyUA.jpeg" group-title="Religious",Olam Metro TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/olammetrotv.ni
+#EXTINF:-1 tvg-id="VivaNicaraguaCanal13.ni@SD" tvg-logo="https://i.imgur.com/9q7Ajz4.png" group-title="General",Viva Nicaragua Canal 13 (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/vivanicaraguacanal13.ni
+#EXTINF:-1 tvg-id="Canal10.ni@SD" tvg-logo="https://i.imgur.com/ztp781b.png" group-title="General",Canal 10 (480p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/canal10.ni
 #EXTINF:-1 tvg-id="Canal15.ni@SD" tvg-logo="https://i.imgur.com/DGBMuEs.png" group-title="Education",Canal 15 (1080p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/canal15.ni
-#EXTINF:-1 tvg-id="CanalCvision.ni@SD" tvg-logo="https://i.imgur.com/WUq3NlG.png" group-title="General",Canal Cvision (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/canalcvision.ni
 #EXTINF:-1 tvg-id="CDNN23.ni@SD" tvg-logo="https://i.imgur.com/7CNzlB6.png" group-title="News",CDNN 23 (1080p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/cdnn23.ni
+#EXTINF:-1 tvg-id="CanalCvision.ni@SD" tvg-logo="https://i.imgur.com/WUq3NlG.png" group-title="General",Canal Cvision (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/world/canalcvision.ni
 #EXTINF:-1 tvg-id="EscuchameRadioTV.ni@SD" tvg-logo="https://i.imgur.com/gt6UvG8.png" group-title="Religious",Escuchame Radio TV (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/escuchameradiotv.ni
 #EXTINF:-1 tvg-id="JBN.ni@SD" tvg-logo="https://i.imgur.com/vFi0FMZ.png" group-title="Religious",JBN (720p) [Not 24/7]
@@ -17,19 +23,13 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/jbn.ni
 https://echo-tv.mehmetbahar196842.workers.dev/world/megabox.ni
 #EXTINF:-1 tvg-id="MTVChontales.ni@SD" tvg-logo="https://i.imgur.com/zgUPYdv.png" group-title="General",MTV Chontales (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/mtvchontales.ni
-#EXTINF:-1 tvg-id="OlamMetroTV.ni@SD" tvg-logo="https://i.imgur.com/dDZnyUA.jpeg" group-title="Religious",Olam Metro TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/olammetrotv.ni
 #EXTINF:-1 tvg-id="RadioVisiondeDiosStereo.ni@SD" tvg-logo="https://i.imgur.com/ckY8DRW.jpg" group-title="Religious",Radio Vision de Dios Stereo (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/radiovisiondediosstereo.ni
-#EXTINF:-1 tvg-id="TN8.ni@SD" tvg-logo="https://i.imgur.com/m0Zdxiz.png" group-title="General",TN8 (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/tn8.ni
 #EXTINF:-1 tvg-id="TV45.ni@SD" tvg-logo="https://i.imgur.com/sI0msrn.png" group-title="Religious",TV 45 (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/tv45.ni
 #EXTINF:-1 tvg-id="TVONENicaragua.ni@SD" tvg-logo="https://i.imgur.com/FNk6rdz.png" group-title="Music",TVONE Nicaragua (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/tvonenicaragua.ni
-#EXTINF:-1 tvg-id="VivaNicaraguaCanal13.ni@SD" tvg-logo="https://i.imgur.com/9q7Ajz4.png" group-title="General",Viva Nicaragua Canal 13 (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/vivanicaraguacanal13.ni
-#EXTINF:-1 tvg-id="VosTV.ni@SD" tvg-logo="https://i.imgur.com/Lbi87xv.png" group-title="General",Vos TV (Nicaragua) (720p) [Not 24/7]
+#EXTINF:-1 tvg-id="VosTV.ni@SD" tvg-logo="https://i.imgur.com/Lbi87xv.png" group-title="General",Vos TV (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/vostv.ni
-#EXTINF:-1 tvg-id="WTVCanal20.ni@SD" tvg-logo="https://i.imgur.com/nb81xeU.png" group-title="Entertainment",WTV Canal 20 (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/wtvcanal20.ni
+#EXTINF:-1 tvg-id="Canal6.ni@SD" tvg-logo="https://i.imgur.com/6BWAZdq.png" group-title="General",Canal 6 (480p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/world/canal6.ni

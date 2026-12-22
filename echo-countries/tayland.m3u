@@ -1,24 +1,12 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="3HD.th@SD" tvg-logo="https://i.imgur.com/YRiulCU.png" group-title="General",3HD (576p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/3hd.th
 #EXTINF:-1 tvg-id="13SiamThai.th@SD" tvg-logo="https://i.imgur.com/FvEp1S2.png" group-title="News",13 Siam Thai (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/13siamthai.th
 #EXTINF:-1 tvg-id="ALTV.th@SD" tvg-logo="https://i.imgur.com/MCbCSWv.png" group-title="Education",ALTV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/altv.th
-#EXTINF:-1 tvg-id="AmarinTV.th@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/f/ff/Amarin_TV_2015.svg/revision/latest/scale-to-width-down/512" group-title="Entertainment",Amarin TV (576p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/amarintv.th
-#EXTINF:-1 tvg-id="BaanBaanTV73.th@SD" tvg-logo="https://i.imgur.com/JGLy1Pm.png" group-title="Undefined",Baan Baan TV 73
-https://echo-tv.mehmetbahar196842.workers.dev/world/baanbaantv73.th
-#EXTINF:-1 tvg-id="Boom.th@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/af/BoomThailand2025.png" group-title="Kids",Boom (576p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/boom.th
-#EXTINF:-1 tvg-id="BoonniyomTV.th@SD" tvg-logo="https://i.imgur.com/KvdFCD5.png" group-title="Religious",Boonniyom TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/boonniyomtv.th
-#EXTINF:-1 tvg-id="Channel5.th@SD" tvg-logo="https://i.imgur.com/wOIaqg7.png" group-title="General",Channel 5 (Thailand) (1080p)
+#EXTINF:-1 tvg-id="Channel5.th@SD" tvg-logo="https://i.imgur.com/wOIaqg7.png" group-title="General",Channel 5 (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/channel5.th
-#EXTINF:-1 tvg-id="Channel7.th@SD" tvg-logo="https://i.imgur.com/SBCIwek.png" group-title="General",Channel 7 (Thailand) (1080p)
+#EXTINF:-1 tvg-id="Channel7.th@SD" tvg-logo="https://i.imgur.com/SBCIwek.png" group-title="General",Channel 7 (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/channel7.th
-#EXTINF:-1 tvg-id="Channel8.th@SD" tvg-logo="https://i.imgur.com/P3c5jAu.png" group-title="General",Channel 8 (Thailand) (576p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/channel8.th
 #EXTINF:-1 tvg-id="CharoenCable37TV.th@SD" tvg-logo="https://www.cabletv.co.th/wp-content/uploads/2023/01/Artboard-3.png" group-title="General",Charoen Cable 37 TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/charoencable37tv.th
 #EXTINF:-1 tvg-id="DLTV1.th@SD" tvg-logo="https://i.imgur.com/nLzdGeX.png" group-title="Education",DLTV 1 (1080p)
@@ -51,87 +39,101 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/dltv13.th
 https://echo-tv.mehmetbahar196842.workers.dev/world/dltv14.th
 #EXTINF:-1 tvg-id="DLTV15.th@SD" tvg-logo="https://i.imgur.com/onJi2b6.png" group-title="Education",DLTV 15 (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/dltv15.th
-#EXTINF:-1 tvg-id="DopaChannel.th@SD" tvg-logo="https://i.imgur.com/Z9vxti4.png" group-title="General",Dopa Channel
-https://echo-tv.mehmetbahar196842.workers.dev/world/dopachannel.th
-#EXTINF:-1 tvg-id="DramaChannel.th@SD" tvg-logo="https://i.imgur.com/ill1Ux6.png" group-title="Series",Drama Channel (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/dramachannel.th
-#EXTINF:-1 tvg-id="ETV.th@SD" tvg-logo="https://i.imgur.com/HTnQGcs.png" group-title="Education",ETV (Thailand) (1080p)
+#EXTINF:-1 tvg-id="ETV.th@SD" tvg-logo="https://i.imgur.com/HTnQGcs.png" group-title="Education",ETV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/etv.th
-#EXTINF:-1 tvg-id="GMM25.th@SD" tvg-logo="https://i.imgur.com/uARba6N.png" group-title="General",GMM 25 (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/gmm25.th
-#EXTINF:-1 tvg-id="GoodIdeaTV.th@SD" tvg-logo="https://i.imgur.com/ETgVyTy.png" group-title="Entertainment",Good Idea TV (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/goodideatv.th
-#EXTINF:-1 tvg-id="HalalTV.th@SD" tvg-logo="https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/halal-tv-th.png" group-title="General",Halal TV
-https://echo-tv.mehmetbahar196842.workers.dev/world/halaltv.th
-#EXTINF:-1 tvg-id="JKN18.th@SD" tvg-logo="https://i.imgur.com/m4nPR2L.png" group-title="News",JKN 18 (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/jkn18.th
-#EXTINF:-1 tvg-id="LanthungTV.th@SD" tvg-logo="" group-title="Undefined",Lanthung TV (576p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/lanthungtv.th
-#EXTINF:-1 tvg-id="Mangorn.th@SD" tvg-logo="" group-title="General",Mangorn (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/mangorn.th
-#EXTINF:-1 tvg-id="MayaChannel.th@SD" tvg-logo="https://i.imgur.com/UropueN.png" group-title="Entertainment",Maya Channel
-https://echo-tv.mehmetbahar196842.workers.dev/world/mayachannel.th
-#EXTINF:-1 tvg-id="MCOTHD.th@SD" tvg-logo="https://i.imgur.com/ejPxGmU.png" group-title="General",MCOT HD (576p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/mcothd.th
-#EXTINF:-1 tvg-id="MONO29.th@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d5/Mono_29_Logo.png" group-title="Entertainment",MONO 29 (576p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/mono29.th
-#EXTINF:-1 tvg-id="NationTV.th@SD" tvg-logo="https://i.imgur.com/h3TY38F.png" group-title="News",Nation TV (576p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/nationtv.th
 #EXTINF:-1 tvg-id="NBT2HD.th@SD" tvg-logo="https://i.imgur.com/IJh6SHb.png" group-title="General",NBT 2 HD (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/nbt2hd.th
-#EXTINF:-1 tvg-id="NBTTVChiangMai.th@SD" tvg-logo="https://i.imgur.com/u0Zv1yb.png" group-title="General",NBT TV Chiang Mai
-https://echo-tv.mehmetbahar196842.workers.dev/world/nbttvchiangmai.th
 #EXTINF:-1 tvg-id="NBTWorld.th@SD" tvg-logo="https://i.imgur.com/GUQhLeg.png" group-title="General",NBT World (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/nbtworld.th
 #EXTINF:-1 tvg-id="NewTM.th@SD" tvg-logo="https://i.imgur.com/BYEtAN5.png" group-title="Undefined",New TM (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/newtm.th
-#EXTINF:-1 tvg-id="News1.th@SD" tvg-logo="" group-title="News",News1 (576p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/news1.th
-#EXTINF:-1 tvg-id="One31.th@SD" tvg-logo="https://i.imgur.com/HXFNbuc.png" group-title="General",One 31 (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/one31.th
-#EXTINF:-1 tvg-id="RChannel.th@SD" tvg-logo="https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/R%20Channel.png" group-title="Education",R Channel
-https://echo-tv.mehmetbahar196842.workers.dev/world/rchannel.th
-#EXTINF:-1 tvg-id="RamaChannel.th@SD" tvg-logo="https://i.imgur.com/pnbzE2V.png" group-title="Undefined",Rama Channel
-https://echo-tv.mehmetbahar196842.workers.dev/world/ramachannel.th
 #EXTINF:-1 tvg-id="SBBTV.th@SD" tvg-logo="https://i.imgur.com/B1tyK1Z.png" group-title="Undefined",SBB TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/sbbtv.th
-#EXTINF:-1 tvg-id="SBTTV.th@SD" tvg-logo="https://i.imgur.com/rmNDylW.png" group-title="Undefined",SBT TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/sbttv.th
-#EXTINF:-1 tvg-id="STOUChannel.th@SD" tvg-logo="https://i.imgur.com/L3T2QZz.png" group-title="Undefined",STOU Channel (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/stouchannel.th
-#EXTINF:-1 tvg-id="SuwannabhumiChannel.th@SD" tvg-logo="https://i.imgur.com/6AGKP0A.png" group-title="Undefined",Suwannabhumi Channel (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/suwannabhumichannel.th
-#EXTINF:-1 tvg-id="TSports7.th@SD" tvg-logo="https://i.imgur.com/KyI0s5n.png" group-title="Sports",T Sports 7 (240p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/tsports7.th
-#EXTINF:-1 tvg-id="ThaiChaiyo.th@SD" tvg-logo="https://i.imgur.com/uOfb3y1.png" group-title="Undefined",Thai Chaiyo
-https://echo-tv.mehmetbahar196842.workers.dev/world/thaichaiyo.th
-#EXTINF:-1 tvg-id="ThaiParliamentTelevision.th@SD" tvg-logo="https://i.imgur.com/Okcnmt6.png" group-title="Legislative",Thai Parliament Television (1080p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/thaiparliamenttelevision.th
-#EXTINF:-1 tvg-id="ThaiPBS.th@SD" tvg-logo="https://i.imgur.com/CwalZjr.png" group-title="Undefined",Thai PBS (576p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/thaipbs.th
-#EXTINF:-1 tvg-id="Thaiban83.th@SD" tvg-logo="" group-title="Undefined",Thaiban 83 (576p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/thaiban83.th
-#EXTINF:-1 tvg-id="ThairathTV.th@SD" tvg-logo="https://i.imgur.com/qIorZoy.png" group-title="Undefined",Thairath TV (576p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/thairathtv.th
-#EXTINF:-1 tvg-id="TNN16.th@SD" tvg-logo="https://i.imgur.com/skpvuKq.png" group-title="Undefined",TNN16 (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/tnn16.th
-#EXTINF:-1 tvg-id="TopNews.th@SD" tvg-logo="https://i.imgur.com/tRFnV9M.png" group-title="News",Top News (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/topnews.th
-#EXTINF:-1 tvg-id="True4U.th@SD" tvg-logo="https://i.imgur.com/O6Xre1O.png" group-title="Undefined",True4U (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/true4u.th
-#EXTINF:-1 tvg-id="TVMuslimThailand.th@SD" tvg-logo="https://i.imgur.com/aCFpuzW.png" group-title="Religious",TV Muslim Thailand
-https://echo-tv.mehmetbahar196842.workers.dev/world/tvmuslimthailand.th
-#EXTINF:-1 tvg-id="UmmTV.th@SD" tvg-logo="https://i.imgur.com/5AV0JpL.png" group-title="Undefined",Umm TV (576p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/ummtv.th
 #EXTINF:-1 tvg-id="VipaTV.th@SD" tvg-logo="https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Vipa%20TV.jpg" group-title="General",Vipa TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/vipatv.th
 #EXTINF:-1 tvg-id="WhiteChannel.th@SD" tvg-logo="https://i.imgur.com/Chx0AV9.png" group-title="Undefined",White Channel (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/whitechannel.th
 #EXTINF:-1 tvg-id="WorkpointTV.th@SD" tvg-logo="https://i.imgur.com/zq6Xshf.png" group-title="Undefined",Workpoint TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/workpointtv.th
-#EXTINF:-1 tvg-id="WorldEntertainmentTV42.th@SD" tvg-logo="https://i.imgur.com/03bcq49.png" group-title="Entertainment",World Entertainment TV 42
-https://echo-tv.mehmetbahar196842.workers.dev/world/worldentertainmenttv42.th
+#EXTINF:-1 tvg-id="JKN18.th@SD" tvg-logo="https://i.imgur.com/m4nPR2L.png" group-title="News",JKN 18 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/jkn18.th
+#EXTINF:-1 tvg-id="DramaChannel.th@SD" tvg-logo="https://i.imgur.com/ill1Ux6.png" group-title="Series",Drama Channel (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/dramachannel.th
+#EXTINF:-1 tvg-id="BoonniyomTV.th@SD" tvg-logo="https://i.imgur.com/KvdFCD5.png" group-title="Religious",Boonniyom TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/boonniyomtv.th
+#EXTINF:-1 tvg-id="Mangorn.th@SD" tvg-logo="" group-title="General",Mangorn (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/mangorn.th
+#EXTINF:-1 tvg-id="SBTTV.th@SD" tvg-logo="https://i.imgur.com/rmNDylW.png" group-title="Undefined",SBT TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/sbttv.th
+#EXTINF:-1 tvg-id="STOUChannel.th@SD" tvg-logo="https://i.imgur.com/L3T2QZz.png" group-title="Undefined",STOU Channel (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/stouchannel.th
+#EXTINF:-1 tvg-id="SuwannabhumiChannel.th@SD" tvg-logo="https://i.imgur.com/6AGKP0A.png" group-title="Undefined",Suwannabhumi Channel (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/suwannabhumichannel.th
+#EXTINF:-1 tvg-id="TopNews.th@SD" tvg-logo="https://i.imgur.com/tRFnV9M.png" group-title="News",Top News (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/topnews.th
 #EXTINF:-1 tvg-id="ZabbChannel.th@SD" tvg-logo="https://i.imgur.com/4TMtUjW.png" group-title="Undefined",Zabb Channel (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/zabbchannel.th
+#EXTINF:-1 tvg-id="GMM25.th@SD" tvg-logo="https://i.imgur.com/uARba6N.png" group-title="General",GMM 25 (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/gmm25.th
+#EXTINF:-1 tvg-id="One31.th@SD" tvg-logo="https://i.imgur.com/HXFNbuc.png" group-title="General",One 31 (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/one31.th
+#EXTINF:-1 tvg-id="TNN16.th@SD" tvg-logo="https://i.imgur.com/skpvuKq.png" group-title="Undefined",TNN16 (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/tnn16.th
+#EXTINF:-1 tvg-id="True4U.th@SD" tvg-logo="https://i.imgur.com/O6Xre1O.png" group-title="Undefined",True4U (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/true4u.th
+#EXTINF:-1 tvg-id="3HD.th@SD" tvg-logo="https://i.imgur.com/YRiulCU.png" group-title="General",3HD (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/3hd.th
+#EXTINF:-1 tvg-id="AmarinTV.th@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/f/ff/Amarin_TV_2015.svg/revision/latest/scale-to-width-down/512" group-title="Entertainment",Amarin TV (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/amarintv.th
+#EXTINF:-1 tvg-id="Boom.th@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/af/BoomThailand2025.png" group-title="Kids",Boom (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/boom.th
+#EXTINF:-1 tvg-id="Channel8.th@SD" tvg-logo="https://i.imgur.com/P3c5jAu.png" group-title="General",Channel 8 (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/channel8.th
+#EXTINF:-1 tvg-id="LanthungTV.th@SD" tvg-logo="" group-title="Undefined",Lanthung TV (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/lanthungtv.th
+#EXTINF:-1 tvg-id="MCOTHD.th@SD" tvg-logo="https://i.imgur.com/ejPxGmU.png" group-title="General",MCOT HD (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/mcothd.th
+#EXTINF:-1 tvg-id="MONO29.th@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d5/Mono_29_Logo.png" group-title="Entertainment",MONO 29 (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/mono29.th
+#EXTINF:-1 tvg-id="NationTV.th@SD" tvg-logo="https://i.imgur.com/h3TY38F.png" group-title="News",Nation TV (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/nationtv.th
+#EXTINF:-1 tvg-id="News1.th@SD" tvg-logo="" group-title="News",News1 (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/news1.th
+#EXTINF:-1 tvg-id="ThaiPBS.th@SD" tvg-logo="https://i.imgur.com/CwalZjr.png" group-title="Undefined",Thai PBS (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/thaipbs.th
+#EXTINF:-1 tvg-id="ThairathTV.th@SD" tvg-logo="https://i.imgur.com/qIorZoy.png" group-title="Undefined",Thairath TV (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/thairathtv.th
+#EXTINF:-1 tvg-id="UmmTV.th@SD" tvg-logo="https://i.imgur.com/5AV0JpL.png" group-title="Undefined",Umm TV (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/ummtv.th
+#EXTINF:-1 tvg-id="Thaiban83.th@SD" tvg-logo="" group-title="Undefined",Thaiban 83 (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/thaiban83.th
+#EXTINF:-1 tvg-id="TSports7.th@SD" tvg-logo="https://i.imgur.com/KyI0s5n.png" group-title="Sports",T Sports 7 (240p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/tsports7.th
+#EXTINF:-1 tvg-id="BaanBaanTV73.th@SD" tvg-logo="https://i.imgur.com/JGLy1Pm.png" group-title="Undefined",Baan Baan TV 73
+https://echo-tv.mehmetbahar196842.workers.dev/world/baanbaantv73.th
+#EXTINF:-1 tvg-id="CoolChannel.th@SD" tvg-logo="https://i.imgur.com/MU4E0A7.png" group-title="Undefined",Cool Channel
+https://echo-tv.mehmetbahar196842.workers.dev/world/coolchannel.th
+#EXTINF:-1 tvg-id="DopaChannel.th@SD" tvg-logo="https://i.imgur.com/Z9vxti4.png" group-title="General",Dopa Channel
+https://echo-tv.mehmetbahar196842.workers.dev/world/dopachannel.th
+#EXTINF:-1 tvg-id="HalalTV.th@SD" tvg-logo="https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/halal-tv-th.png" group-title="General",Halal TV
+https://echo-tv.mehmetbahar196842.workers.dev/world/halaltv.th
+#EXTINF:-1 tvg-id="MayaChannel.th@SD" tvg-logo="https://i.imgur.com/UropueN.png" group-title="Entertainment",Maya Channel
+https://echo-tv.mehmetbahar196842.workers.dev/world/mayachannel.th
+#EXTINF:-1 tvg-id="NBTTVChiangMai.th@SD" tvg-logo="https://i.imgur.com/u0Zv1yb.png" group-title="General",NBT TV Chiang Mai
+https://echo-tv.mehmetbahar196842.workers.dev/world/nbttvchiangmai.th
+#EXTINF:-1 tvg-id="RChannel.th@SD" tvg-logo="https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/R%20Channel.png" group-title="Education",R Channel
+https://echo-tv.mehmetbahar196842.workers.dev/world/rchannel.th
+#EXTINF:-1 tvg-id="RamaChannel.th@SD" tvg-logo="https://i.imgur.com/pnbzE2V.png" group-title="Undefined",Rama Channel
+https://echo-tv.mehmetbahar196842.workers.dev/world/ramachannel.th
+#EXTINF:-1 tvg-id="ThaiChaiyo.th@SD" tvg-logo="https://i.imgur.com/uOfb3y1.png" group-title="Undefined",Thai Chaiyo
+https://echo-tv.mehmetbahar196842.workers.dev/world/thaichaiyo.th
+#EXTINF:-1 tvg-id="TVMuslimThailand.th@SD" tvg-logo="https://i.imgur.com/aCFpuzW.png" group-title="Religious",TV Muslim Thailand
+https://echo-tv.mehmetbahar196842.workers.dev/world/tvmuslimthailand.th
+#EXTINF:-1 tvg-id="WorldEntertainmentTV42.th@SD" tvg-logo="https://i.imgur.com/03bcq49.png" group-title="Entertainment",World Entertainment TV 42
+https://echo-tv.mehmetbahar196842.workers.dev/world/worldentertainmenttv42.th
+#EXTINF:-1 tvg-id="ThaiParliamentTelevision.th@SD" tvg-logo="https://i.imgur.com/Okcnmt6.png" group-title="Legislative",Thai Parliament Television (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/world/thaiparliamenttelevision.th
+#EXTINF:-1 tvg-id="GoodIdeaTV.th@SD" tvg-logo="https://i.imgur.com/ETgVyTy.png" group-title="Entertainment",Good Idea TV (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/world/goodideatv.th
 #EXTINF:-1 tvg-id="ZeeNung.th@SD" tvg-logo="https://i.imgur.com/OqlxU7t.png" group-title="Undefined",Zee Nung (1080p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/world/zeenung.th

@@ -1,14 +1,10 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="Kohavision.xk@SD" tvg-logo="https://i.imgur.com/LOi9yma.png" group-title="News",Kohavision
-https://echo-tv.mehmetbahar196842.workers.dev/world/kohavision.xk
+#EXTINF:-1 tvg-id="RTK3.xk@SD" tvg-logo="https://i.imgur.com/Ut9VcT3.png" group-title="Undefined",RTK 3 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/rtk3.xk
 #EXTINF:-1 tvg-id="RTK1.xk@SD" tvg-logo="https://i.imgur.com/KTcWcO6.png" group-title="Undefined",RTK 1 (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/rtk1.xk
 #EXTINF:-1 tvg-id="RTK2.xk@SD" tvg-logo="https://i.imgur.com/g6k6xyO.png" group-title="Undefined",RTK 2 (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/rtk2.xk
-#EXTINF:-1 tvg-id="RTK3.xk@SD" tvg-logo="https://i.imgur.com/Ut9VcT3.png" group-title="Undefined",RTK 3 (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/rtk3.xk
-#EXTINF:-1 tvg-id="RTV21.xk@SD" tvg-logo="https://i.imgur.com/AqQltGh.png" group-title="Undefined",RTV21
-https://echo-tv.mehmetbahar196842.workers.dev/world/rtv21.xk
 #EXTINF:-1 tvg-id="TVArberia3Femije.xk@SD" tvg-logo="https://i.imgur.com/zLRzyVS.png" group-title="Kids",TV Arberia 3 Femije (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/tvarberia3femije.xk
 #EXTINF:-1 tvg-id="TVArberia4Muzike.xk@SD" tvg-logo="https://i.imgur.com/zLRzyVS.png" group-title="Music",TV Arberia 4 Muzike (720p)
@@ -17,9 +13,13 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/tvarberia4muzike.xk
 https://echo-tv.mehmetbahar196842.workers.dev/world/tvarberiaretrohits.xk
 #EXTINF:-1 tvg-id="TVArta.xk@SD" tvg-logo="https://i.imgur.com/MAhJkK9.png" group-title="News",TV Arta (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/tvarta.xk
+#EXTINF:-1 tvg-id="TVSyri.xk@SD" tvg-logo="https://i.imgur.com/ZQuFosn.png" group-title="Undefined",TV Syri (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/tvsyri.xk
+#EXTINF:-1 tvg-id="Kohavision.xk@SD" tvg-logo="https://i.imgur.com/LOi9yma.png" group-title="News",Kohavision
+https://echo-tv.mehmetbahar196842.workers.dev/world/kohavision.xk
+#EXTINF:-1 tvg-id="RTV21.xk@SD" tvg-logo="https://i.imgur.com/AqQltGh.png" group-title="Undefined",RTV21
+https://echo-tv.mehmetbahar196842.workers.dev/world/rtv21.xk
 #EXTINF:-1 tvg-id="TVDielli.xk@SD" tvg-logo="https://i.imgur.com/kLl3ar5.png" group-title="Undefined",TV Dielli (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/tvdielli.xk
 #EXTINF:-1 tvg-id="TVOpoja.xk@SD" tvg-logo="https://i.imgur.com/hxi4Qiq.png" group-title="Undefined",TV Opoja (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/tvopoja.xk
-#EXTINF:-1 tvg-id="TVSyri.xk@SD" tvg-logo="https://i.imgur.com/ZQuFosn.png" group-title="Undefined",TV Syri (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/tvsyri.xk

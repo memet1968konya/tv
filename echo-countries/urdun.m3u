@@ -1,14 +1,6 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="AlMamlakaTV.jo@SD" tvg-logo="https://i.imgur.com/UeTseMV.png" group-title="News",Al Mamlaka TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/almamlakatv.jo
-#EXTINF:-1 tvg-id="AlerthAlnabawiChannel.jo@SD" tvg-logo="https://i.imgur.com/iYibJxK.png" group-title="Religious",Alerth Alnabawi Channel (576p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/alerthalnabawichannel.jo
-#EXTINF:-1 tvg-id="AlhaqeqaAldawlia.jo@SD" tvg-logo="" group-title="News",Alhaqeqa Aldawlia (1080p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/alhaqeqaaldawlia.jo
 #EXTINF:-1 tvg-id="AltaghierTV.jo@SD" tvg-logo="https://i.imgur.com/YTyCBvB.png" group-title="News",Altaghier TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/altaghiertv.jo
-#EXTINF:-1 tvg-id="AmmanTV.jo@SD" tvg-logo="https://i.imgur.com/5l7kw0b.png" group-title="General",Amman TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/ammantv.jo
 #EXTINF:-1 tvg-id="JordanArchive.jo@SD" tvg-logo="https://i.imgur.com/8UrCl4k.png" group-title="Undefined",Jordan Archive (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/jordanarchive.jo
 #EXTINF:-1 tvg-id="JordanComedy.jo@SD" tvg-logo="https://i.imgur.com/DuwwoO2.png" group-title="Comedy",Jordan Comedy (1080p)
@@ -17,18 +9,24 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/jordancomedy.jo
 https://echo-tv.mehmetbahar196842.workers.dev/world/jordandrama.jo
 #EXTINF:-1 tvg-id="JordanKitchen.jo@SD" tvg-logo="https://i.imgur.com/B45qcQX.png" group-title="Cooking",Jordan Kitchen (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/jordankitchen.jo
-#EXTINF:-1 tvg-id="JordanSongs.jo@SD" tvg-logo="https://i.imgur.com/1DE7Gmw.png" group-title="Music",Jordan Songs (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/jordansongs.jo
-#EXTINF:-1 tvg-id="JordanSport.jo@SD" tvg-logo="https://i.imgur.com/2EmrZPQ.png" group-title="Sports",Jordan Sport (1080p) [Geo-blocked]
-https://echo-tv.mehmetbahar196842.workers.dev/world/jordansport.jo
-#EXTINF:-1 tvg-id="JordanTourism.jo@SD" tvg-logo="https://i.imgur.com/gpeIoU9.png" group-title="Undefined",Jordan Tourism (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/jordantourism.jo
 #EXTINF:-1 tvg-id="JordanTV.jo@SD" tvg-logo="https://i.imgur.com/0XozB5N.png" group-title="General",Jordan TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/jordantv.jo
+#EXTINF:-1 tvg-id="JordanSongs.jo@SD" tvg-logo="https://i.imgur.com/1DE7Gmw.png" group-title="Music",Jordan Songs (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/jordansongs.jo
+#EXTINF:-1 tvg-id="JordanTourism.jo@SD" tvg-logo="https://i.imgur.com/gpeIoU9.png" group-title="Undefined",Jordan Tourism (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/jordantourism.jo
+#EXTINF:-1 tvg-id="RoyaTV.jo@SD" tvg-logo="https://i.imgur.com/WX80rty.png" group-title="General",Roya TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/royatv.jo
+#EXTINF:-1 tvg-id="AlMamlakaTV.jo@SD" tvg-logo="https://i.imgur.com/UeTseMV.png" group-title="News",Al Mamlaka TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/almamlakatv.jo
+#EXTINF:-1 tvg-id="AmmanTV.jo@SD" tvg-logo="https://i.imgur.com/5l7kw0b.png" group-title="General",Amman TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/ammantv.jo
+#EXTINF:-1 tvg-id="AlerthAlnabawiChannel.jo@SD" tvg-logo="https://i.imgur.com/iYibJxK.png" group-title="Religious",Alerth Alnabawi Channel (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/alerthalnabawichannel.jo
 #EXTINF:-1 tvg-id="KaifaTV.jo@SD" tvg-logo="https://i.imgur.com/zGGeSQg.png" group-title="General",Kaifa TV (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/kaifatv.jo
-#EXTINF:-1 tvg-id="MelodyFM.jo@SD" tvg-logo="https://i.imgur.com/J8omcNz.png" group-title="Music",Melody FM (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/melodyfm.jo
+#EXTINF:-1 tvg-id="AlhaqeqaAldawlia.jo@SD" tvg-logo="" group-title="News",Alhaqeqa Aldawlia (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/world/alhaqeqaaldawlia.jo
 #EXTINF:-1 tvg-id="RadioFannJordanStudio.jo@SD" tvg-logo="https://cdn-profiles.tunein.com/s142626/images/logod.jpg" group-title="Undefined",Radio Fann Jordan Studio (1080p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/radiofannjordanstudio.jo
 #EXTINF:-1 tvg-id="RadioYaqeenJordanCityView.jo@SD" tvg-logo="https://i.imgur.com/wHOQU0R.png" group-title="Undefined",Radio Yaqeen Jordan City View (1080p) [Not 24/7]
@@ -37,5 +35,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/radioyaqeenjordancityview.jo
 https://echo-tv.mehmetbahar196842.workers.dev/world/rotanaradiojordanstudio.jo
 #EXTINF:-1 tvg-id="RotanaTarabJordanCityView.jo@SD" tvg-logo="https://i.imgur.com/NjgOBts.png" group-title="Undefined",Rotana Tarab Jordan City View (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/rotanatarabjordancityview.jo
-#EXTINF:-1 tvg-id="RoyaTV.jo@SD" tvg-logo="https://i.imgur.com/WX80rty.png" group-title="General",Roya TV (Jordan) (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/royatv.jo
+#EXTINF:-1 tvg-id="MelodyFM.jo@SD" tvg-logo="https://i.imgur.com/J8omcNz.png" group-title="Music",Melody FM (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/world/melodyfm.jo
+#EXTINF:-1 tvg-id="JordanSport.jo@SD" tvg-logo="https://i.imgur.com/2EmrZPQ.png" group-title="Sports",Jordan Sport (1080p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/world/jordansport.jo
