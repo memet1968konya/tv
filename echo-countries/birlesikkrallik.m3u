@@ -319,8 +319,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/setarehtv.uk
 https://echo-tv.mehmetbahar196842.workers.dev/world/englishclubtv.uk
 #EXTINF:-1 tvg-id="CrimePlusInvestigationCEE.uk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4d/Crime_%2B_Investigation_Logo_10.2019.svg" group-title="Entertainment",Crime + Investigation CEE
 https://echo-tv.mehmetbahar196842.workers.dev/world/crimeplusinvestigationcee.uk
-#EXTINF:-1 tvg-id="DerTV.uk@SD" tvg-logo="https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Der%20TV.jpeg" group-title="General",Der TV
-https://echo-tv.mehmetbahar196842.workers.dev/world/dertv.uk
 #EXTINF:-1 tvg-id="Eurochannel.uk@SD" tvg-logo="https://i.imgur.com/yXAtmI6.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="General",Eurochannel
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://echo-tv.mehmetbahar196842.workers.dev/world/eurochannel.uk
@@ -344,6 +342,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/kanshitv.uk
 https://echo-tv.mehmetbahar196842.workers.dev/world/islamchannel.uk
 #EXTINF:-1 tvg-id="SheffieldLiveTV.uk@SD" tvg-logo="https://i.imgur.com/p0QzCFs.png" group-title="Undefined",Sheffield Live TV (360p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/sheffieldlivetv.uk
+#EXTINF:-1 tvg-id="GarshomTV.uk@SD" tvg-logo="https://i.imgur.com/KnbwUyb.png" group-title="Culture",Garshom TV (360p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/world/garshomtv.uk
 #EXTINF:-1 tvg-id="FMTV.uk@SD" tvg-logo="https://i.imgur.com/vPxvbVv.png" group-title="Music",FMTV [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/fmtv.uk
 #EXTINF:-1 tvg-id="S4C.uk@SD" tvg-logo="https://i.imgur.com/vrcbnBv.png" group-title="Undefined",S4C (1080p) [Geo-blocked]

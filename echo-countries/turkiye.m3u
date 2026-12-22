@@ -81,6 +81,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/tr/sat7turk.cy
 https://echo-tv.mehmetbahar196842.workers.dev/tr/sercemtv
 #EXTINF:-1 tvg-id="SozcuTV.tr@SD" tvg-logo="https://i.imgur.com/BxpdvsG.png" group-title="General",Sozcu TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/tr/sozcutv
+#EXTINF:-1 tvg-id="Tele1.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/4/43/Tele1_logosu.png" group-title="Undefined",Tele 1 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/tr/tele1
 #EXTINF:-1 tvg-id="TJKTV.tr@SD" tvg-logo="https://i.imgur.com/3zHdkYG.png" group-title="Sports",TJK TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/tr/tjktv
 #EXTINF:-1 tvg-id="TurkHaberTV.tr@SD" tvg-logo="https://i.imgur.com/2AcRKdL.png" group-title="News",TurkHaber TV (1080p)

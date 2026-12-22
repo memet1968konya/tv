@@ -138,6 +138,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/abc.us
 https://echo-tv.mehmetbahar196842.workers.dev/world/access19.us
 #EXTINF:-1 tvg-id="AfroLandTV.us@SD" tvg-logo="https://i.imgur.com/jvnkrEF.png" group-title="Entertainment",AfroLandTV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/afrolandtv.us
+#EXTINF:-1 tvg-id="AFTV.us@SD" tvg-logo="https://i.imgur.com/UoiUwFj.png" group-title="General",AFTV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/aftv.us
 #EXTINF:-1 tvg-id="Akaku53.us@SD" tvg-logo="https://www.akaku.org/wp-content/uploads/bb-plugin/cache/Channel53-147x150-square.png" group-title="General",Akaku 53 (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/akaku53.us
 #EXTINF:-1 tvg-id="Akaku54.us@SD" tvg-logo="https://www.akaku.org/wp-content/uploads/bb-plugin/cache/Channel54-147x150-square.png" group-title="General",Akaku 54 (1080p)

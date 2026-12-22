@@ -120,8 +120,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/canaldiplomatico.ve
 https://echo-tv.mehmetbahar196842.workers.dev/world/grandetv.ve
 #EXTINF:-1 tvg-id="LaraenRedes.ve@SD" tvg-logo="https://laraenredes.com/wp-content/uploads/elementor/thumbs/LOGO-LARA-EN-REDES-2025-r768xu4o4gvkigl9v1lorc3aq3n35710u0g7cah8e0.jpg" group-title="Entertainment",Lara en Redes
 https://echo-tv.mehmetbahar196842.workers.dev/world/laraenredes.ve
-#EXTINF:-1 tvg-id="MaximaTV.ve@SD" tvg-logo="https://i.imgur.com/HMZRVL5.jpeg" group-title="Entertainment",Maxima TV
-https://echo-tv.mehmetbahar196842.workers.dev/world/maximatv.ve
 #EXTINF:-1 tvg-id="TAMTV.ve@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/56/Logo_TAM.png" group-title="General",TAM TV
 https://echo-tv.mehmetbahar196842.workers.dev/world/tamtv.ve
 #EXTINF:-1 tvg-id="BarinasTV.ve@SD" tvg-logo="https://i.ibb.co/D7bLHGB/1575-Barinas-TV.png" group-title="General",Barinas TV (720p) [Not 24/7]
@@ -150,7 +148,5 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/optiradiofm.ve
 https://echo-tv.mehmetbahar196842.workers.dev/world/audaztv.ve
 #EXTINF:-1 tvg-id="TRT.ve@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/67/Canal_trt_logo.PNG" group-title="General",TRT (410p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/trt.ve
-#EXTINF:-1 tvg-id="AnzoateguiTV.ve@SD" tvg-logo="https://i.imgur.com/SLqrEOz.png" group-title="General",Anzoategui TV (360p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/anzoateguitv.ve
 #EXTINF:-1 tvg-id="ProclamacionTV.ve@SD" tvg-logo="https://i.imgur.com/8dt7awY.jpeg" group-title="Religious",Proclamacion TV [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/proclamaciontv.ve

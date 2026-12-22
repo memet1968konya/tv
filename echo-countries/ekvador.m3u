@@ -135,6 +135,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/multicanalcatamayo.ec
 https://echo-tv.mehmetbahar196842.workers.dev/world/nukatv.ec
 #EXTINF:-1 tvg-id="PlusTV.ec@SD" tvg-logo="https://i.imgur.com/TZqOINg.png" group-title="General",Plus TV (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/plustv.ec
+#EXTINF:-1 tvg-id="RTV.ec@SD" tvg-logo="https://i.imgur.com/DzxGHRZ.png" group-title="General",RTV (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/world/rtv.ec
 #EXTINF:-1 tvg-id="Telesucesos.ec@SD" tvg-logo="https://i.imgur.com/D1BBTv8.png" http-referrer="https://ticsbalancer.ticsecuador.com.ec:4444/TeleSucesos/play.html?name=UIO-HD" group-title="General",Telesucesos (720p) [Not 24/7]
 #EXTVLCOPT:http-referrer=https://ticsbalancer.ticsecuador.com.ec:4444/TeleSucesos/play.html?name=UIO-HD
 https://echo-tv.mehmetbahar196842.workers.dev/world/telesucesos.ec

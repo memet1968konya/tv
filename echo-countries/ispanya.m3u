@@ -447,6 +447,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/el33.es
 https://echo-tv.mehmetbahar196842.workers.dev/world/esport3.es
 #EXTINF:-1 tvg-id="ImasTVCiudadReal.es@SD" tvg-logo="https://i.imgur.com/a9hgTmM.png" group-title="General",Imas TV Ciudad Real (1080p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/imastvciudadreal.es
+#EXTINF:-1 tvg-id="LogosTV.es@SD" tvg-logo="https://i.imgur.com/Kr3U3Ub.png" group-title="Religious",Logos TV (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/world/logostv.es
 #EXTINF:-1 tvg-id="M95TelevisionMarbella.es@SD" tvg-logo="https://i.imgur.com/RzAkP1V.png" group-title="News",M95 Television Marbella (1080p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/m95televisionmarbella.es
 #EXTINF:-1 tvg-id="MusicTVGranada.es@SD" tvg-logo="https://i.ibb.co/Swd9NP7n/music-tv-granada.png" group-title="Music",Music TV Granada (1080p) [Not 24/7]

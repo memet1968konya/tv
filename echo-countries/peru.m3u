@@ -105,8 +105,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/americainternacional.pe
 https://echo-tv.mehmetbahar196842.workers.dev/world/andestelevision.pe
 #EXTINF:-1 tvg-id="AntenaSUR.pe@SD" tvg-logo="https://i.imgur.com/4aHrD2l.jpeg" group-title="General",Antena SUR (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/antenasur.pe
-#EXTINF:-1 tvg-id="AtlantisRadioTV.pe@SD" tvg-logo="https://i.imgur.com/1eB9roP.png" group-title="General",Atlantis Radio TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/atlantisradiotv.pe
 #EXTINF:-1 tvg-id="BellaAbanquinaTV.pe@SD" tvg-logo="https://i.imgur.com/bORM4rt.png" group-title="Undefined",Bella Abanquina TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/bellaabanquinatv.pe
 #EXTINF:-1 tvg-id="BethelTV.pe@SD" tvg-logo="https://i.imgur.com/zCVh765.png" group-title="Religious",Bethel TV (720p)
@@ -149,8 +147,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/imperialtelevision.pe
 https://echo-tv.mehmetbahar196842.workers.dev/world/intuitivatv.pe
 #EXTINF:-1 tvg-id="JNETV.pe@SD" tvg-logo="https://i.imgur.com/b25XfCj.png" group-title="Legislative",JNE TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/jnetv.pe
-#EXTINF:-1 tvg-id="Karibena.pe@SD" tvg-logo="https://i.imgur.com/cgHjg1e.png" group-title="Music",Karibena (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/karibena.pe
 #EXTINF:-1 tvg-id="LaFabulosaTV.pe@SD" tvg-logo="https://i.imgur.com/GjME5H0.png" group-title="Music",La Fabulosa TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/lafabulosatv.pe
 #EXTINF:-1 tvg-id="LatinaPodcast.pe@SD" tvg-logo="https://assets.rudo.video/assets/latina/live/backgroundApi_347d1f0b8f6b597bc08abeb60c975c471769447202.png" group-title="General",Latina Podcast (720p)

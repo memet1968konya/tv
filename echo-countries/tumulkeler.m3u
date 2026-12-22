@@ -138,6 +138,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/abc.us
 https://echo-tv.mehmetbahar196842.workers.dev/world/access19.us
 #EXTINF:-1 tvg-id="AfroLandTV.us@SD" tvg-logo="https://i.imgur.com/jvnkrEF.png" group-title="ABD",AfroLandTV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/afrolandtv.us
+#EXTINF:-1 tvg-id="AFTV.us@SD" tvg-logo="https://i.imgur.com/UoiUwFj.png" group-title="ABD",AFTV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/aftv.us
 #EXTINF:-1 tvg-id="Akaku53.us@SD" tvg-logo="https://www.akaku.org/wp-content/uploads/bb-plugin/cache/Channel53-147x150-square.png" group-title="ABD",Akaku 53 (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/akaku53.us
 #EXTINF:-1 tvg-id="Akaku54.us@SD" tvg-logo="https://www.akaku.org/wp-content/uploads/bb-plugin/cache/Channel54-147x150-square.png" group-title="ABD",Akaku 54 (1080p)
@@ -4665,6 +4667,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/mytv.bd
 https://echo-tv.mehmetbahar196842.workers.dev/world/boishakhitv.bd
 #EXTINF:-1 tvg-id="MovieBangla.bd@SD" tvg-logo="https://www.jagobd.com/wp-content/uploads/2016/02/moviebangla.jpg?x50681" group-title="Bangladeş",Movie Bangla
 https://echo-tv.mehmetbahar196842.workers.dev/world/moviebangla.bd
+#EXTINF:-1 tvg-id="CBCTV8.bb@SD" tvg-logo="https://i.imgur.com/WsD83lq.png" group-title="Barbados",CBC TV8 (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/world/cbctv8.bb
 #EXTINF:-1 tvg-id="RASDTV.eh@SD" tvg-logo="https://i.imgur.com/9Pb8806.png" group-title="Batı Sahra",RASD TV (1080i)
 https://echo-tv.mehmetbahar196842.workers.dev/world/rasdtv.eh
 #EXTINF:-1 tvg-id="Belarus1.by@SD" tvg-logo="https://i.imgur.com/sUD9t5j.png" group-title="Belarus",Belarus-1 (1080p)
@@ -4749,8 +4753,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/radio1.be
 https://echo-tv.mehmetbahar196842.workers.dev/world/radio2.be
 #EXTINF:-1 tvg-id="ACTV.be@SD" tvg-logo="https://files.catbox.moe/8v2y8m.png" group-title="Belçika",ACTV (504p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/actv.be
-#EXTINF:-1 tvg-id="Bouke.be@SD" tvg-logo="https://i.imgur.com/STLavel.png" group-title="Belçika",Bouke (504p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/bouke.be
 #EXTINF:-1 tvg-id="BX1.be@SD" tvg-logo="https://i.imgur.com/0OkSa6c.png" group-title="Belçika",BX1 (504p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/bx1.be
 #EXTINF:-1 tvg-id="Telesambre.be@SD" tvg-logo="https://i.imgur.com/TuIAkA3.png" group-title="Belçika",Telesambre (504p)
@@ -5245,8 +5247,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/setarehtv.uk
 https://echo-tv.mehmetbahar196842.workers.dev/world/englishclubtv.uk
 #EXTINF:-1 tvg-id="CrimePlusInvestigationCEE.uk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4d/Crime_%2B_Investigation_Logo_10.2019.svg" group-title="Birleşik Krallık",Crime + Investigation CEE
 https://echo-tv.mehmetbahar196842.workers.dev/world/crimeplusinvestigationcee.uk
-#EXTINF:-1 tvg-id="DerTV.uk@SD" tvg-logo="https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Der%20TV.jpeg" group-title="Birleşik Krallık",Der TV
-https://echo-tv.mehmetbahar196842.workers.dev/world/dertv.uk
 #EXTINF:-1 tvg-id="Eurochannel.uk@SD" tvg-logo="https://i.imgur.com/yXAtmI6.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Birleşik Krallık",Eurochannel
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://echo-tv.mehmetbahar196842.workers.dev/world/eurochannel.uk
@@ -5270,6 +5270,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/kanshitv.uk
 https://echo-tv.mehmetbahar196842.workers.dev/world/islamchannel.uk
 #EXTINF:-1 tvg-id="SheffieldLiveTV.uk@SD" tvg-logo="https://i.imgur.com/p0QzCFs.png" group-title="Birleşik Krallık",Sheffield Live TV (360p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/sheffieldlivetv.uk
+#EXTINF:-1 tvg-id="GarshomTV.uk@SD" tvg-logo="https://i.imgur.com/KnbwUyb.png" group-title="Birleşik Krallık",Garshom TV (360p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/world/garshomtv.uk
 #EXTINF:-1 tvg-id="FMTV.uk@SD" tvg-logo="https://i.imgur.com/vPxvbVv.png" group-title="Birleşik Krallık",FMTV [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/fmtv.uk
 #EXTINF:-1 tvg-id="S4C.uk@SD" tvg-logo="https://i.imgur.com/vrcbnBv.png" group-title="Birleşik Krallık",S4C (1080p) [Geo-blocked]
@@ -6277,8 +6279,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/afroculturetv.ci
 https://echo-tv.mehmetbahar196842.workers.dev/world/championtv.ci
 #EXTINF:-1 tvg-id="EcclesiaTV.ci@SD" tvg-logo="https://i.imgur.com/mgabVFd.png" group-title="Côte d’Ivoire",Ecclesia TV
 https://echo-tv.mehmetbahar196842.workers.dev/world/ecclesiatv.ci
-#EXTINF:-1 tvg-id="ExploitsTV.ci@SD" tvg-logo="https://i.imgur.com/3wC7tSG.jpeg" group-title="Côte d’Ivoire",Exploits TV
-https://echo-tv.mehmetbahar196842.workers.dev/world/exploitstv.ci
 #EXTINF:-1 tvg-id="NTV.ci@SD" tvg-logo="https://i.imgur.com/qqLXdHz.png" group-title="Côte d’Ivoire",NTV (1080p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/ntv.ci
 #EXTINF:-1 tvg-id="LMTVFrench.ci@SD" tvg-logo="https://i.imgur.com/FVnq2cQ.png" group-title="Côte d’Ivoire",LM TV French (720p) [Not 24/7]
@@ -6870,8 +6870,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/teleunion.do
 https://echo-tv.mehmetbahar196842.workers.dev/world/villaaltagraciatv.do
 #EXTINF:-1 tvg-id="VTVCanal32.do@SD" tvg-logo="https://i.imgur.com/qjm4B0J.png" group-title="Dominik Cumhuriyeti",VTV Canal 32 (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/vtvcanal32.do
-#EXTINF:-1 tvg-id="ColimdoTV.do@SD" tvg-logo="https://i.imgur.com/ZeUgLCa.png" group-title="Dominik Cumhuriyeti",Colimdo TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/colimdotv.do
 #EXTINF:-1 tvg-id="SimavisionCanal18.do@SD" tvg-logo="https://i.imgur.com/io9o30K.jpg" group-title="Dominik Cumhuriyeti",Simavision Canal 18 (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/simavisioncanal18.do
 #EXTINF:-1 tvg-id="Canal70.do@HD" tvg-logo="https://imgur.com/LfcHA2d.jpg" group-title="Dominik Cumhuriyeti",Canal 70 (1080p)
@@ -7454,6 +7452,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/multicanalcatamayo.ec
 https://echo-tv.mehmetbahar196842.workers.dev/world/nukatv.ec
 #EXTINF:-1 tvg-id="PlusTV.ec@SD" tvg-logo="https://i.imgur.com/TZqOINg.png" group-title="Ekvador",Plus TV (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/plustv.ec
+#EXTINF:-1 tvg-id="RTV.ec@SD" tvg-logo="https://i.imgur.com/DzxGHRZ.png" group-title="Ekvador",RTV (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/world/rtv.ec
 #EXTINF:-1 tvg-id="Telesucesos.ec@SD" tvg-logo="https://i.imgur.com/D1BBTv8.png" http-referrer="https://ticsbalancer.ticsecuador.com.ec:4444/TeleSucesos/play.html?name=UIO-HD" group-title="Ekvador",Telesucesos (720p) [Not 24/7]
 #EXTVLCOPT:http-referrer=https://ticsbalancer.ticsecuador.com.ec:4444/TeleSucesos/play.html?name=UIO-HD
 https://echo-tv.mehmetbahar196842.workers.dev/world/telesucesos.ec
@@ -9190,6 +9190,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/kannurvision.in
 https://echo-tv.mehmetbahar196842.workers.dev/world/karnatakanewsbeat.in
 #EXTINF:-1 tvg-id="KBPTimes.in@SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/KBPTimes.png" group-title="Hindistan",KBP Times (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/kbptimes.in
+#EXTINF:-1 tvg-id="KeralaTodayTV.in@SD" tvg-logo="https://play-lh.googleusercontent.com/JpdLqTP2IiQDuLkr_jw0QeeDHfHOPd-vk00pnPF06f95Jca01t7v2BbrSENDeNuHktB2t0EbSfk_XyXvvUAumQ" group-title="Hindistan",Kerala Today TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/keralatodaytv.in
 #EXTINF:-1 tvg-id="KnockBhakti.in@SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/KnockBhakti.png" group-title="Hindistan",Knock Bhakti (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/knockbhakti.in
 #EXTINF:-1 tvg-id="KolkataTV.in@SD" tvg-logo="https://dtil.tmsimg.com/assets/s143271_ld_h15_aa.png?lock=720x540" group-title="Hindistan",Kolkata TV (1080p)
@@ -11067,8 +11069,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/avamedia.iq
 https://echo-tv.mehmetbahar196842.workers.dev/world/avartv.iq
 #EXTINF:-1 tvg-id="DijlahTV.iq@SD" tvg-logo="https://i.imgur.com/kyzH3G5.png" group-title="Irak",Dijlah TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/dijlahtv.iq
-#EXTINF:-1 tvg-id="EmanTv.iq@HD" tvg-logo="https://i.imgur.com/QmgaPSi.png" group-title="Irak",EmanTv (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/emantv.iq
 #EXTINF:-1 tvg-id="FarmodaTV.iq@HD" tvg-logo="https://i.imgur.com/x4KCQlH.png" group-title="Irak",FarmodaTV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/farmodatv.iq
 #EXTINF:-1 tvg-id="ImamHusseinTV2.iq@SD" tvg-logo="https://i.imgur.com/IXVSPdJ.png" group-title="Irak",Imam Hussein TV 2 (1080p)
@@ -11859,6 +11859,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/el33.es
 https://echo-tv.mehmetbahar196842.workers.dev/world/esport3.es
 #EXTINF:-1 tvg-id="ImasTVCiudadReal.es@SD" tvg-logo="https://i.imgur.com/a9hgTmM.png" group-title="İspanya",Imas TV Ciudad Real (1080p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/imastvciudadreal.es
+#EXTINF:-1 tvg-id="LogosTV.es@SD" tvg-logo="https://i.imgur.com/Kr3U3Ub.png" group-title="İspanya",Logos TV (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/world/logostv.es
 #EXTINF:-1 tvg-id="M95TelevisionMarbella.es@SD" tvg-logo="https://i.imgur.com/RzAkP1V.png" group-title="İspanya",M95 Television Marbella (1080p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/m95televisionmarbella.es
 #EXTINF:-1 tvg-id="MusicTVGranada.es@SD" tvg-logo="https://i.ibb.co/Swd9NP7n/music-tv-granada.png" group-title="İspanya",Music TV Granada (1080p) [Not 24/7]
@@ -13792,8 +13794,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/3stonestv.ke
 https://echo-tv.mehmetbahar196842.workers.dev/world/utv.ke
 #EXTINF:-1 tvg-id="ANT1Cyprus.cy@SD" tvg-logo="https://i.imgur.com/2KAObBt.png" group-title="Kıbrıs",ANT1 Cyprus (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/ant1cyprus.cy
-#EXTINF:-1 tvg-id="BRT1.cy@SD" tvg-logo="https://i.imgur.com/gOPAi2c.png" group-title="Kıbrıs",BRT 1 (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/brt1.cy
 #EXTINF:-1 tvg-id="MiddleEastTV.cy@SD" tvg-logo="https://i.imgur.com/oKU5KeW.png" group-title="Kıbrıs",Middle East TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/middleeasttv.cy
 #EXTINF:-1 tvg-id="Sat7Kids.cy@SD" tvg-logo="https://i.imgur.com/M0ik0i2.png" group-title="Kıbrıs",Sat 7 Kids (1080p)
@@ -13900,6 +13900,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/frecuenciaftv.co
 https://echo-tv.mehmetbahar196842.workers.dev/world/hogartv.co
 #EXTINF:-1 tvg-id="HuilaTV.co@SD" tvg-logo="https://i.imgur.com/hFlGHNZ.png" group-title="Kolombiya",Huila TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/huilatv.co
+#EXTINF:-1 tvg-id="KaluTV.co@SD" tvg-logo="https://i.imgur.com/MO4w3OT.jpeg" group-title="Kolombiya",Kalu TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/kalutv.co
 #EXTINF:-1 tvg-id="MCITelevision.co@SD" tvg-logo="https://pbs.twimg.com/profile_images/1836009952420274177/FfYonU6r_400x400.jpg" group-title="Kolombiya",MCI Television (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/mcitelevision.co
 #EXTINF:-1 tvg-id="Noticiero90Minutos.co@SD" tvg-logo="https://i.imgur.com/ThaRRCN.png" group-title="Kolombiya",Noticiero 90 Minutos (1080p)
@@ -14058,6 +14060,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/tv3laplata.co
 https://echo-tv.mehmetbahar196842.workers.dev/world/ondambientaltv.co
 #EXTINF:-1 tvg-id="BuenisimaRadioTV.co@SD" tvg-logo="https://i.imgur.com/URKDlOZ.png" group-title="Kolombiya",Buenisima Radio TV
 https://echo-tv.mehmetbahar196842.workers.dev/world/buenisimaradiotv.co
+#EXTINF:-1 tvg-id="Canal9Cosespu.co@SD" tvg-logo="https://i.imgur.com/w5e1d8k.png" group-title="Kolombiya",Canal 9 Cosespu
+https://echo-tv.mehmetbahar196842.workers.dev/world/canal9cosespu.co
 #EXTINF:-1 tvg-id="CanalCHD.co@SD" tvg-logo="https://i.imgur.com/cNv1MPs.jpeg" group-title="Kolombiya",Canal CHD
 https://echo-tv.mehmetbahar196842.workers.dev/world/canalchd.co
 #EXTINF:-1 tvg-id="CanalCineDios.co@SD" tvg-logo="https://i.imgur.com/S4xqZgV.png" group-title="Kolombiya",Canal Cine Dios
@@ -14092,6 +14096,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/canal2alpavisionneiva.co
 https://echo-tv.mehmetbahar196842.workers.dev/world/canalnets.co
 #EXTINF:-1 tvg-id="CanalTV3.co@SD" tvg-logo="https://i.imgur.com/pyeBDpg.jpeg" group-title="Kolombiya",Canal TV3 (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/canaltv3.co
+#EXTINF:-1 tvg-id="OasisTV.co@SD" tvg-logo="https://i.imgur.com/VKYzFpZ.png" group-title="Kolombiya",Oasis TV (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/world/oasistv.co
 #EXTINF:-1 tvg-id="TeveColombia.co@SD" tvg-logo="https://i.imgur.com/vPwiJTw.png" group-title="Kolombiya",TeveColombia (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/tevecolombia.co
 #EXTINF:-1 tvg-id="TeleAmiga.co@SD" tvg-logo="https://i.imgur.com/gBZFZNv.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160" group-title="Kolombiya",Tele Amiga (480p) [Not 24/7]
@@ -16152,8 +16158,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/americainternacional.pe
 https://echo-tv.mehmetbahar196842.workers.dev/world/andestelevision.pe
 #EXTINF:-1 tvg-id="AntenaSUR.pe@SD" tvg-logo="https://i.imgur.com/4aHrD2l.jpeg" group-title="Peru",Antena SUR (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/antenasur.pe
-#EXTINF:-1 tvg-id="AtlantisRadioTV.pe@SD" tvg-logo="https://i.imgur.com/1eB9roP.png" group-title="Peru",Atlantis Radio TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/atlantisradiotv.pe
 #EXTINF:-1 tvg-id="BellaAbanquinaTV.pe@SD" tvg-logo="https://i.imgur.com/bORM4rt.png" group-title="Peru",Bella Abanquina TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/bellaabanquinatv.pe
 #EXTINF:-1 tvg-id="BethelTV.pe@SD" tvg-logo="https://i.imgur.com/zCVh765.png" group-title="Peru",Bethel TV (720p)
@@ -16196,8 +16200,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/imperialtelevision.pe
 https://echo-tv.mehmetbahar196842.workers.dev/world/intuitivatv.pe
 #EXTINF:-1 tvg-id="JNETV.pe@SD" tvg-logo="https://i.imgur.com/b25XfCj.png" group-title="Peru",JNE TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/jnetv.pe
-#EXTINF:-1 tvg-id="Karibena.pe@SD" tvg-logo="https://i.imgur.com/cgHjg1e.png" group-title="Peru",Karibena (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/karibena.pe
 #EXTINF:-1 tvg-id="LaFabulosaTV.pe@SD" tvg-logo="https://i.imgur.com/GjME5H0.png" group-title="Peru",La Fabulosa TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/lafabulosatv.pe
 #EXTINF:-1 tvg-id="LatinaPodcast.pe@SD" tvg-logo="https://assets.rudo.video/assets/latina/live/backgroundApi_347d1f0b8f6b597bc08abeb60c975c471769447202.png" group-title="Peru",Latina Podcast (720p)
@@ -17630,6 +17632,10 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/ntvhit.ru
 https://echo-tv.mehmetbahar196842.workers.dev/world/okkofutbol.ru
 #EXTINF:-1 tvg-id="Prosveshchenie.ru@SD" tvg-logo="https://i.imgur.com/uppFhhq.png" group-title="Rusya",Prosveshchenie (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/prosveshchenie.ru
+#EXTINF:-1 tvg-id="Rossiya1Vainah.ru@SD" tvg-logo="https://i.imgur.com/GnbNG0r.png" http-referrer="https://gtrkvainah.ru/" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 OPR/130.0.0.0 (Edition std-2)" group-title="Rusya",Rossiya 1 Vainah (576i)
+#EXTVLCOPT:http-referrer=https://gtrkvainah.ru/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 OPR/130.0.0.0 (Edition std-2)
+https://echo-tv.mehmetbahar196842.workers.dev/world/rossiya1vainah.ru
 #EXTINF:-1 tvg-id="RTVi.ru@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/dd/RTVi_2026.svg/revision/latest?cb=20260629122342" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Rusya",RTVi (576p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://echo-tv.mehmetbahar196842.workers.dev/world/rtvi.ru
@@ -19210,6 +19216,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/powertv.tr
 https://echo-tv.mehmetbahar196842.workers.dev/world/sercemtv.tr
 #EXTINF:-1 tvg-id="SozcuTV.tr@SD" tvg-logo="https://i.imgur.com/BxpdvsG.png" group-title="Türkiye",Sozcu TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/sozcutv.tr
+#EXTINF:-1 tvg-id="Tele1.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/4/43/Tele1_logosu.png" group-title="Türkiye",Tele 1 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/tele1.tr
 #EXTINF:-1 tvg-id="TJKTV.tr@SD" tvg-logo="https://i.imgur.com/3zHdkYG.png" group-title="Türkiye",TJK TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/tjktv.tr
 #EXTINF:-1 tvg-id="TurkHaberTV.tr@SD" tvg-logo="https://i.imgur.com/2AcRKdL.png" group-title="Türkiye",TurkHaber TV (1080p)
@@ -19933,8 +19941,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/canaldiplomatico.ve
 https://echo-tv.mehmetbahar196842.workers.dev/world/grandetv.ve
 #EXTINF:-1 tvg-id="LaraenRedes.ve@SD" tvg-logo="https://laraenredes.com/wp-content/uploads/elementor/thumbs/LOGO-LARA-EN-REDES-2025-r768xu4o4gvkigl9v1lorc3aq3n35710u0g7cah8e0.jpg" group-title="Venezuela",Lara en Redes
 https://echo-tv.mehmetbahar196842.workers.dev/world/laraenredes.ve
-#EXTINF:-1 tvg-id="MaximaTV.ve@SD" tvg-logo="https://i.imgur.com/HMZRVL5.jpeg" group-title="Venezuela",Maxima TV
-https://echo-tv.mehmetbahar196842.workers.dev/world/maximatv.ve
 #EXTINF:-1 tvg-id="TAMTV.ve@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/56/Logo_TAM.png" group-title="Venezuela",TAM TV
 https://echo-tv.mehmetbahar196842.workers.dev/world/tamtv.ve
 #EXTINF:-1 tvg-id="BarinasTV.ve@SD" tvg-logo="https://i.ibb.co/D7bLHGB/1575-Barinas-TV.png" group-title="Venezuela",Barinas TV (720p) [Not 24/7]
@@ -19963,8 +19969,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/optiradiofm.ve
 https://echo-tv.mehmetbahar196842.workers.dev/world/audaztv.ve
 #EXTINF:-1 tvg-id="TRT.ve@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/67/Canal_trt_logo.PNG" group-title="Venezuela",TRT (410p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/trt.ve
-#EXTINF:-1 tvg-id="AnzoateguiTV.ve@SD" tvg-logo="https://i.imgur.com/SLqrEOz.png" group-title="Venezuela",Anzoategui TV (360p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/anzoateguitv.ve
 #EXTINF:-1 tvg-id="ProclamacionTV.ve@SD" tvg-logo="https://i.imgur.com/8dt7awY.jpeg" group-title="Venezuela",Proclamacion TV [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/proclamaciontv.ve
 #EXTINF:-1 tvg-id="AnNinhTV.vn@HD" tvg-logo="https://static.wikia.nocookie.net/logos/images/1/1a/ANTV_2023.png/revision/latest/scale-to-width-down/512?path-prefix=vi" group-title="Vietnam",An Ninh TV HD (1080p)

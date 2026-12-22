@@ -53,8 +53,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/radio1.be
 https://echo-tv.mehmetbahar196842.workers.dev/world/radio2.be
 #EXTINF:-1 tvg-id="ACTV.be@SD" tvg-logo="https://files.catbox.moe/8v2y8m.png" group-title="General",ACTV (504p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/actv.be
-#EXTINF:-1 tvg-id="Bouke.be@SD" tvg-logo="https://i.imgur.com/STLavel.png" group-title="Undefined",Bouke (504p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/bouke.be
 #EXTINF:-1 tvg-id="BX1.be@SD" tvg-logo="https://i.imgur.com/0OkSa6c.png" group-title="Undefined",BX1 (504p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/bx1.be
 #EXTINF:-1 tvg-id="Telesambre.be@SD" tvg-logo="https://i.imgur.com/TuIAkA3.png" group-title="Undefined",Telesambre (504p)
