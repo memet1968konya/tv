@@ -1,158 +1,158 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="RadioAmericaEstereoQuito.ec@SD" tvg-logo="https://i.imgur.com/gUqKymM.png" group-title="General",Radio America Estereo Quito (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/radioamericaestereoquito.ec
-#EXTINF:-1 tvg-id="EcuadorTV.ec@SD" tvg-logo="https://i.imgur.com/hj6EYwe.png" group-title="General",Ecuador TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/ecuadortv.ec
-#EXTINF:-1 tvg-id="RadioFMMundoQuito.ec@SD" tvg-logo="https://i.imgur.com/1nNnYQO.png" group-title="Music",Radio FM Mundo Quito (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/radiofmmundoquito.ec
-#EXTINF:-1 tvg-id="Gamavision.ec@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/94/Gamavisi%C3%B3n2018new.png" group-title="General",Gamavision (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/gamavision.ec
-#EXTINF:-1 tvg-id="InfinitaTV.ec@SD" tvg-logo="https://i.imgur.com/1nHxdkR.png" group-title="Music",Infinita TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/infinitatv.ec
-#EXTINF:-1 tvg-id="RadioLaNueva977FMTulcan.ec@SD" tvg-logo="https://i.imgur.com/19FN4Lp.png" group-title="Entertainment",Radio La Nueva 97.7 FM Tulcan (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/radiolanueva977fmtulcan.ec
-#EXTINF:-1 tvg-id="MakroDigitalTelevision.ec@SD" tvg-logo="https://makrodigitaltelevision.com/logo.jpg" group-title="Entertainment",MakroDigital Television (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/makrodigitaltelevision.ec
-#EXTINF:-1 tvg-id="MarcaTV.ec@SD" tvg-logo="https://i.imgur.com/ez1NxwJ.jpg" group-title="General",Marca TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/marcatv.ec
-#EXTINF:-1 tvg-id="MaxivisionCanal8.ec@SD" tvg-logo="https://i.imgur.com/rlFAtnO.jpeg" group-title="General",Maxivision Canal 8 (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/maxivisioncanal8.ec
-#EXTINF:-1 tvg-id="PuruwaTV.ec@SD" tvg-logo="https://i.imgur.com/CYldC2R.png" group-title="General",Puruwa TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/puruwatv.ec
-#EXTINF:-1 tvg-id="RadioFantastica989FMTulcan.ec@SD" tvg-logo="https://i.imgur.com/mpcIbrH.jpg" group-title="Music",Radio Fantastica 98.9 FM Tulcan (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/radiofantastica989fmtulcan.ec
-#EXTINF:-1 tvg-id="RTRTV.ec@SD" tvg-logo="https://i.imgur.com/dvP2yqB.png" group-title="General",RTRTV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/rtrtv.ec
-#EXTINF:-1 tvg-id="StudioPlusTV.ec@HD" tvg-logo="https://carjocosa.space/studio/logo.png" group-title="General",Studio + TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/studioplustv.ec
-#EXTINF:-1 tvg-id="Teleamazonas.ec@Quito" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Teleamazonas_Logo.png/960px-Teleamazonas_Logo.png" group-title="General",Teleamazonas (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/teleamazonas.ec
-#EXTINF:-1 tvg-id="TvOro.ec@SD" tvg-logo="https://i.imgur.com/9d02qUU.jpeg" group-title="General",TvOro (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/tvoro.ec
-#EXTINF:-1 tvg-id="UnsionTV.ec@SD" tvg-logo="https://i.imgur.com/HQGBqGU.png" group-title="Undefined",Unsion TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/unsiontv.ec
-#EXTINF:-1 tvg-id="Ecuavisa.ec@Quito" tvg-logo="https://i.imgur.com/Hl5wowk.png" group-title="General",Ecuavisa (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/ecuavisa.ec
-#EXTINF:-1 tvg-id="RTS.ec@SD" tvg-logo="https://i.imgur.com/PML8cJA.png" group-title="General",RTS (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/rts.ec
-#EXTINF:-1 tvg-id="RTU.ec@SD" tvg-logo="https://i.imgur.com/1OWvMP4.png" group-title="News",RTU (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/rtu.ec
-#EXTINF:-1 tvg-id="TCTelevision.ec@SD" tvg-logo="https://i.imgur.com/okK02EN.png" group-title="General",TC Television (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/tctelevision.ec
-#EXTINF:-1 tvg-id="TVC.ec@SD" tvg-logo="https://i.imgur.com/zhdIwlm.png" group-title="General",TVC (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/tvc.ec
-#EXTINF:-1 tvg-id="CanalSur.ec@SD" tvg-logo="https://i.imgur.com/LMoIpU2.jpg" group-title="General",Canal Sur (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/canalsur.ec
-#EXTINF:-1 tvg-id="RadioRocafuerteTV.ec@SD" tvg-logo="https://i.imgur.com/GPoIN7H.png" group-title="Music",Radio Rocafuerte TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/radiorocafuertetv.ec
-#EXTINF:-1 tvg-id="RadioPuntoRojo897FMGuayaquil.ec@SD" tvg-logo="https://i.imgur.com/x98pulH.png" group-title="Music",Radio Punto Rojo 89.7 FM Guayaquil (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/radiopuntorojo897fmguayaquil.ec
-#EXTINF:-1 tvg-id="CuriquingueTV.ec@SD" tvg-logo="https://i.imgur.com/oukGx28.png" group-title="General",Curiquingue TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/curiquinguetv.ec
-#EXTINF:-1 tvg-id="MileniumTvi.ec@SD" tvg-logo="https://i.imgur.com/5aj9LXp.jpeg" group-title="General",Milenium Tvi (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/mileniumtvi.ec
-#EXTINF:-1 tvg-id="UCSGTV.ec@SD" tvg-logo="https://i.imgur.com/ligysaM.jpg" group-title="Education",UCSG TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/ucsgtv.ec
-#EXTINF:-1 tvg-id="RadioAmericaEstereoIbarra.ec@SD" tvg-logo="https://i.imgur.com/gUqKymM.png" group-title="General",Radio America Estereo Ibarra (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/radioamericaestereoibarra.ec
-#EXTINF:-1 tvg-id="EcotelTV.ec@SD" tvg-logo="https://i.imgur.com/pVlZUSV.png" group-title="News",Ecotel TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/ecoteltv.ec
-#EXTINF:-1 tvg-id="IeanJesusEcuador.ec@SD" tvg-logo="https://i.imgur.com/TyckDSV.png" group-title="Religious",IeanJesus Ecuador (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/ieanjesusecuador.ec
-#EXTINF:-1 tvg-id="LoretoTV.ec@SD" tvg-logo="https://i.imgur.com/3qGSAT3.png" group-title="General",Loreto TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/loretotv.ec
-#EXTINF:-1 tvg-id="MetropoliMediosTV.ec@SD" tvg-logo="https://i.imgur.com/yID5T2S.jpg" group-title="Music",Metropoli Medios TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/metropolimediostv.ec
-#EXTINF:-1 tvg-id="OromarTV.ec@SD" tvg-logo="https://oromartv.com/images/OTV400.png" group-title="General",Oromar TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/oromartv.ec
-#EXTINF:-1 tvg-id="OromarTVPlus.ec@SD" tvg-logo="https://oromartv.com/images/OTV400.png" group-title="General",Oromar TV+ (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/oromartvplus.ec
-#EXTINF:-1 tvg-id="RadioBonita1067FMLaMana.ec@SD" tvg-logo="https://i.imgur.com/IvZtqyz.png" group-title="Music",Radio Bonita 106.7 FM La Mana (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/radiobonita1067fmlamana.ec
-#EXTINF:-1 tvg-id="RadioCuencaEstereo.ec@SD" tvg-logo="https://i.imgur.com/qZzSOeU.png" group-title="Music",Radio Cuenca Estereo (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/radiocuencaestereo.ec
-#EXTINF:-1 tvg-id="SonoOndaTV.ec@SD" tvg-logo="https://i.imgur.com/HWHeqWY.png" group-title="Undefined",Sono Onda TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/sonoondatv.ec
-#EXTINF:-1 tvg-id="Telemar.ec@SD" tvg-logo="https://i.imgur.com/0vX9oJF.png" group-title="General",Telemar (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/telemar.ec
-#EXTINF:-1 tvg-id="TVColorCanal36.ec@SD" tvg-logo="https://i.imgur.com/QJW6khK.jpg" group-title="General",TV Color Canal 36 (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/tvcolorcanal36.ec
-#EXTINF:-1 tvg-id="TVUniversalEcuador.ec@SD" tvg-logo="https://i.imgur.com/TIsk5zN.png" group-title="Religious",TV Universal Ecuador (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/tvuniversalecuador.ec
-#EXTINF:-1 tvg-id="EcuaStereoRadioTV.ec@SD" tvg-logo="https://i.imgur.com/tnFZY5O.png" group-title="Music",Ecua Stereo Radio TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/ecuastereoradiotv.ec
-#EXTINF:-1 tvg-id="Nortvision.ec@SD" tvg-logo="https://i.imgur.com/MLzcPgT.jpg" group-title="General",Nortvision (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/nortvision.ec
-#EXTINF:-1 tvg-id="RadioOnlineEC.ec@SD" tvg-logo="https://i.imgur.com/mZUtvkW.png" group-title="Music",Radio Online EC (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/radioonlineec.ec
-#EXTINF:-1 tvg-id="MelRadioTV.ec@SD" tvg-logo="https://i.imgur.com/uu8Clh2.png" group-title="Entertainment",Mel Radio TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/melradiotv.ec
-#EXTINF:-1 tvg-id="MajestadTelevision.ec@SD" tvg-logo="https://i.imgur.com/d1GWRnm.png" group-title="General",Majestad Television (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/majestadtelevision.ec
-#EXTINF:-1 tvg-id="REYTVCanal39.ec@HD" tvg-logo="https://i.imgur.com/Vsa29Jx.jpeg" group-title="General",REY TV Canal 39 (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/reytvcanal39.ec
-#EXTINF:-1 tvg-id="RadioAmericaEstereoTulcan.ec@SD" tvg-logo="https://i.imgur.com/gUqKymM.png" group-title="General",Radio America Estereo Tulcan (614p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/radioamericaestereotulcan.ec
 #EXTINF:-1 tvg-id="Asomavision.ec@SD" tvg-logo="https://i.imgur.com/VqwyCV1.png" group-title="Religious",Asomavision (614p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/asomavision.ec
-#EXTINF:-1 tvg-id="Sonovision.ec@SD" tvg-logo="https://i.imgur.com/W5eOKif.png" group-title="General",Sonovision (614p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/sonovision.ec
-#EXTINF:-1 tvg-id="ElCanaldelFutbol.ec@SD" tvg-logo="https://i.imgur.com/Wj5ZaJw.png" group-title="Sports",El Canal del Futbol (576p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/elcanaldelfutbol.ec
-#EXTINF:-1 tvg-id="Manavision.ec@SD" tvg-logo="https://i.imgur.com/mZkW342.png" group-title="Culture",Manavision (480p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/manavision.ec
-#EXTINF:-1 tvg-id="RedTVEVentanas.ec@SD" tvg-logo="https://i.imgur.com/Pzf2ZAW.png" group-title="General",Red TVE Ventanas (432p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/redtveventanas.ec
-#EXTINF:-1 tvg-id="RadioAmericaEstereoGuayaquil.ec@SD" tvg-logo="https://i.imgur.com/gUqKymM.png" group-title="General",Radio America Estereo Guayaquil (360p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/radioamericaestereoguayaquil.ec
-#EXTINF:-1 tvg-id="RadioAntenaUnoCuenca.ec@SD" tvg-logo="https://i.imgur.com/PCN6iZJ.png" group-title="Undefined",Radio Antena Uno Cuenca (360p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/radioantenaunocuenca.ec
 #EXTINF:-1 tvg-id="BacanTeVeo.ec@SD" tvg-logo="https://i.imgur.com/m1LK6rY.png" group-title="Entertainment",Bacan Te Veo (360p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/bacanteveo.ec
-#EXTINF:-1 tvg-id="LatacungaTV.ec@SD" tvg-logo="https://i.imgur.com/YjgYYH3.png" group-title="Entertainment",LatacungaTV (360p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/latacungatv.ec
-#EXTINF:-1 tvg-id="WuanPlus.ec@SD" tvg-logo="https://i.imgur.com/pJNx1za.png" group-title="General",Wuan+
-https://echo-tv.mehmetbahar196842.workers.dev/world/wuanplus.ec
-#EXTINF:-1 tvg-id="ElSolNetworkTV.ec@SD" tvg-logo="https://i.imgur.com/TIH3zlP.png" group-title="Music",El Sol Network TV
-https://echo-tv.mehmetbahar196842.workers.dev/world/elsolnetworktv.ec
-#EXTINF:-1 tvg-id="RadioAlegria985FM.ec@SD" tvg-logo="https://i.imgur.com/N00aS3x.png" group-title="Music",Radio Alegria 98.5 FM
-https://echo-tv.mehmetbahar196842.workers.dev/world/radioalegria985fm.ec
-#EXTINF:-1 tvg-id="HechosEcuador.ec@SD" tvg-logo="https://i.imgur.com/koMQZNX.png" group-title="General",Hechos Ecuador (1080p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/hechosecuador.ec
-#EXTINF:-1 tvg-id="TVLegislativa.ec@SD" tvg-logo="https://i.imgur.com/3Y6Lp5l.png" group-title="Legislative",TV Legislativa (1080p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/tvlegislativa.ec
+#EXTINF:-1 tvg-id="CanalSur.ec@SD" tvg-logo="https://i.imgur.com/LMoIpU2.jpg" group-title="General",Canal Sur (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/canalsur.ec
 #EXTINF:-1 tvg-id="CiracuTV.ec@SD" tvg-logo="https://i.imgur.com/mkf2TJ6.png" group-title="Culture",Ciracu TV (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/ciracutv.ec
-#EXTINF:-1 tvg-id="EducaTV.ec@SD" tvg-logo="https://i.imgur.com/nDRVsIc.png" group-title="Education",Educa TV (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/educatv.ec
-#EXTINF:-1 tvg-id="LaPerlaRadioTV.ec@SD" tvg-logo="https://i.imgur.com/8wDMgmB.jpg" group-title="Music",La Perla Radio TV (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/laperlaradiotv.ec
-#EXTINF:-1 tvg-id="MarioPintoTV.ec@SD" tvg-logo="https://i.imgur.com/9rU6yWo.jpg" group-title="News",Mario Pinto TV (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/mariopintotv.ec
-#EXTINF:-1 tvg-id="MulticanalCatamayo.ec@SD" tvg-logo="https://i.imgur.com/IHKBGmu.png" group-title="General",Multicanal Catamayo (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/multicanalcatamayo.ec
-#EXTINF:-1 tvg-id="NukaTV.ec@SD" tvg-logo="https://i.imgur.com/4r2Ycju.png" group-title="General",Nuka TV (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/nukatv.ec
-#EXTINF:-1 tvg-id="PlusTV.ec@SD" tvg-logo="https://i.imgur.com/TZqOINg.png" group-title="General",Plus TV (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/plustv.ec
-#EXTINF:-1 tvg-id="RTV.ec@SD" tvg-logo="https://i.imgur.com/DzxGHRZ.png" group-title="General",RTV (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/rtv.ec
-#EXTINF:-1 tvg-id="Telesucesos.ec@SD" tvg-logo="https://i.imgur.com/D1BBTv8.png" http-referrer="https://ticsbalancer.ticsecuador.com.ec:4444/TeleSucesos/play.html?name=UIO-HD" group-title="General",Telesucesos (720p) [Not 24/7]
-#EXTVLCOPT:http-referrer=https://ticsbalancer.ticsecuador.com.ec:4444/TeleSucesos/play.html?name=UIO-HD
-https://echo-tv.mehmetbahar196842.workers.dev/world/telesucesos.ec
-#EXTINF:-1 tvg-id="UEBITVOnline.ec@SD" tvg-logo="https://i.imgur.com/Tf0BF2q.jpg" group-title="Education",UEBI TV Online (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/uebitvonline.ec
-#EXTINF:-1 tvg-id="UNIANDESTV.ec@SD" tvg-logo="https://i.imgur.com/1rluyB7.png" group-title="Education",UNIANDES TV (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/uniandestv.ec
-#EXTINF:-1 tvg-id="VosyTV.ec@SD" tvg-logo="https://i.imgur.com/294FDCB.png" group-title="Music",Vos y TV (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/vosytv.ec
+#EXTINF:-1 tvg-id="CuriquingueTV.ec@SD" tvg-logo="https://i.imgur.com/oukGx28.png" group-title="General",Curiquingue TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/curiquinguetv.ec
 #EXTINF:-1 tvg-id="DuranTV.ec@SD" tvg-logo="https://i.imgur.com/8k8DsBL.png" group-title="General",Duran TV (480p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/durantv.ec
-#EXTINF:-1 tvg-id="Telerama.ec@SD" tvg-logo="https://i.imgur.com/whIRrjo.png" group-title="General",Telerama (240p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/telerama.ec
+#EXTINF:-1 tvg-id="EcotelTV.ec@SD" tvg-logo="https://i.imgur.com/pVlZUSV.png" group-title="News",Ecotel TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/ecoteltv.ec
+#EXTINF:-1 tvg-id="EcuaStereoRadioTV.ec@SD" tvg-logo="https://i.imgur.com/tnFZY5O.png" group-title="Music",Ecua Stereo Radio TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/ecuastereoradiotv.ec
+#EXTINF:-1 tvg-id="EcuadorTV.ec@SD" tvg-logo="https://i.imgur.com/hj6EYwe.png" group-title="General",Ecuador TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/ecuadortv.ec
+#EXTINF:-1 tvg-id="Ecuavisa.ec@Quito" tvg-logo="https://i.imgur.com/Hl5wowk.png" group-title="General",Ecuavisa (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/ecuavisa.ec
+#EXTINF:-1 tvg-id="EducaTV.ec@SD" tvg-logo="https://i.imgur.com/nDRVsIc.png" group-title="Education",Educa TV (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/world/educatv.ec
+#EXTINF:-1 tvg-id="ElCanaldelFutbol.ec@SD" tvg-logo="https://i.imgur.com/Wj5ZaJw.png" group-title="Sports",El Canal del Futbol (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/elcanaldelfutbol.ec
+#EXTINF:-1 tvg-id="ElSolNetworkTV.ec@SD" tvg-logo="https://i.imgur.com/TIH3zlP.png" group-title="Music",El Sol Network TV
+https://echo-tv.mehmetbahar196842.workers.dev/world/elsolnetworktv.ec
+#EXTINF:-1 tvg-id="Gamavision.ec@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/94/Gamavisi%C3%B3n2018new.png" group-title="General",Gamavision (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/gamavision.ec
 #EXTINF:-1 tvg-id="GaviotaTV.ec@SD" tvg-logo="https://i.imgur.com/1vlZA6O.png" group-title="Entertainment",Gaviota TV [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/gaviotatv.ec
 #EXTINF:-1 tvg-id="GM7Digital.ec@HD" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3708-294x165-FFFFFF.jpg" group-title="General",GM7 Digital [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/gm7digital.ec
+#EXTINF:-1 tvg-id="HechosEcuador.ec@SD" tvg-logo="https://i.imgur.com/koMQZNX.png" group-title="General",Hechos Ecuador (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/world/hechosecuador.ec
+#EXTINF:-1 tvg-id="IeanJesusEcuador.ec@SD" tvg-logo="https://i.imgur.com/TyckDSV.png" group-title="Religious",IeanJesus Ecuador (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/ieanjesusecuador.ec
+#EXTINF:-1 tvg-id="InfinitaTV.ec@SD" tvg-logo="https://i.imgur.com/1nHxdkR.png" group-title="Music",Infinita TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/infinitatv.ec
+#EXTINF:-1 tvg-id="LaPerlaRadioTV.ec@SD" tvg-logo="https://i.imgur.com/8wDMgmB.jpg" group-title="Music",La Perla Radio TV (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/world/laperlaradiotv.ec
+#EXTINF:-1 tvg-id="LatacungaTV.ec@SD" tvg-logo="https://i.imgur.com/YjgYYH3.png" group-title="Entertainment",LatacungaTV (360p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/latacungatv.ec
+#EXTINF:-1 tvg-id="LoretoTV.ec@SD" tvg-logo="https://i.imgur.com/3qGSAT3.png" group-title="General",Loreto TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/loretotv.ec
+#EXTINF:-1 tvg-id="MajestadTelevision.ec@SD" tvg-logo="https://i.imgur.com/d1GWRnm.png" group-title="General",Majestad Television (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/majestadtelevision.ec
+#EXTINF:-1 tvg-id="MakroDigitalTelevision.ec@SD" tvg-logo="https://makrodigitaltelevision.com/logo.jpg" group-title="Entertainment",MakroDigital Television (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/makrodigitaltelevision.ec
+#EXTINF:-1 tvg-id="Manavision.ec@SD" tvg-logo="https://i.imgur.com/mZkW342.png" group-title="Culture",Manavision (480p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/manavision.ec
+#EXTINF:-1 tvg-id="MarcaTV.ec@SD" tvg-logo="https://i.imgur.com/ez1NxwJ.jpg" group-title="General",Marca TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/marcatv.ec
+#EXTINF:-1 tvg-id="MarioPintoTV.ec@SD" tvg-logo="https://i.imgur.com/9rU6yWo.jpg" group-title="News",Mario Pinto TV (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/world/mariopintotv.ec
+#EXTINF:-1 tvg-id="MaxivisionCanal8.ec@SD" tvg-logo="https://i.imgur.com/rlFAtnO.jpeg" group-title="General",Maxivision Canal 8 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/maxivisioncanal8.ec
+#EXTINF:-1 tvg-id="MelRadioTV.ec@SD" tvg-logo="https://i.imgur.com/uu8Clh2.png" group-title="Entertainment",Mel Radio TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/melradiotv.ec
+#EXTINF:-1 tvg-id="MetropoliMediosTV.ec@SD" tvg-logo="https://i.imgur.com/yID5T2S.jpg" group-title="Music",Metropoli Medios TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/metropolimediostv.ec
+#EXTINF:-1 tvg-id="MileniumTvi.ec@SD" tvg-logo="https://i.imgur.com/5aj9LXp.jpeg" group-title="General",Milenium Tvi (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/mileniumtvi.ec
+#EXTINF:-1 tvg-id="MulticanalCatamayo.ec@SD" tvg-logo="https://i.imgur.com/IHKBGmu.png" group-title="General",Multicanal Catamayo (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/world/multicanalcatamayo.ec
+#EXTINF:-1 tvg-id="Nortvision.ec@SD" tvg-logo="https://i.imgur.com/MLzcPgT.jpg" group-title="General",Nortvision (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/nortvision.ec
+#EXTINF:-1 tvg-id="NukaTV.ec@SD" tvg-logo="https://i.imgur.com/4r2Ycju.png" group-title="General",Nuka TV (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/world/nukatv.ec
+#EXTINF:-1 tvg-id="OromarTV.ec@SD" tvg-logo="https://oromartv.com/images/OTV400.png" group-title="General",Oromar TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/oromartv.ec
+#EXTINF:-1 tvg-id="OromarTVPlus.ec@SD" tvg-logo="https://oromartv.com/images/OTV400.png" group-title="General",Oromar TV+ (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/oromartvplus.ec
 #EXTINF:-1 tvg-id="PlanetaChannel.ec@SD" tvg-logo="https://i.imgur.com/XyBKaXI.png" group-title="General",Planeta Channel [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/planetachannel.ec
+#EXTINF:-1 tvg-id="PlusTV.ec@SD" tvg-logo="https://i.imgur.com/TZqOINg.png" group-title="General",Plus TV (Ecuador) (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/world/plustv.ec
+#EXTINF:-1 tvg-id="PuruwaTV.ec@SD" tvg-logo="https://i.imgur.com/CYldC2R.png" group-title="General",Puruwa TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/puruwatv.ec
+#EXTINF:-1 tvg-id="RadioAlegria985FM.ec@SD" tvg-logo="https://i.imgur.com/N00aS3x.png" group-title="Music",Radio Alegria 98.5 FM
+https://echo-tv.mehmetbahar196842.workers.dev/world/radioalegria985fm.ec
+#EXTINF:-1 tvg-id="RadioAmericaEstereoGuayaquil.ec@SD" tvg-logo="https://i.imgur.com/gUqKymM.png" group-title="General",Radio America Estereo Guayaquil (360p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/radioamericaestereoguayaquil.ec
+#EXTINF:-1 tvg-id="RadioAmericaEstereoIbarra.ec@SD" tvg-logo="https://i.imgur.com/gUqKymM.png" group-title="General",Radio America Estereo Ibarra (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/radioamericaestereoibarra.ec
+#EXTINF:-1 tvg-id="RadioAmericaEstereoQuito.ec@SD" tvg-logo="https://i.imgur.com/gUqKymM.png" group-title="General",Radio America Estereo Quito (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/radioamericaestereoquito.ec
+#EXTINF:-1 tvg-id="RadioAmericaEstereoTulcan.ec@SD" tvg-logo="https://i.imgur.com/gUqKymM.png" group-title="General",Radio America Estereo Tulcan (614p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/radioamericaestereotulcan.ec
+#EXTINF:-1 tvg-id="RadioAntenaUnoCuenca.ec@SD" tvg-logo="https://i.imgur.com/PCN6iZJ.png" group-title="Undefined",Radio Antena Uno Cuenca (360p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/radioantenaunocuenca.ec
+#EXTINF:-1 tvg-id="RadioBonita1067FMLaMana.ec@SD" tvg-logo="https://i.imgur.com/IvZtqyz.png" group-title="Music",Radio Bonita 106.7 FM La Mana (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/radiobonita1067fmlamana.ec
+#EXTINF:-1 tvg-id="RadioCuencaEstereo.ec@SD" tvg-logo="https://i.imgur.com/qZzSOeU.png" group-title="Music",Radio Cuenca Estereo (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/radiocuencaestereo.ec
+#EXTINF:-1 tvg-id="RadioFantastica989FMTulcan.ec@SD" tvg-logo="https://i.imgur.com/mpcIbrH.jpg" group-title="Music",Radio Fantastica 98.9 FM Tulcan (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/radiofantastica989fmtulcan.ec
+#EXTINF:-1 tvg-id="RadioFMMundoQuito.ec@SD" tvg-logo="https://i.imgur.com/1nNnYQO.png" group-title="Music",Radio FM Mundo Quito (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/radiofmmundoquito.ec
+#EXTINF:-1 tvg-id="RadioLaNueva977FMTulcan.ec@SD" tvg-logo="https://i.imgur.com/19FN4Lp.png" group-title="Entertainment",Radio La Nueva 97.7 FM Tulcan (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/radiolanueva977fmtulcan.ec
+#EXTINF:-1 tvg-id="RadioOnlineEC.ec@SD" tvg-logo="https://i.imgur.com/mZUtvkW.png" group-title="Music",Radio Online EC (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/radioonlineec.ec
+#EXTINF:-1 tvg-id="RadioPuntoRojo897FMGuayaquil.ec@SD" tvg-logo="https://i.imgur.com/x98pulH.png" group-title="Music",Radio Punto Rojo 89.7 FM Guayaquil (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/radiopuntorojo897fmguayaquil.ec
+#EXTINF:-1 tvg-id="RadioRocafuerteTV.ec@SD" tvg-logo="https://i.imgur.com/GPoIN7H.png" group-title="Music",Radio Rocafuerte TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/radiorocafuertetv.ec
+#EXTINF:-1 tvg-id="RedTVEVentanas.ec@SD" tvg-logo="https://i.imgur.com/Pzf2ZAW.png" group-title="General",Red TVE Ventanas (432p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/redtveventanas.ec
+#EXTINF:-1 tvg-id="REYTVCanal39.ec@HD" tvg-logo="https://i.imgur.com/Vsa29Jx.jpeg" group-title="General",REY TV Canal 39 (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/reytvcanal39.ec
+#EXTINF:-1 tvg-id="RTRTV.ec@SD" tvg-logo="https://i.imgur.com/dvP2yqB.png" group-title="General",RTRTV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/rtrtv.ec
+#EXTINF:-1 tvg-id="RTS.ec@SD" tvg-logo="https://i.imgur.com/PML8cJA.png" group-title="General",RTS (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/rts.ec
+#EXTINF:-1 tvg-id="RTU.ec@SD" tvg-logo="https://i.imgur.com/1OWvMP4.png" group-title="News",RTU (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/rtu.ec
+#EXTINF:-1 tvg-id="RTV.ec@SD" tvg-logo="https://i.imgur.com/DzxGHRZ.png" group-title="General",RTV (Ecuador) (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/world/rtv.ec
+#EXTINF:-1 tvg-id="SonoOndaTV.ec@SD" tvg-logo="https://i.imgur.com/HWHeqWY.png" group-title="Undefined",Sono Onda TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/sonoondatv.ec
+#EXTINF:-1 tvg-id="Sonovision.ec@SD" tvg-logo="https://i.imgur.com/W5eOKif.png" group-title="General",Sonovision (614p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/sonovision.ec
+#EXTINF:-1 tvg-id="StudioPlusTV.ec@HD" tvg-logo="https://carjocosa.space/studio/logo.png" group-title="General",Studio + TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/studioplustv.ec
+#EXTINF:-1 tvg-id="TCTelevision.ec@SD" tvg-logo="https://i.imgur.com/okK02EN.png" group-title="General",TC Television (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/tctelevision.ec
+#EXTINF:-1 tvg-id="Teleamazonas.ec@Quito" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Teleamazonas_Logo.png/960px-Teleamazonas_Logo.png" group-title="General",Teleamazonas (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/teleamazonas.ec
+#EXTINF:-1 tvg-id="Telemar.ec@SD" tvg-logo="https://i.imgur.com/0vX9oJF.png" group-title="General",Telemar (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/telemar.ec
+#EXTINF:-1 tvg-id="Telerama.ec@SD" tvg-logo="https://i.imgur.com/whIRrjo.png" group-title="General",Telerama (240p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/world/telerama.ec
+#EXTINF:-1 tvg-id="Telesucesos.ec@SD" tvg-logo="https://i.imgur.com/D1BBTv8.png" http-referrer="https://ticsbalancer.ticsecuador.com.ec:4444/TeleSucesos/play.html?name=UIO-HD" group-title="General",Telesucesos (720p) [Not 24/7]
+#EXTVLCOPT:http-referrer=https://ticsbalancer.ticsecuador.com.ec:4444/TeleSucesos/play.html?name=UIO-HD
+https://echo-tv.mehmetbahar196842.workers.dev/world/telesucesos.ec
+#EXTINF:-1 tvg-id="TVColorCanal36.ec@SD" tvg-logo="https://i.imgur.com/QJW6khK.jpg" group-title="General",TV Color Canal 36 (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/tvcolorcanal36.ec
+#EXTINF:-1 tvg-id="TVLegislativa.ec@SD" tvg-logo="https://i.imgur.com/3Y6Lp5l.png" group-title="Legislative",TV Legislativa (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/world/tvlegislativa.ec
+#EXTINF:-1 tvg-id="TVUniversalEcuador.ec@SD" tvg-logo="https://i.imgur.com/TIsk5zN.png" group-title="Religious",TV Universal Ecuador (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/tvuniversalecuador.ec
+#EXTINF:-1 tvg-id="TVC.ec@SD" tvg-logo="https://i.imgur.com/zhdIwlm.png" group-title="General",TVC (Ecuador) (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/tvc.ec
+#EXTINF:-1 tvg-id="TvOro.ec@SD" tvg-logo="https://i.imgur.com/9d02qUU.jpeg" group-title="General",TvOro (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/tvoro.ec
+#EXTINF:-1 tvg-id="UCSGTV.ec@SD" tvg-logo="https://i.imgur.com/ligysaM.jpg" group-title="Education",UCSG TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/ucsgtv.ec
+#EXTINF:-1 tvg-id="UEBITVOnline.ec@SD" tvg-logo="https://i.imgur.com/Tf0BF2q.jpg" group-title="Education",UEBI TV Online (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/world/uebitvonline.ec
+#EXTINF:-1 tvg-id="UNIANDESTV.ec@SD" tvg-logo="https://i.imgur.com/1rluyB7.png" group-title="Education",UNIANDES TV (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/world/uniandestv.ec
+#EXTINF:-1 tvg-id="UnsionTV.ec@SD" tvg-logo="https://i.imgur.com/HQGBqGU.png" group-title="Undefined",Unsion TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/unsiontv.ec
+#EXTINF:-1 tvg-id="VosyTV.ec@SD" tvg-logo="https://i.imgur.com/294FDCB.png" group-title="Music",Vos y TV (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/world/vosytv.ec
+#EXTINF:-1 tvg-id="WuanPlus.ec@SD" tvg-logo="https://i.imgur.com/pJNx1za.png" group-title="General",Wuan+
+https://echo-tv.mehmetbahar196842.workers.dev/world/wuanplus.ec

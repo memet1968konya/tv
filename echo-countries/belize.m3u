@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="GuadalupeMedia.bz@SD" tvg-logo="https://i.imgur.com/EfaOwRE.png" group-title="Religious",Guadalupe Media (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/guadalupemedia.bz
 #EXTINF:-1 tvg-id="FlexStudioRadioTV.bz@SD" tvg-logo="https://i.imgur.com/tZjqtxd.png" group-title="Music",Flex Studio Radio TV [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/flexstudioradiotv.bz
+#EXTINF:-1 tvg-id="GuadalupeMedia.bz@SD" tvg-logo="https://i.imgur.com/EfaOwRE.png" group-title="Religious",Guadalupe Media (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/guadalupemedia.bz

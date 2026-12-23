@@ -1,6 +1,6 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="UniTV.mm@SD" tvg-logo="https://admin.unitvmm.com/storage/images/channels/01KZND8DJVF4FBDKRQRXVN3KXP.png" group-title="General",Uni TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/unitv.mm
+#EXTINF:-1 tvg-id="DVBTV.mm@SD" tvg-logo="https://i.imgur.com/VdezHOv.png" group-title="News",DVB TV (720p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/world/dvbtv.mm
 #EXTINF:-1 tvg-id="FortuneTV.mm@SD" tvg-logo="https://i.imgur.com/MM5evnD.png" group-title="Entertainment",Fortune TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/fortunetv.mm
 #EXTINF:-1 tvg-id="HluttawSD.mm@SD" tvg-logo="https://i.imgur.com/Gffq8ks.png" group-title="Legislative",Hluttaw S & D
@@ -15,17 +15,17 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/mrtvfarmer.mm
 https://echo-tv.mehmetbahar196842.workers.dev/world/mrtvnews.mm
 #EXTINF:-1 tvg-id="MRTVNRC.mm@SD" tvg-logo="https://i.imgur.com/5aLFslk.jpg" group-title="Culture",MRTV NRC
 https://echo-tv.mehmetbahar196842.workers.dev/world/mrtvnrc.mm
-#EXTINF:-1 tvg-id="MyanmarInternationalTV.mm@SD" tvg-logo="https://i.imgur.com/ClmWqE5.png" group-title="General",Myanmar International TV
-https://echo-tv.mehmetbahar196842.workers.dev/world/myanmarinternationaltv.mm
-#EXTINF:-1 tvg-id="MWD.mm@SD" tvg-logo="https://i.imgur.com/zyTQG9F.png" group-title="General",MWD (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/mwd.mm
-#EXTINF:-1 tvg-id="MWDVariety.mm@SD" tvg-logo="https://i.imgur.com/wb3Ku8X.png" group-title="Entertainment",MWD Variety (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/mwdvariety.mm
 #EXTINF:-1 tvg-id="MRTVSports.mm@SD" tvg-logo="https://i.imgur.com/cFTR4kC.png" group-title="Sports",MRTV Sports [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/mrtvsports.mm
-#EXTINF:-1 tvg-id="MWDMovies.mm@SD" tvg-logo="https://i.imgur.com/5KRsqeF.png" group-title="Movies",MWD Movies [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/mwdmovies.mm
-#EXTINF:-1 tvg-id="DVBTV.mm@SD" tvg-logo="https://i.imgur.com/VdezHOv.png" group-title="News",DVB TV (720p) [Geo-blocked]
-https://echo-tv.mehmetbahar196842.workers.dev/world/dvbtv.mm
+#EXTINF:-1 tvg-id="MWD.mm@SD" tvg-logo="https://i.imgur.com/zyTQG9F.png" group-title="General",MWD (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/world/mwd.mm
 #EXTINF:-1 tvg-id="MWDDocumentary.mm@SD" tvg-logo="https://i.imgur.com/4XV7cjU.png" group-title="Documentary",MWD Documentary [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/world/mwddocumentary.mm
+#EXTINF:-1 tvg-id="MWDMovies.mm@SD" tvg-logo="https://i.imgur.com/5KRsqeF.png" group-title="Movies",MWD Movies [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/world/mwdmovies.mm
+#EXTINF:-1 tvg-id="MWDVariety.mm@SD" tvg-logo="https://i.imgur.com/wb3Ku8X.png" group-title="Entertainment",MWD Variety (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/world/mwdvariety.mm
+#EXTINF:-1 tvg-id="MyanmarInternationalTV.mm@SD" tvg-logo="https://i.imgur.com/ClmWqE5.png" group-title="General",Myanmar International TV
+https://echo-tv.mehmetbahar196842.workers.dev/world/myanmarinternationaltv.mm
+#EXTINF:-1 tvg-id="UniTV.mm@SD" tvg-logo="https://admin.unitvmm.com/storage/images/channels/01KZND8DJVF4FBDKRQRXVN3KXP.png" group-title="General",Uni TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/unitv.mm

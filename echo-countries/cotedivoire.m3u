@@ -1,37 +1,37 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="RefletTV.ci@SD" tvg-logo="https://i.imgur.com/EauXR22.png" group-title="General",Reflet TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/reflettv.ci
-#EXTINF:-1 tvg-id="RTI1.ci@SD" tvg-logo="https://i.imgur.com/TybQZQS.png" group-title="General",RTI 1 (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/rti1.ci
-#EXTINF:-1 tvg-id="TVAlBayane.ci@SD" tvg-logo="https://i.imgur.com/Xs9oEG8.png" group-title="Religious",TV Al Bayane (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/tvalbayane.ci
 #EXTINF:-1 tvg-id="7Info.ci@SD" tvg-logo="https://i.imgur.com/jcl1nNR.png" group-title="News",7 Info (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/7info.ci
-#EXTINF:-1 tvg-id="BenieTV.ci@SD" tvg-logo="https://i.imgur.com/7FXi05e.jpeg" group-title="Religious",Benie TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/benietv.ci
-#EXTINF:-1 tvg-id="GuideLoveTV.ci@SD" tvg-logo="https://i.ibb.co/9gS2Y4G/guidelove-logo.png" group-title="Lifestyle",Guide Love TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/guidelovetv.ci
-#EXTINF:-1 tvg-id="IvoireChannel.ci@SD" tvg-logo="https://i.imgur.com/gKbNqQv.png" group-title="Music",Ivoire Channel (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/ivoirechannel.ci
-#EXTINF:-1 tvg-id="MiracleTVPlus.ci@SD" tvg-logo="https://i.imgur.com/AQ60OYO.png" group-title="Religious",Miracle TV+ (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/miracletvplus.ci
-#EXTINF:-1 tvg-id="RTVC.ci@SD" tvg-logo="https://i.imgur.com/oXuSkHz.png" group-title="Religious",RTVC (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/rtvc.ci
-#EXTINF:-1 tvg-id="SerieMax.ci@SD" tvg-logo="https://i.imgur.com/GaRQXHT.png" group-title="Series",Serie Max (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/seriemax.ci
 #EXTINF:-1 tvg-id="A12TV.ci@SD" tvg-logo="https://i.imgur.com/JgnjgvF.png" group-title="General",A12 TV
 https://echo-tv.mehmetbahar196842.workers.dev/world/a12tv.ci
 #EXTINF:-1 tvg-id="AfroMagicChannel.ci@SD" tvg-logo="https://i.imgur.com/yQzXErU.png" group-title="Culture",Afro Magic Channel
 https://echo-tv.mehmetbahar196842.workers.dev/world/afromagicchannel.ci
 #EXTINF:-1 tvg-id="AfrocultureTV.ci@SD" tvg-logo="https://i.imgur.com/bjaZ3kO.png" group-title="Culture",Afroculture TV
 https://echo-tv.mehmetbahar196842.workers.dev/world/afroculturetv.ci
+#EXTINF:-1 tvg-id="BenieTV.ci@SD" tvg-logo="https://i.imgur.com/7FXi05e.jpeg" group-title="Religious",Benie TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/benietv.ci
 #EXTINF:-1 tvg-id="ChampionTV.ci@SD" tvg-logo="https://i.imgur.com/WjHSrHN.png" group-title="Business",Champion TV
 https://echo-tv.mehmetbahar196842.workers.dev/world/championtv.ci
-#EXTINF:-1 tvg-id="EcclesiaTV.ci@SD" tvg-logo="https://i.imgur.com/mgabVFd.png" group-title="Religious",Ecclesia TV
+#EXTINF:-1 tvg-id="EcclesiaTV.ci@SD" tvg-logo="https://i.imgur.com/mgabVFd.png" group-title="Religious",Ecclesia TV (Ivory Coast)
 https://echo-tv.mehmetbahar196842.workers.dev/world/ecclesiatv.ci
-#EXTINF:-1 tvg-id="NTV.ci@SD" tvg-logo="https://i.imgur.com/qqLXdHz.png" group-title="General",NTV (1080p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/ntv.ci
+#EXTINF:-1 tvg-id="GuideLoveTV.ci@SD" tvg-logo="https://i.ibb.co/9gS2Y4G/guidelove-logo.png" group-title="Lifestyle",Guide Love TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/guidelovetv.ci
+#EXTINF:-1 tvg-id="IvoireChannel.ci@SD" tvg-logo="https://i.imgur.com/gKbNqQv.png" group-title="Music",Ivoire Channel (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/ivoirechannel.ci
 #EXTINF:-1 tvg-id="LMTVFrench.ci@SD" tvg-logo="https://i.imgur.com/FVnq2cQ.png" group-title="Religious",LM TV French (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/lmtvfrench.ci
+#EXTINF:-1 tvg-id="MiracleTVPlus.ci@SD" tvg-logo="https://i.imgur.com/AQ60OYO.png" group-title="Religious",Miracle TV+ (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/miracletvplus.ci
 #EXTINF:-1 tvg-id="NovelaChannel.ci@SD" tvg-logo="https://i.ibb.co/V3pfjfB/novela-channel-telepack.jpg" group-title="Series",Novela Channel (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/novelachannel.ci
+#EXTINF:-1 tvg-id="NTV.ci@SD" tvg-logo="https://i.imgur.com/qqLXdHz.png" group-title="General",NTV (Ivory Coast) (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/world/ntv.ci
+#EXTINF:-1 tvg-id="RefletTV.ci@SD" tvg-logo="https://i.imgur.com/EauXR22.png" group-title="General",Reflet TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/reflettv.ci
+#EXTINF:-1 tvg-id="RTI1.ci@SD" tvg-logo="https://i.imgur.com/TybQZQS.png" group-title="General",RTI 1 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/rti1.ci
+#EXTINF:-1 tvg-id="RTVC.ci@SD" tvg-logo="https://i.imgur.com/oXuSkHz.png" group-title="Religious",RTVC (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/rtvc.ci
+#EXTINF:-1 tvg-id="SerieMax.ci@SD" tvg-logo="https://i.imgur.com/GaRQXHT.png" group-title="Series",Serie Max (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/seriemax.ci
+#EXTINF:-1 tvg-id="TVAlBayane.ci@SD" tvg-logo="https://i.imgur.com/Xs9oEG8.png" group-title="Religious",TV Al Bayane (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/tvalbayane.ci

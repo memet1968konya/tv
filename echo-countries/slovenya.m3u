@@ -1,17 +1,17 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="ExodusTV.si@SD" tvg-logo="https://i.imgur.com/WKr5ncQ.png" group-title="Religious",Exodus TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/exodustv.si
 #EXTINF:-1 tvg-id="ArenaSport1Premium.si@SD" tvg-logo="https://i.imgur.com/csv6YsL.png" group-title="Sports",Arena Sport 1 Premium
 https://echo-tv.mehmetbahar196842.workers.dev/world/arenasport1premium.si
+#EXTINF:-1 tvg-id="ExodusTV.si@SD" tvg-logo="https://i.imgur.com/WKr5ncQ.png" group-title="Religious",Exodus TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/exodustv.si
 #EXTINF:-1 tvg-id="FolxSlovenija.si@SD" tvg-logo="https://i.imgur.com/RK1IASU.png" group-title="Music",Folx Slovenija
 https://echo-tv.mehmetbahar196842.workers.dev/world/folxslovenija.si
-#EXTINF:-1 tvg-id="TVVeseljakGolicaHD.si@SD" tvg-logo="https://i.imgur.com/49VrbSW.png" group-title="Undefined",TV Veseljak Golica HD
-https://echo-tv.mehmetbahar196842.workers.dev/world/tvveseljakgolicahd.si
+#EXTINF:-1 tvg-id="TelevizijaUrslja.si@SD" tvg-logo="https://i.imgur.com/PZwdXlN.png" group-title="General",Televizija Urslja (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/world/televizijaurslja.si
+#EXTINF:-1 tvg-id="TrzicTV.si@SD" tvg-logo="https://i.imgur.com/VZiaoqz.png" group-title="Undefined",Trzic TV (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/world/trzictv.si
 #EXTINF:-1 tvg-id="TVSLO1.si@HD" tvg-logo="https://i.imgur.com/E3YmlxF.png" group-title="Undefined",TV SLO 1 HD
 https://echo-tv.mehmetbahar196842.workers.dev/world/tvslo1.si
 #EXTINF:-1 tvg-id="TVSLO2.si@HD" tvg-logo="https://i.imgur.com/OPlzjjv.png" group-title="Undefined",TV SLO 2 HD
 https://echo-tv.mehmetbahar196842.workers.dev/world/tvslo2.si
-#EXTINF:-1 tvg-id="TrzicTV.si@SD" tvg-logo="https://i.imgur.com/VZiaoqz.png" group-title="Undefined",Trzic TV (1080p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/trzictv.si
-#EXTINF:-1 tvg-id="TelevizijaUrslja.si@SD" tvg-logo="https://i.imgur.com/PZwdXlN.png" group-title="General",Televizija Urslja (1080p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/televizijaurslja.si
+#EXTINF:-1 tvg-id="TVVeseljakGolicaHD.si@SD" tvg-logo="https://i.imgur.com/49VrbSW.png" group-title="Undefined",TV Veseljak Golica HD
+https://echo-tv.mehmetbahar196842.workers.dev/world/tvveseljakgolicahd.si

@@ -1,11 +1,11 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="BahrainInternational.bh@SD" tvg-logo="https://i.imgur.com/t6Lmntr.png" group-title="General",Bahrain International (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/bahraininternational.bh
-#EXTINF:-1 tvg-id="BahrainTV.bh@SD" tvg-logo="https://i.imgur.com/LTD0jIm.png" group-title="General",Bahrain TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/bahraintv.bh
 #EXTINF:-1 tvg-id="BahrainQuran.bh@SD" tvg-logo="https://i.imgur.com/er5hOK4.png" group-title="Religious",Bahrain Quran (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/bahrainquran.bh
 #EXTINF:-1 tvg-id="BahrainSports1.bh@SD" tvg-logo="https://i.imgur.com/fBpLsbC.png" group-title="Sports",Bahrain Sports 1 (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/bahrainsports1.bh
 #EXTINF:-1 tvg-id="BahrainSports2.bh@SD" tvg-logo="https://i.imgur.com/ZkuZmIo.png" group-title="Sports",Bahrain Sports 2 (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/bahrainsports2.bh
+#EXTINF:-1 tvg-id="BahrainTV.bh@SD" tvg-logo="https://i.imgur.com/LTD0jIm.png" group-title="General",Bahrain TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/bahraintv.bh

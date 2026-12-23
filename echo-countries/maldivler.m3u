@@ -1,13 +1,13 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="MMTV.mv@SD" tvg-logo="https://i.imgur.com/21tpl5b.png" group-title="General",MMTV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/mmtv.mv
+#EXTINF:-1 tvg-id="Channel13.mv@SD" tvg-logo="https://i.imgur.com/lR5jUSU.jpeg" group-title="General",Channel 13 (Maldives)
+https://echo-tv.mehmetbahar196842.workers.dev/world/channel13.mv
 #EXTINF:-1 tvg-id="MaldivesTV.mv@SD" tvg-logo="https://i.imgur.com/Zl2FmFC.png" group-title="Travel",Maldives TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/maldivestv.mv
-#EXTINF:-1 tvg-id="Channel13.mv@SD" tvg-logo="https://i.imgur.com/lR5jUSU.jpeg" group-title="General",Channel 13
-https://echo-tv.mehmetbahar196842.workers.dev/world/channel13.mv
+#EXTINF:-1 tvg-id="MMTV.mv@SD" tvg-logo="https://i.imgur.com/21tpl5b.png" group-title="General",MMTV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/mmtv.mv
 #EXTINF:-1 tvg-id="Munnaaru.mv@SD" tvg-logo="https://i.imgur.com/Adhr5xq.png" group-title="Religious",Munnaaru
 https://echo-tv.mehmetbahar196842.workers.dev/world/munnaaru.mv
-#EXTINF:-1 tvg-id="NTV.mv@SD" tvg-logo="https://i.imgur.com/jnXpcwV.png" group-title="General",NTV
+#EXTINF:-1 tvg-id="NTV.mv@SD" tvg-logo="https://i.imgur.com/jnXpcwV.png" group-title="General",NTV (Maldives)
 https://echo-tv.mehmetbahar196842.workers.dev/world/ntv.mv
 #EXTINF:-1 tvg-id="PSMNews.mv@SD" tvg-logo="https://i.imgur.com/mGuBbPv.png" group-title="News",PSM News
 https://echo-tv.mehmetbahar196842.workers.dev/world/psmnews.mv
@@ -15,7 +15,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/psmnews.mv
 https://echo-tv.mehmetbahar196842.workers.dev/world/raajjetv.mv
 #EXTINF:-1 tvg-id="TVMaldives.mv@SD" tvg-logo="https://i.imgur.com/1c7rFKC.png" group-title="General",TV Maldives
 https://echo-tv.mehmetbahar196842.workers.dev/world/tvmaldives.mv
-#EXTINF:-1 tvg-id="VTV.mv@SD" tvg-logo="https://i.imgur.com/6bY9Umo.png" group-title="News",VTV
+#EXTINF:-1 tvg-id="VTV.mv@SD" tvg-logo="https://i.imgur.com/6bY9Umo.png" group-title="News",VTV (Maldives)
 https://echo-tv.mehmetbahar196842.workers.dev/world/vtv.mv
 #EXTINF:-1 tvg-id="YES.mv@SD" tvg-logo="https://i.imgur.com/HARIGQl.png" group-title="Culture;Entertainment;Sports",YES
 https://echo-tv.mehmetbahar196842.workers.dev/world/yes.mv

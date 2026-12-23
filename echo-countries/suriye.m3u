@@ -9,7 +9,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/alikhbariasyria.sy
 https://echo-tv.mehmetbahar196842.workers.dev/world/althania.sy
 #EXTINF:-1 tvg-id="HalabTodayTV.sy@SD" tvg-logo="https://pbs.twimg.com/profile_images/1779495135841075200/aPINrLwe_400x400.png" group-title="News",Halab Today TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/halabtodaytv.sy
-#EXTINF:-1 tvg-id="Prime.sy@HD" tvg-logo="https://prime1tv.com/wp-content/uploads/2025/12/7-1.png" group-title="General;Sports",Prime (1080p)
+#EXTINF:-1 tvg-id="Prime.sy@HD" tvg-logo="https://prime1tv.com/wp-content/uploads/2025/12/7-1.png" group-title="General;Sports",Prime (Syria) (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/prime.sy
 #EXTINF:-1 tvg-id="RojavaTV.sy@SD" tvg-logo="https://i.imgur.com/42noysO.png" group-title="General",Rojava TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/rojavatv.sy
@@ -17,7 +17,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/rojavatv.sy
 https://echo-tv.mehmetbahar196842.workers.dev/world/ronahitv.sy
 #EXTINF:-1 tvg-id="SyriaTV.sy@SD" tvg-logo="https://i.imgur.com/FjuVuXF.jpeg" group-title="News",Syria TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/syriatv.sy
-#EXTINF:-1 tvg-id="WelatTV.sy@HD" tvg-logo="https://avatars.githubusercontent.com/u/213803648?s=400&u=e27c09d39f813b9698de9c6559cbf7f196bf6fce&v=4" group-title="News",Welat TV (1080i)
-https://echo-tv.mehmetbahar196842.workers.dev/world/welattv.sy
 #EXTINF:-1 tvg-id="SyrianNewsChannel.sy@SD" tvg-logo="https://i.imgur.com/G17eCq6.png" group-title="News",Syrian News Channel (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/syriannewschannel.sy
+#EXTINF:-1 tvg-id="WelatTV.sy@HD" tvg-logo="https://avatars.githubusercontent.com/u/213803648?s=400&u=e27c09d39f813b9698de9c6559cbf7f196bf6fce&v=4" group-title="News",Welat TV (1080i)
+https://echo-tv.mehmetbahar196842.workers.dev/world/welattv.sy
