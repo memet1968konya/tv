@@ -101,8 +101,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/nbs.kr
 https://echo-tv.mehmetbahar196842.workers.dev/world/nhtv.kr
 #EXTINF:-1 tvg-id="NSHomeShopping.kr@SD" tvg-logo="https://i.imgur.com/Q9xsDQo.png" group-title="Shop",NS Home Shopping (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/nshomeshopping.kr
-#EXTINF:-1 tvg-id="NSShopPlus.kr@SD" tvg-logo="https://i.imgur.com/7KmXNci.png" group-title="Shop",NS Shop+ (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/nsshopplus.kr
 #EXTINF:-1 tvg-id="OUN.kr@SD" tvg-logo="https://i.imgur.com/7s6JtcU.png" group-title="Education",OUN (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/oun.kr
 #EXTINF:-1 tvg-id="RTV.kr@SD" tvg-logo="https://i.imgur.com/Vhp7yR7.png" group-title="Undefined",RTV (South Korea) (720p)

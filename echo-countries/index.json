@@ -1,5 +1,5 @@
 {
-  "total": 9765,
+  "total": 9747,
   "items": [
     {
       "cc": "us",
@@ -125,7 +125,7 @@
       "cc": "bj",
       "name": "Benin",
       "slug": "benin",
-      "count": 11
+      "count": 10
     },
     {
       "cc": "ae",
@@ -137,7 +137,7 @@
       "cc": "uk",
       "name": "Birleşik Krallık",
       "slug": "birlesikkrallik",
-      "count": 201
+      "count": 197
     },
     {
       "cc": "bo",
@@ -155,7 +155,7 @@
       "cc": "br",
       "name": "Brezilya",
       "slug": "brezilya",
-      "count": 219
+      "count": 218
     },
     {
       "cc": "vg",
@@ -203,7 +203,7 @@
       "cc": "ci",
       "name": "Côte d’Ivoire",
       "slug": "cotedivoire",
-      "count": 18
+      "count": 16
     },
     {
       "cc": "cw",
@@ -251,13 +251,13 @@
       "cc": "do",
       "name": "Dominik Cumhuriyeti",
       "slug": "dominikcumhuriyeti",
-      "count": 230
+      "count": 229
     },
     {
       "cc": "ec",
       "name": "Ekvador",
       "slug": "ekvador",
-      "count": 78
+      "count": 76
     },
     {
       "cc": "gq",
@@ -269,7 +269,7 @@
       "cc": "sv",
       "name": "El Salvador",
       "slug": "elsalvador",
-      "count": 33
+      "count": 31
     },
     {
       "cc": "id",
@@ -365,7 +365,7 @@
       "cc": "gt",
       "name": "Guatemala",
       "slug": "guatemala",
-      "count": 66
+      "count": 64
     },
     {
       "cc": "gy",
@@ -383,7 +383,7 @@
       "cc": "kr",
       "name": "Güney Kore",
       "slug": "guneykore",
-      "count": 63
+      "count": 62
     },
     {
       "cc": "ss",
@@ -413,7 +413,7 @@
       "cc": "in",
       "name": "Hindistan",
       "slug": "hindistan",
-      "count": 763
+      "count": 766
     },
     {
       "cc": "nl",
@@ -425,7 +425,7 @@
       "cc": "hn",
       "name": "Honduras",
       "slug": "honduras",
-      "count": 75
+      "count": 76
     },
     {
       "cc": "iq",
@@ -449,7 +449,7 @@
       "cc": "es",
       "name": "İspanya",
       "slug": "ispanya",
-      "count": 261
+      "count": 263
     },
     {
       "cc": "il",
@@ -509,7 +509,7 @@
       "cc": "ca",
       "name": "Kanada",
       "slug": "kanada",
-      "count": 118
+      "count": 117
     },
     {
       "cc": "me",
@@ -539,7 +539,7 @@
       "cc": "ke",
       "name": "Kenya",
       "slug": "kenya",
-      "count": 39
+      "count": 36
     },
     {
       "cc": "cy",
@@ -575,7 +575,7 @@
       "cc": "xk",
       "name": "Kosova",
       "slug": "kosova",
-      "count": 12
+      "count": 13
     },
     {
       "cc": "cr",
@@ -725,13 +725,13 @@
       "cc": "mz",
       "name": "Mozambik",
       "slug": "mozambik",
-      "count": 5
+      "count": 6
     },
     {
       "cc": "mm",
       "name": "Myanmar (Burma)",
       "slug": "myanmarburma",
-      "count": 15
+      "count": 13
     },
     {
       "cc": "na",
@@ -797,7 +797,7 @@
       "cc": "py",
       "name": "Paraguay",
       "slug": "paraguay",
-      "count": 50
+      "count": 51
     },
     {
       "cc": "pe",
@@ -995,7 +995,7 @@
       "cc": "tr",
       "name": "Türkiye",
       "slug": "turkiye",
-      "count": 170
+      "count": 168
     },
     {
       "cc": "tm",
@@ -1043,7 +1043,7 @@
       "cc": "ve",
       "name": "Venezuela",
       "slug": "venezuela",
-      "count": 74
+      "count": 71
     },
     {
       "cc": "vn",

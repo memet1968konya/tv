@@ -9,6 +9,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/rtk2.xk
 https://echo-tv.mehmetbahar196842.workers.dev/world/rtk3.xk
 #EXTINF:-1 tvg-id="RTV21.xk@SD" tvg-logo="https://i.imgur.com/AqQltGh.png" group-title="Undefined",RTV21
 https://echo-tv.mehmetbahar196842.workers.dev/world/rtv21.xk
+#EXTINF:-1 tvg-id="T7.xk@SD" tvg-logo="https://i.imgur.com/b7FvSJj.png" group-title="Undefined",T7 (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/t7.xk
 #EXTINF:-1 tvg-id="TVArberia3Femije.xk@SD" tvg-logo="https://i.imgur.com/zLRzyVS.png" group-title="Kids",TV Arberia 3 Femije (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/tvarberia3femije.xk
 #EXTINF:-1 tvg-id="TVArberia4Muzike.xk@SD" tvg-logo="https://i.imgur.com/zLRzyVS.png" group-title="Music",TV Arberia 4 Muzike (720p)

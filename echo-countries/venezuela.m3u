@@ -68,18 +68,12 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/mastalk.ve
 https://echo-tv.mehmetbahar196842.workers.dev/world/maxanime.ve
 #EXTINF:-1 tvg-id="MeridianoTV.ve@SD" tvg-logo="https://i.imgur.com/I6gsUqD.png" group-title="Sports",Meridiano TV (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/meridianotv.ve
-#EXTINF:-1 tvg-id="MonagasVision.ve@SD" tvg-logo="https://i.imgur.com/yfgTa2d.png" group-title="General",Monagas Vision (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/monagasvision.ve
-#EXTINF:-1 tvg-id="NortenaTv.ve@HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjxdsPdnBB5hs1XZHDHtf0p8T861Vl1UlHE1ljD_IEtI9KlFtEAYsesMHh8RLuW6nIFLY&usqp=CAU" group-title="Entertainment",Nortena Tv (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/nortenatv.ve
 #EXTINF:-1 tvg-id="OptiradioFM.ve@SD" tvg-logo="https://optiradiofm.oplustv.com/optiradio%20fm%20logo%20mas%20grande%20.png" group-title="Music",Optiradio FM SD (480i) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/optiradiofm.ve
 #EXTINF:-1 tvg-id="PlousTV.ve@SD" tvg-logo="https://i.imgur.com/OSet4en.png" group-title="Lifestyle",Plous TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/ploustv.ve
 #EXTINF:-1 tvg-id="PortuguesaTelevision.ve@SD" tvg-logo="https://i.imgur.com/jHUSfGz.png" group-title="General",Portuguesa Television (480p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/portuguesatelevision.ve
-#EXTINF:-1 tvg-id="ProclamacionTV.ve@SD" tvg-logo="https://i.imgur.com/8dt7awY.jpeg" group-title="Religious",Proclamacion TV [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/proclamaciontv.ve
 #EXTINF:-1 tvg-id="PromarTV.ve@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9f/Promar_Television.png" group-title="General",PromarTV (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/promartv.ve
 #EXTINF:-1 tvg-id="ReformaTV.ve@SD" tvg-logo="https://i.imgur.com/iZMDddR.png" group-title="Religious",Reforma TV (1080p)

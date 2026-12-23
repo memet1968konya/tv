@@ -25,8 +25,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/gbstv.ke
 https://echo-tv.mehmetbahar196842.workers.dev/world/gtntv.ke
 #EXTINF:-1 tvg-id="HeavenBoundTV.ke@SD" tvg-logo="https://i.imgur.com/pwnesmW.jpg" group-title="Religious",Heaven Bound TV (480p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/heavenboundtv.ke
-#EXTINF:-1 tvg-id="HisGraceTV.ke@SD" tvg-logo="https://i.imgur.com/uIlU5im.jpg" group-title="Religious",His Grace TV (480p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/hisgracetv.ke
 #EXTINF:-1 tvg-id="HLCTV.ke@SD" tvg-logo="https://i.imgur.com/TPZoSXM.jpg" group-title="General",HLC TV (480p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/hlctv.ke
 #EXTINF:-1 tvg-id="ICTV.ke@SD" tvg-logo="https://i.imgur.com/0kMhqK3.png" group-title="Religious",ICTV (480p) [Not 24/7]
@@ -55,8 +53,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/moftv.ke
 https://echo-tv.mehmetbahar196842.workers.dev/world/morningcloudtv.ke
 #EXTINF:-1 tvg-id="MuugiTV.ke@SD" tvg-logo="https://i.imgur.com/7XCR2Wi.jpg" group-title="Religious",Muugi TV (480p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/muugitv.ke
-#EXTINF:-1 tvg-id="MwangazaTV.ke@SD" tvg-logo="https://i.imgur.com/GjXfuSh.png" group-title="Religious",Mwangaza TV (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/mwangazatv.ke
 #EXTINF:-1 tvg-id="NdurumeniTV.ke@SD" tvg-logo="https://i.imgur.com/OvmySNw.jpg" group-title="Religious",Ndurumeni TV (480p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/ndurumenitv.ke
 #EXTINF:-1 tvg-id="NiceTVKenya.ke@SD" tvg-logo="https://i.imgur.com/UawxLTW.jpg" group-title="General",Nice TV Kenya (720p) [Not 24/7]
@@ -69,8 +65,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/pillartv.ke
 https://echo-tv.mehmetbahar196842.workers.dev/world/ppptv.ke
 #EXTINF:-1 tvg-id="RaiaTV.ke@SD" tvg-logo="https://i.imgur.com/IyFULjw.png" group-title="Undefined",Raia TV (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/raiatv.ke
-#EXTINF:-1 tvg-id="SayareTV.ke@SD" tvg-logo="https://i.imgur.com/M2Fnxj7.png" group-title="Religious",Sayare TV (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/sayaretv.ke
 #EXTINF:-1 tvg-id="UrejeshoTVAfrica.ke@SD" tvg-logo="https://i.imgur.com/u7xDXEt.jpg" group-title="Religious",Urejesho TV Africa (360p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/urejeshotvafrica.ke
 #EXTINF:-1 tvg-id="UTV.ke@SD" tvg-logo="https://i.imgur.com/yN4e2up.png" group-title="General",UTV (Kenya) (240p) [Not 24/7]

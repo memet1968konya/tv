@@ -102,8 +102,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/tr/ertv
 https://echo-tv.mehmetbahar196842.workers.dev/tr/estv
 #EXTINF:-1 tvg-id="ETVKayseri.tr@SD" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_msPtG6zfPKIJIIdvG4dehXLoVoXcHM2-2HL9YxsNYzGQ=s512-c-k-c0x00ffffff-no-rj" group-title="General",ETV Kayseri (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/tr/etvkayseri
-#EXTINF:-1 tvg-id="ETVManisa.tr@SD" tvg-logo="https://i.ibb.co/QKXtdkz/sOd3INg.png" group-title="Undefined",ETV Manisa (1080p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/tr/etvmanisa
 #EXTINF:-1 tvg-id="EuroD.tr@SD" tvg-logo="https://i.imgur.com/x9kHsXo.png" group-title="General",Euro D (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/tr/eurod
 #EXTINF:-1 tvg-id="Eurosport1.fr@Turkiye" tvg-logo="https://i.imgur.com/olQJgm7.png" group-title="Sports",Eurosport 1 Turkiye (1080p)
@@ -248,8 +246,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/tr/rtgint.ru
 https://echo-tv.mehmetbahar196842.workers.dev/tr/sabantv
 #EXTINF:-1 tvg-id="Sat7Turk.cy@SD" tvg-logo="https://i.imgur.com/cKQIK4i.png" group-title="Undefined",Sat 7 Turk (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/tr/sat7turk.cy
-#EXTINF:-1 tvg-id="SemerkandTV.tr@SD" tvg-logo="https://i.imgur.com/UVGGrQd.png" group-title="Undefined",Semerkand TV (1080p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/tr/semerkandtv
 #EXTINF:-1 tvg-id="SercemTV.tr@HD" tvg-logo="https://sercemtv.com.tr/sercemlogo.jpg" group-title="Culture;General;Religious",Sercem TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/tr/sercemtv
 #EXTINF:-1 tvg-id="ShowTurk.tr@SD" tvg-logo="https://i.imgur.com/fdZpGDj.png" group-title="Undefined",Show Turk (1080p)
