@@ -564,6 +564,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/tvprato.it
 https://echo-tv.mehmetbahar196842.workers.dev/world/tvquimodena.it
 #EXTINF:-1 tvg-id="TVSei.it@SD" tvg-logo="https://i.imgur.com/H8fklOG.png" group-title="Undefined",TV Sei (576p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/tvsei.it
+#EXTINF:-1 tvg-id="TVYesItalia.it@SD" tvg-logo="https://i.imgur.com/3CDxatu.png" group-title="Undefined",TV Yes Italia (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/tvyesitalia.it
 #EXTINF:-1 tvg-id="TVAVicenza.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/it/thumb/0/0f/TVA_Vicenza_-_Logo_2018.svg/512px-TVA_Vicenza_-_Logo_2018.svg.png" group-title="Undefined",TVA Vicenza (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/tvavicenza.it
 #EXTINF:-1 tvg-id="TVRS.it@SD" tvg-logo="https://i.imgur.com/6bxtL6D.png" group-title="Undefined",TVRS (576p) [Not 24/7]

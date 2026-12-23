@@ -271,8 +271,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/historia.es
 https://echo-tv.mehmetbahar196842.workers.dev/world/historiayvida.es
 #EXTINF:-1 tvg-id="HuelvaTV.es@SD" tvg-logo="https://i.imgur.com/hEnpvKj.png" group-title="General",Huelva TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/huelvatv.es
-#EXTINF:-1 tvg-id="ImasTVCiudadReal.es@SD" tvg-logo="https://i.imgur.com/a9hgTmM.png" group-title="General",Imas TV Ciudad Real (1080p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/imastvciudadreal.es
 #EXTINF:-1 tvg-id="InteralmeriaTV.es@SD" tvg-logo="https://i.imgur.com/ulSkAjZ.png" group-title="General",Interalmeria TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/interalmeriatv.es
 #EXTINF:-1 tvg-id="IntercomarcalTVAlicante.es@SD" tvg-logo="https://i.imgur.com/KLPSnAT.png" group-title="General",Intercomarcal TV Alicante (576p) [Not 24/7]

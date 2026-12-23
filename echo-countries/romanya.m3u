@@ -54,6 +54,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/b1.ro
 https://echo-tv.mehmetbahar196842.workers.dev/world/banattv.ro
 #EXTINF:-1 tvg-id="BeautyON.ro@SD" tvg-logo="https://static.cinemagia.ro/img/tv_station/beauty-on.jpg" group-title="Lifestyle",Beauty ON (576i)
 https://echo-tv.mehmetbahar196842.workers.dev/world/beautyon.ro
+#EXTINF:-1 tvg-id="BihorTV.ro@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/d8/Bihortvlogo.png/revision/latest/scale-to-width-down/1000?cb=20241223065621" group-title="General",Bihor TV (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/bihortv.ro
 #EXTINF:-1 tvg-id="BollywoodClassic.ro@Romania" tvg-logo="https://i.imgur.com/ugPo6ca.png" group-title="Classic;Movies",Bollywood Classic Romania (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/bollywoodclassic.ro
 #EXTINF:-1 tvg-id="BollywoodHD.ro@Russia" tvg-logo="https://i.imgur.com/scDKOLS.png" group-title="Movies",Bollywood HD Russia (576p)

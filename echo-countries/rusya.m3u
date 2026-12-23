@@ -13,8 +13,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/86.ru
 https://echo-tv.mehmetbahar196842.workers.dev/world/360.ru
 #EXTINF:-1 tvg-id="360News.ru@SD" tvg-logo="https://i.imgur.com/YXDeX8q.png" group-title="News",360° News (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/360news.ru
-#EXTINF:-1 tvg-id="365daysTV.ru@SD" tvg-logo="https://i.imgur.com/NfnAiTR.png" group-title="Documentary",365 days TV (576p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/365daystv.ru
 #EXTINF:-1 tvg-id="555.ru@SD" tvg-logo="https://i.imgur.com/JQZkxeA.png" group-title="General",555 (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/555.ru
 #EXTINF:-1 tvg-id="red.ru@HD" tvg-logo="https://i.imgur.com/GET9Qut.png" group-title="Entertainment",.red HD (1080p)
@@ -123,8 +121,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/bober.ru
 https://echo-tv.mehmetbahar196842.workers.dev/world/bollywood.ru
 #EXTINF:-1 tvg-id="BRIDGE.ru@SD" tvg-logo="https://i.imgur.com/qYObfrG.png" group-title="Music",BRIDGE (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/bridge.ru
-#EXTINF:-1 tvg-id="BRIDGEClassic.ru@SD" tvg-logo="https://i.imgur.com/JJTQq81.png" group-title="Classic;Music",BRIDGE Classic (576p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/bridgeclassic.ru
 #EXTINF:-1 tvg-id="BRIDGEDance.ru@SD" tvg-logo="https://bridgemusic.ru/s/img/channels/dance-white.svg" group-title="Music",BRIDGE Dance (720p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/world/bridgedance.ru
 #EXTINF:-1 tvg-id="BRIDGEJazz.ru@SD" tvg-logo="https://bridgemusic.ru/s/img/channels/jazz-white.svg" group-title="Music",BRIDGE Jazz (720p) [Geo-blocked]
@@ -247,16 +243,12 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/hopechannelrussia.ru
 https://echo-tv.mehmetbahar196842.workers.dev/world/horosheekino.ru
 #EXTINF:-1 tvg-id="HuzurTV.ru@SD" tvg-logo="https://i.imgur.com/Abg1fct.png" group-title="Religious",Huzur TV (1080p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/huzurtv.ru
-#EXTINF:-1 tvg-id="India.ru@SD" tvg-logo="https://i.imgur.com/xDVcDOc.png" group-title="Entertainment",India (576p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/india.ru
 #EXTINF:-1 tvg-id="IndiyskoyeKino.ru@SD" tvg-logo="https://i.imgur.com/LL8GyCh.png" group-title="Movies",Indiyskoye Kino (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/indiyskoyekino.ru
 #EXTINF:-1 tvg-id="Ingushetia.ru@SD" tvg-logo="https://i.imgur.com/Fw2Hkk4.png" group-title="General",Ingushetia (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/ingushetia.ru
 #EXTINF:-1 tvg-id="Istoki.ru@SD" tvg-logo="https://istoki.tv/local/templates/istoki_new/img/logo.png" group-title="General",Istoki (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/istoki.ru
-#EXTINF:-1 tvg-id="Istoriya.ru@SD" tvg-logo="https://i.imgur.com/eEjPail.png" group-title="Documentary",Istoriya (576p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/istoriya.ru
 #EXTINF:-1 tvg-id="Izvestia.ru@SD" tvg-logo="https://i.imgur.com/r5HzA6J.png" group-title="News",Izvestia (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/izvestia.ru
 #EXTINF:-1 tvg-id="Kavkaz24.ru@SD" tvg-logo="https://i.imgur.com/DyJw1Pi.png" group-title="General",Kavkaz 24 (576p)
@@ -328,8 +320,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/moskvadoveriye.ru
 https://echo-tv.mehmetbahar196842.workers.dev/world/moymir.ru
 #EXTINF:-1 tvg-id="MTVVolgograd.ru@SD" tvg-logo="https://i.imgur.com/pdCAUrP.png" group-title="General",MTV Volgograd (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/mtvvolgograd.ru
-#EXTINF:-1 tvg-id="Multilandia.ru@SD" tvg-logo="https://i.imgur.com/ccwijY0.png" group-title="Kids",Multilandia (576p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/multilandia.ru
 #EXTINF:-1 tvg-id="MuzSoyuz.ru@SD" tvg-logo="https://i.imgur.com/Puk1Bhx.png" group-title="Music;Religious",Muz Soyuz (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/muzsoyuz.ru
 #EXTINF:-1 tvg-id="Muzhskoekino.ru@SD" tvg-logo="https://i.imgur.com/8RN3tQC.png" group-title="Movies",Muzhskoe kino (576p)
