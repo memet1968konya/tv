@@ -57,5 +57,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/sensestv.lb
 https://echo-tv.mehmetbahar196842.workers.dev/world/tahatv.lb
 #EXTINF:-1 tvg-id="TeleLiban.lb@SD" tvg-logo="https://i.imgur.com/5VPYxJi.png" group-title="General",Tele Liban (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/teleliban.lb
+#EXTINF:-1 tvg-id="UNews.lb@SD" tvg-logo="" group-title="News",UNews (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/unews.lb
 #EXTINF:-1 tvg-id="VoiceofLebanon.lb@SD" tvg-logo="https://i.imgur.com/f8WcqRY.png" group-title="News",Voice of Lebanon (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/voiceoflebanon.lb

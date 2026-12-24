@@ -6,7 +6,7 @@ Türkiye ve Almanya için ayrı kaynak listeleri kullanılır. Diğer ülkeler d
 
 | Ülke | Kanal | Liste |
 |---|---:|---|
-| ABD | 1628 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/abd.m3u) |
+| ABD | 1629 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/abd.m3u) |
 | Afganistan | 10 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/afganistan.m3u) |
 | Almanya | 240 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/almanya.m3u) |
 | Andorra | 1 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/andorra.m3u) |
@@ -29,14 +29,14 @@ Türkiye ve Almanya için ayrı kaynak listeleri kullanılır. Diğer ülkeler d
 | Benin | 10 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/benin.m3u) |
 | Birleşik Arap Emirlikleri | 66 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/birlesikarapemirlikleri.m3u) |
 | Birleşik Krallık | 197 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/birlesikkrallik.m3u) |
-| Bolivya | 79 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/bolivya.m3u) |
+| Bolivya | 78 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/bolivya.m3u) |
 | Bosna-Hersek | 11 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/bosnahersek.m3u) |
 | Brezilya | 218 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/brezilya.m3u) |
 | Britanya Virjin Adaları | 2 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/britanyavirjinadalari.m3u) |
 | Brunei | 2 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/brunei.m3u) |
 | Bulgaristan | 75 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/bulgaristan.m3u) |
 | Burkina Faso | 5 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/burkinafaso.m3u) |
-| Burundi | 2 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/burundi.m3u) |
+| Burundi | 3 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/burundi.m3u) |
 | Cabo Verde | 1 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/caboverde.m3u) |
 | Cezayir | 15 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/cezayir.m3u) |
 | Côte d’Ivoire | 17 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/cotedivoire.m3u) |
@@ -72,9 +72,9 @@ Türkiye ve Almanya için ayrı kaynak listeleri kullanılır. Diğer ülkeler d
 | Güney Kore | 62 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/guneykore.m3u) |
 | Güney Sudan | 1 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/guneysudan.m3u) |
 | Gürcistan | 12 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/gurcistan.m3u) |
-| Haiti | 13 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/haiti.m3u) |
+| Haiti | 12 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/haiti.m3u) |
 | Hırvatistan | 20 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/hirvatistan.m3u) |
-| Hindistan | 764 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/hindistan.m3u) |
+| Hindistan | 762 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/hindistan.m3u) |
 | Hollanda | 144 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/hollanda.m3u) |
 | Honduras | 76 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/honduras.m3u) |
 | Irak | 52 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/irak.m3u) |
@@ -84,13 +84,13 @@ Türkiye ve Almanya için ayrı kaynak listeleri kullanılır. Diğer ülkeler d
 | İsrail | 75 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/israil.m3u) |
 | İsveç | 174 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/isvec.m3u) |
 | İsviçre | 32 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/isvicre.m3u) |
-| İtalya | 286 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/italya.m3u) |
+| İtalya | 287 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/italya.m3u) |
 | İzlanda | 4 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/izlanda.m3u) |
 | Jamaika | 8 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/jamaika.m3u) |
 | Japonya | 18 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/japonya.m3u) |
 | Kamboçya | 22 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/kambocya.m3u) |
 | Kamerun | 18 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/kamerun.m3u) |
-| Kanada | 117 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/kanada.m3u) |
+| Kanada | 118 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/kanada.m3u) |
 | Karadağ | 7 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/karadag.m3u) |
 | Karayip Hollandası | 4 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/karayiphollandasi.m3u) |
 | Katar | 61 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/katar.m3u) |
@@ -98,10 +98,10 @@ Türkiye ve Almanya için ayrı kaynak listeleri kullanılır. Diğer ülkeler d
 | Kenya | 36 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/kenya.m3u) |
 | Kıbrıs | 16 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/kibris.m3u) |
 | Kırgızistan | 12 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/kirgizistan.m3u) |
-| Kolombiya | 130 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/kolombiya.m3u) |
+| Kolombiya | 129 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/kolombiya.m3u) |
 | Kongo - Brazavil | 3 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/kongobrazavil.m3u) |
 | Kongo - Kinşasa | 15 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/kongokinsasa.m3u) |
-| Kosova | 13 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/kosova.m3u) |
+| Kosova | 12 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/kosova.m3u) |
 | Kosta Rika | 64 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/kostarika.m3u) |
 | Kuveyt | 14 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/kuveyt.m3u) |
 | Kuzey Kore | 3 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/kuzeykore.m3u) |
@@ -111,7 +111,7 @@ Türkiye ve Almanya için ayrı kaynak listeleri kullanılır. Diğer ülkeler d
 | Letonya | 8 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/letonya.m3u) |
 | Libya | 4 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/libya.m3u) |
 | Litvanya | 13 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/litvanya.m3u) |
-| Lübnan | 30 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/lubnan.m3u) |
+| Lübnan | 31 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/lubnan.m3u) |
 | Lüksemburg | 12 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/luksemburg.m3u) |
 | Macaristan | 134 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/macaristan.m3u) |
 | Malavi | 1 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/malavi.m3u) |
@@ -127,7 +127,7 @@ Türkiye ve Almanya için ayrı kaynak listeleri kullanılır. Diğer ülkeler d
 | Monako | 3 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/monako.m3u) |
 | Moritanya | 1 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/moritanya.m3u) |
 | Mozambik | 6 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/mozambik.m3u) |
-| Myanmar (Burma) | 11 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/myanmarburma.m3u) |
+| Myanmar (Burma) | 15 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/myanmarburma.m3u) |
 | Namibya | 1 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/namibya.m3u) |
 | Nepal | 9 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/nepal.m3u) |
 | Nijer | 4 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/nijer.m3u) |
@@ -138,8 +138,8 @@ Türkiye ve Almanya için ayrı kaynak listeleri kullanılır. Diğer ülkeler d
 | Pakistan | 88 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/pakistan.m3u) |
 | Panama | 21 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/panama.m3u) |
 | Papua Yeni Gine | 1 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/papuayenigine.m3u) |
-| Paraguay | 51 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/paraguay.m3u) |
-| Peru | 169 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/peru.m3u) |
+| Paraguay | 50 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/paraguay.m3u) |
+| Peru | 171 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/peru.m3u) |
 | Polonya | 115 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/polonya.m3u) |
 | Portekiz | 56 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/portekiz.m3u) |
 | Porto Riko | 26 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/portoriko.m3u) |
@@ -171,13 +171,13 @@ Türkiye ve Almanya için ayrı kaynak listeleri kullanılır. Diğer ülkeler d
 | Togo | 9 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/togo.m3u) |
 | Trinidad ve Tobago | 8 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/trinidadvetobago.m3u) |
 | Tunus | 9 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/tunus.m3u) |
-| Türkiye | 167 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/turkiye.m3u) |
+| Türkiye | 168 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/turkiye.m3u) |
 | Türkmenistan | 8 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/turkmenistan.m3u) |
 | Uganda | 25 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/uganda.m3u) |
 | Ukrayna | 92 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/ukrayna.m3u) |
 | Umman | 5 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/umman.m3u) |
 | Uruguay | 11 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/uruguay.m3u) |
-| Ürdün | 20 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/urdun.m3u) |
+| Ürdün | 19 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/urdun.m3u) |
 | Vatikan | 1 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/vatikan.m3u) |
 | Venezuela | 73 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/venezuela.m3u) |
 | Vietnam | 100 | [M3U](https://raw.githubusercontent.com/memet1968konya/tv/master/echo-countries/vietnam.m3u) |

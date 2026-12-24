@@ -101,8 +101,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/tvcamara.py
 https://echo-tv.mehmetbahar196842.workers.dev/world/tvcanindeyu.py
 #EXTINF:-1 tvg-id="Unicanal.py@SD" tvg-logo="https://i.imgur.com/cgTD2TW.png" group-title="News",Unicanal
 https://echo-tv.mehmetbahar196842.workers.dev/world/unicanal.py
-#EXTINF:-1 tvg-id="UnionTV.py@SD" tvg-logo="https://i.imgur.com/No9YzNC.png" group-title="General",Union TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/uniontv.py
 #EXTINF:-1 tvg-id="UniRadioTV.py@SD" tvg-logo="https://i.imgur.com/Co3YrU0.png" group-title="Undefined",UniRadio TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/uniradiotv.py
 #EXTINF:-1 tvg-id="VenusMedia.py@SD" tvg-logo="https://i.imgur.com/XwmUbfp.png" group-title="Music",Venus Media (1080p)

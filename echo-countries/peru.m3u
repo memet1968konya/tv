@@ -26,6 +26,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/antena1.pe
 https://echo-tv.mehmetbahar196842.workers.dev/world/antenasur.pe
 #EXTINF:-1 tvg-id="AsiriTV.pe@SD" tvg-logo="https://i.imgur.com/7bGVFBa.png" group-title="Culture",AsiriTV (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/asiritv.pe
+#EXTINF:-1 tvg-id="AtlantisRadioTV.pe@SD" tvg-logo="https://i.imgur.com/1eB9roP.png" group-title="General",Atlantis Radio TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/atlantisradiotv.pe
 #EXTINF:-1 tvg-id="ATV.pe@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/ATV_Peru_2025.svg/1920px-ATV_Peru_2025.svg.png" group-title="General",ATV (Peru) (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/atv.pe
 #EXTINF:-1 tvg-id="ATVSur.pe@SD" tvg-logo="https://i.imgur.com/LnyVa5H.png" group-title="General",ATV Sur (1080p)
@@ -243,6 +245,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/selvatv.pe
 https://echo-tv.mehmetbahar196842.workers.dev/world/senalperutv.pe
 #EXTINF:-1 tvg-id="SiscomTV.pe@SD" tvg-logo="https://i.imgur.com/0JUlFZ4.png" group-title="General",Siscom TV
 https://echo-tv.mehmetbahar196842.workers.dev/world/siscomtv.pe
+#EXTINF:-1 tvg-id="SolarTelevision.pe@SD" tvg-logo="https://i.imgur.com/ufnWpUf.png" group-title="Undefined",Solar Television (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/solartelevision.pe
 #EXTINF:-1 tvg-id="SolTV.pe@SD" tvg-logo="https://i.imgur.com/GtNkuAc.png" group-title="Undefined",SolTV (Peru) (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/soltv.pe
 #EXTINF:-1 tvg-id="SqalaTV.pe@SD" tvg-logo="https://i.imgur.com/DJ05m8s.png" group-title="Sports",Sqala TV (720p)
