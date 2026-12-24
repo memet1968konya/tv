@@ -10,6 +10,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/adoramtv.do
 https://echo-tv.mehmetbahar196842.workers.dev/world/aguilatv.do
 #EXTINF:-1 tvg-id="AhoraTV.do@SD" tvg-logo="https://i.imgur.com/dyJyuXc.png" group-title="General",Ahora TV (1080p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/ahoratv.do
+#EXTINF:-1 tvg-id="AIONTV.do@SD" tvg-logo="https://i.imgur.com/DBvm7YS.png" group-title="General",AION TV (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/world/aiontv.do
 #EXTINF:-1 tvg-id="AlcarrizosTV.do@SD" tvg-logo="https://i.ibb.co/C3fdPYGs/Alcarrizo.jpg" group-title="General",Alcarrizos TV (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/alcarrizostv.do
 #EXTINF:-1 tvg-id="AlegreTVRD.do@SD" tvg-logo="https://i.imgur.com/O6USO8r.png" group-title="Entertainment",Alegre TV RD (720p) [Not 24/7]

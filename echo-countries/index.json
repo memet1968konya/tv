@@ -1,11 +1,11 @@
 {
-  "total": 9738,
+  "total": 9727,
   "items": [
     {
       "cc": "us",
       "name": "ABD",
       "slug": "abd",
-      "count": 1629
+      "count": 1628
     },
     {
       "cc": "af",
@@ -17,7 +17,7 @@
       "cc": "de",
       "name": "Almanya",
       "slug": "almanya",
-      "count": 241
+      "count": 240
     },
     {
       "cc": "ad",
@@ -89,7 +89,7 @@
       "cc": "bd",
       "name": "Bangladeş",
       "slug": "banglades",
-      "count": 14
+      "count": 13
     },
     {
       "cc": "bb",
@@ -155,7 +155,7 @@
       "cc": "br",
       "name": "Brezilya",
       "slug": "brezilya",
-      "count": 217
+      "count": 218
     },
     {
       "cc": "vg",
@@ -185,7 +185,7 @@
       "cc": "bi",
       "name": "Burundi",
       "slug": "burundi",
-      "count": 3
+      "count": 2
     },
     {
       "cc": "cv",
@@ -203,7 +203,7 @@
       "cc": "ci",
       "name": "Côte d’Ivoire",
       "slug": "cotedivoire",
-      "count": 16
+      "count": 17
     },
     {
       "cc": "cw",
@@ -251,7 +251,7 @@
       "cc": "do",
       "name": "Dominik Cumhuriyeti",
       "slug": "dominikcumhuriyeti",
-      "count": 229
+      "count": 230
     },
     {
       "cc": "ec",
@@ -275,7 +275,7 @@
       "cc": "id",
       "name": "Endonezya",
       "slug": "endonezya",
-      "count": 113
+      "count": 109
     },
     {
       "cc": "er",
@@ -407,13 +407,13 @@
       "cc": "hr",
       "name": "Hırvatistan",
       "slug": "hirvatistan",
-      "count": 21
+      "count": 20
     },
     {
       "cc": "in",
       "name": "Hindistan",
       "slug": "hindistan",
-      "count": 766
+      "count": 764
     },
     {
       "cc": "nl",
@@ -473,7 +473,7 @@
       "cc": "it",
       "name": "İtalya",
       "slug": "italya",
-      "count": 287
+      "count": 286
     },
     {
       "cc": "is",
@@ -803,7 +803,7 @@
       "cc": "pe",
       "name": "Peru",
       "slug": "peru",
-      "count": 170
+      "count": 169
     },
     {
       "cc": "pl",
@@ -839,7 +839,7 @@
       "cc": "ru",
       "name": "Rusya",
       "slug": "rusya",
-      "count": 324
+      "count": 323
     },
     {
       "cc": "kn",
@@ -875,7 +875,7 @@
       "cc": "rs",
       "name": "Sırbistan",
       "slug": "sirbistan",
-      "count": 34
+      "count": 35
     },
     {
       "cc": "sl",
@@ -995,7 +995,7 @@
       "cc": "tr",
       "name": "Türkiye",
       "slug": "turkiye",
-      "count": 168
+      "count": 167
     },
     {
       "cc": "tm",

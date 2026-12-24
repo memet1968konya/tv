@@ -280,6 +280,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/tooncastbrasil.br
 https://echo-tv.mehmetbahar196842.workers.dev/world/tv3curitiba.br
 #EXTINF:-1 tvg-id="TVACritica.br@SD" tvg-logo="https://i.imgur.com/j51rBro.png" group-title="Undefined",TV A Critica (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/tvacritica.br
+#EXTINF:-1 tvg-id="TVAFolha.br@SD" tvg-logo="https://i.imgur.com/I7XGMhj.png" group-title="News",TV A Folha (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/tvafolha.br
 #EXTINF:-1 tvg-id="TVAldeia.br@SD" tvg-logo="https://i.imgur.com/rsfnv4Z.png" group-title="General",TV Aldeia (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/tvaldeia.br
 #EXTINF:-1 tvg-id="TVAliancaCatarinense.br@SD" tvg-logo="https://i.imgur.com/eqmOhtP.png" group-title="General",TV Alianca Catarinense (720p)

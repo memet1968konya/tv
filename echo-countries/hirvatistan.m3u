@@ -32,8 +32,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/novatv.hr
 https://echo-tv.mehmetbahar196842.workers.dev/world/otv.hr
 #EXTINF:-1 tvg-id="RadioTelevizijaBanovina.hr@SD" tvg-logo="https://i.imgur.com/gCFgC5D.png" group-title="Undefined",Radio Televizija Banovina (1080p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/radiotelevizijabanovina.hr
-#EXTINF:-1 tvg-id="SBTV.hr@SD" tvg-logo="https://i.imgur.com/MIampxZ.png" group-title="General",SBTV (1080p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/sbtv.hr
 #EXTINF:-1 tvg-id="ShiftTV.hr@SD" tvg-logo="https://i.imgur.com/mudXVT8.png" group-title="Auto",Shift TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/shifttv.hr
 #EXTINF:-1 tvg-id="STV.hr@SD" tvg-logo="https://i.imgur.com/Z3yRl17.png" group-title="General",STV (Croatia) (720p)
