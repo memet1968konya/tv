@@ -81,8 +81,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/skyracing1.au
 https://echo-tv.mehmetbahar196842.workers.dev/world/skyracing2.au
 #EXTINF:-1 tvg-id="tickerNews.au@SD" tvg-logo="https://i.imgur.com/z7M0QxV.png" group-title="News",ticker News (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/tickernews.au
-#EXTINF:-1 tvg-id="TVSN.au@SD" tvg-logo="https://i.imgur.com/lmoAFm3.png" group-title="Shop",TVSN (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/tvsn.au
 #EXTINF:-1 tvg-id="TVSNBeauty.au@SD" tvg-logo="https://i.imgur.com/lmoAFm3.png" group-title="Shop",TVSN Beauty (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/tvsnbeauty.au
 #EXTINF:-1 tvg-id="WeatherSpy.au@SD" tvg-logo="https://i.imgur.com/GTxN2nH.png" group-title="Weather",WeatherSpy (Australia) (720p)

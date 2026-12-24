@@ -27,3 +27,5 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/premiersports.ph
 https://echo-tv.mehmetbahar196842.workers.dev/world/smni.ph
 #EXTINF:-1 tvg-id="TAPSports.ph@SD" tvg-logo="https://i.imgur.com/4GmuJMD.png" group-title="Sports",TAP Sports (1080p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/world/tapsports.ph
+#EXTINF:-1 tvg-id="TheFilipinoChannel.ph@APACEMEA" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/d/d1/The_Filipino_Channel_2011_logo.svg/960px-The_Filipino_Channel_2011_logo.svg.png" group-title="General",The Filipino Channel (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/thefilipinochannel.ph

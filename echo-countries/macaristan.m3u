@@ -23,10 +23,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/berentetv.hu
 https://echo-tv.mehmetbahar196842.workers.dev/world/btv.hu
 #EXTINF:-1 tvg-id="BudapestEuropaTelevizio.hu@SD" tvg-logo="https://i.imgur.com/CqqWtzo.png" group-title="General",Budapest Europa Televizio (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/budapesteuropatelevizio.hu
-#EXTINF:-1 tvg-id="Cinemax2CentralEurope.hu@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Cinemax_2_%282016%29.png/960px-Cinemax_2_%282016%29.png" group-title="Movies",Cinemax 2 Central Europe
-https://echo-tv.mehmetbahar196842.workers.dev/world/cinemax2centraleurope.hu
-#EXTINF:-1 tvg-id="CinemaxCentralEurope.hu@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Cinemax_2016.svg/960px-Cinemax_2016.svg.png" group-title="Movies",Cinemax Central Europe
-https://echo-tv.mehmetbahar196842.workers.dev/world/cinemaxcentraleurope.hu
 #EXTINF:-1 tvg-id="CityTV.hu@SD" tvg-logo="https://i.imgur.com/u0AKhzj.png" group-title="General",City TV (Hungary)
 https://echo-tv.mehmetbahar196842.workers.dev/world/citytv.hu
 #EXTINF:-1 tvg-id="CsurgoTV.hu@SD" tvg-logo="https://i.imgur.com/vVOEYuj.png" group-title="General",Csurgo TV (720p)

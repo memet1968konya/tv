@@ -125,6 +125,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/crimedistrict.fr
 https://echo-tv.mehmetbahar196842.workers.dev/world/dbmtv.fr
 #EXTINF:-1 tvg-id="DiscoveryChannel.fr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" group-title="Entertainment",Discovery Channel (France) (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/discoverychannel.fr
+#EXTINF:-1 tvg-id="DisneyChannel.fr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" group-title="Kids",Disney Channel (France) (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/disneychannel.fr
 #EXTINF:-1 tvg-id="DisneyJr.fr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" group-title="Kids",Disney Jr. (France) (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/disneyjr.fr
 #EXTINF:-1 tvg-id="EmotionL.fr@SD" tvg-logo="https://i.imgur.com/MP34aaj.png" group-title="Movies",Emotion L (1080p)

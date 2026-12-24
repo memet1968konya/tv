@@ -64,6 +64,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/diemasport.bg
 https://echo-tv.mehmetbahar196842.workers.dev/world/discoverychannel.bg
 #EXTINF:-1 tvg-id="DisneyChannel.bg@SD" tvg-logo="https://i.imgur.com/UxrAiAe.png" group-title="Kids",Disney Channel (Bulgaria) (576i)
 https://echo-tv.mehmetbahar196842.workers.dev/world/disneychannel.bg
+#EXTINF:-1 tvg-id="DisneyJunior.bg@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" group-title="Kids",Disney Junior (Bulgaria)
+https://echo-tv.mehmetbahar196842.workers.dev/world/disneyjunior.bg
 #EXTINF:-1 tvg-id="DSTV.bg@SD" tvg-logo="https://i.imgur.com/YMgzzkf.png" group-title="Music",DSTV (Bulgaria) (614p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/dstv.bg
 #EXTINF:-1 tvg-id="EKids.bg@SD" tvg-logo="" group-title="Kids",EKids (576p)

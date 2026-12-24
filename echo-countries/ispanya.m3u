@@ -66,6 +66,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/alcarriatv.es
 https://echo-tv.mehmetbahar196842.workers.dev/world/almeria24htv.es
 #EXTINF:-1 tvg-id="AMCBreak.es@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/d3/AMC_Break_Print.svg/revision/latest/scale-to-width-down/512" group-title="Entertainment",AMC Break (540p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/amcbreak.es
+#EXTINF:-1 tvg-id="AMCLiving.es@SD" tvg-logo="https://i.ibb.co/VRP6BnZ/AMC-Living.png" group-title="Lifestyle;Travel",AMC Living
+https://echo-tv.mehmetbahar196842.workers.dev/world/amcliving.es
 #EXTINF:-1 tvg-id="AnimeVision.es@SD" tvg-logo="https://i.imgur.com/pUpKznl.png" group-title="Animation",Anime Vision (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/animevision.es
 #EXTINF:-1 tvg-id="AnimeVisionClassics.es@SD" tvg-logo="https://i.imgur.com/mTaiEE1.png" group-title="Animation",Anime Vision Classics (1080p)
@@ -92,6 +94,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/bcngospeltv.es
 #EXTINF:-1 tvg-id="BDNBadalona.es@SD" tvg-logo="https://i.imgur.com/ktasO33.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160" group-title="News",BDN Badalona (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
 https://echo-tv.mehmetbahar196842.workers.dev/world/bdnbadalona.es
+#EXTINF:-1 tvg-id="BeMad.es@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/BeMad_2022_Logo.svg/960px-BeMad_2022_Logo.svg.png" group-title="Undefined",Be Mad (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/bemad.es
 #EXTINF:-1 tvg-id="Beteve.es@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Logotip_betev%C3%A9.svg/960px-Logotip_betev%C3%A9.svg.png" group-title="General",Beteve (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/beteve.es
 #EXTINF:-1 tvg-id="BetisTV.es@SD" tvg-logo="https://i.imgur.com/OI7kQzs.png" group-title="Sports",Betis TV (1080p)
@@ -227,6 +231,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/eltorotv.es
 https://echo-tv.mehmetbahar196842.workers.dev/world/elche7tv.es
 #EXTINF:-1 tvg-id="EmpordaTV.es@SD" tvg-logo="https://i.imgur.com/jc0lUbX.png" group-title="General",Emporda TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/empordatv.es
+#EXTINF:-1 tvg-id="Energy.es@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Energy.svg/960px-Energy.svg.png" group-title="Entertainment",Energy (Spain) (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/energy.es
 #EXTINF:-1 tvg-id="Esport3.es@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Esport3.svg/960px-Esport3.svg.png" group-title="Public;Sports",Esport3 (1080p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/world/esport3.es
 #EXTINF:-1 tvg-id="EsteCanalTV.es@SD" tvg-logo="https://i.imgur.com/jDT5XFs.jpg" group-title="General",Este Canal TV (576p)
@@ -408,6 +414,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/rtvccardedeu.es
 https://echo-tv.mehmetbahar196842.workers.dev/world/saltelevisioncadiz.es
 #EXTINF:-1 tvg-id="SolMusica.es@SD" tvg-logo="https://i.imgur.com/rbJrmPw.png" group-title="Music",Sol Musica (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/solmusica.es
+#EXTINF:-1 tvg-id="Somos.es@SD" tvg-logo="https://i.imgur.com/xAyOKCB.png" group-title="Movies",Somos
+https://echo-tv.mehmetbahar196842.workers.dev/world/somos.es
 #EXTINF:-1 tvg-id="SpektraTV.es@SD" tvg-logo="https://i.imgur.com/0zCt8e4.png" group-title="Music",SpektraTV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/spektratv.es
 #EXTINF:-1 tvg-id="Squirrel2.es@SD" tvg-logo="https://i.imgur.com/BDv4ubA.png" group-title="Series",Squirrel 2 (576p)
@@ -537,6 +545,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/universtv.es
 https://echo-tv.mehmetbahar196842.workers.dev/world/urolatelebista.es
 #EXTINF:-1 tvg-id="VentdelnordTV.es@SD" tvg-logo="https://i.imgur.com/6sUkVOd.png" group-title="General",Ventdelnord TV (480p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/ventdelnordtv.es
+#EXTINF:-1 tvg-id="VinTV.es@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Logo_de_VinTV.png/960px-Logo_de_VinTV.png" group-title="Series",VinTV
+https://echo-tv.mehmetbahar196842.workers.dev/world/vintv.es
 #EXTINF:-1 tvg-id="VinxTV.es@SD" tvg-logo="https://i.imgur.com/6EGV2eo.png" group-title="Sports",Vinx TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/vinxtv.es
 #EXTINF:-1 tvg-id="Vision6TV.es@SD" tvg-logo="https://i.imgur.com/TB1wMQ7.jpg" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Undefined",Vision 6 TV (720p)
@@ -547,6 +557,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/vision6tv.es
 https://echo-tv.mehmetbahar196842.workers.dev/world/votvvallesoriental.es
 #EXTINF:-1 tvg-id="VoyagesSaveurs.es@FR" tvg-logo="https://images.pluto.tv/channels/680291e38e1ff89c2427aefd/colorLogoPNG_1749650211442.png" group-title="Lifestyle;Travel",Voyages & Saveurs (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/voyagessaveurs.es
+#EXTINF:-1 tvg-id="WarnerTV.es@SD" tvg-logo="https://i.imgur.com/QtGQR0c.png" group-title="Undefined",Warner TV (Spain)
+https://echo-tv.mehmetbahar196842.workers.dev/world/warnertv.es
 #EXTINF:-1 tvg-id="XaloaTelebista.es@SD" tvg-logo="https://i.imgur.com/buitZQD.png" group-title="General",Xaloa Telebista (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/xaloatelebista.es
 #EXTINF:-1 tvg-id="XPTV1.es@SD" tvg-logo="https://i.imgur.com/Ty7GkoN.png" group-title="Music",XPTV1 (720p)
@@ -555,3 +567,5 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/xptv1.es
 https://echo-tv.mehmetbahar196842.workers.dev/world/xptv2.es
 #EXTINF:-1 tvg-id="XPTVUS.es@SD" tvg-logo="https://i.imgur.com/1m7kDmc.png" group-title="Series",XPTV US (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/xptvus.es
+#EXTINF:-1 tvg-id="XTRM.es@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/XTRM_Espa%C3%B1a.png/960px-XTRM_Espa%C3%B1a.png" group-title="Movies",XTRM (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/xtrm.es

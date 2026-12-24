@@ -49,8 +49,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/dtplay.bo
 https://echo-tv.mehmetbahar196842.workers.dev/world/eldeber.bo
 #EXTINF:-1 tvg-id="EnVivoTV.bo@SD" tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/d3971ef0-0005-4a40-a152-390ce681a7a7-profile_image-150x150.png" group-title="General",En Vivo TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/envivotv.bo
-#EXTINF:-1 tvg-id="EntelGolPlus.bo@SD" tvg-logo="https://www.entel.bo/activos/assets/images/icons/icoENTGOL.png" group-title="Sports",Entel Gol+ (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/entelgolplus.bo
 #EXTINF:-1 tvg-id="F10HD.bo@SD" tvg-logo="https://i.imgur.com/OEsT0KN.png" group-title="General",F10 HD (1080p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/world/f10hd.bo
 #EXTINF:-1 tvg-id="FAPTV.bo@SD" tvg-logo="https://i.imgur.com/jZ7g58e.png" group-title="General",FAP TV (720p)

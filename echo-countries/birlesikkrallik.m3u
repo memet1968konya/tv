@@ -118,6 +118,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/cartoonnetwork.uk
 https://echo-tv.mehmetbahar196842.workers.dev/world/cartoonnetworkcee.uk
 #EXTINF:-1 tvg-id="CartoonNetworkMENA.uk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="Animation;Kids",Cartoon Network MENA (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/cartoonnetworkmena.uk
+#EXTINF:-1 tvg-id="CartoonNetworkWesternEurope.uk@Sweden" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="Animation;Kids",Cartoon Network Western Europe Sweden (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/cartoonnetworkwesterneurope.uk
 #EXTINF:-1 tvg-id="Cartoonito.uk@SD" tvg-logo="https://i.imgur.com/B29D2s1.png" group-title="Animation;Kids",Cartoonito (United Kingdom) (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/cartoonito.uk
 #EXTINF:-1 tvg-id="CartoonitoCEE.uk@Bulgary" tvg-logo="https://i.imgur.com/9MrzLb1.png" group-title="Kids",Cartoonito CEE Bulgary
@@ -126,7 +128,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/cartoonitocee.uk
 https://echo-tv.mehmetbahar196842.workers.dev/world/cartoonitomena.uk
 #EXTINF:-1 tvg-id="CBBC.uk@SD" tvg-logo="https://i.imgur.com/tk8G4CU.png" group-title="Kids",CBBC (720p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/world/cbbc.uk
-#EXTINF:-1 tvg-id="CBeebies.uk@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_CBEEBIES/images/LOGO_HD/image.png" group-title="Kids",CBeebies (United Kingdom) (720p) [Geo-blocked]
+#EXTINF:-1 tvg-id="CBeebies.uk@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_CBEEBIES/images/LOGO_HD/image.png" group-title="Kids",CBeebies (720p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/world/cbeebies.uk
 #EXTINF:-1 tvg-id="CBeebiesAsia.uk@Vietnam" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/1/16/CBeebies.svg/960px-CBeebies.svg.png" group-title="Kids",CBeebies Asia Vietnam (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/cbeebiesasia.uk
@@ -195,6 +197,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/garshomtv.uk
 https://echo-tv.mehmetbahar196842.workers.dev/world/gbnews.uk
 #EXTINF:-1 tvg-id="GemsTV.uk@SD" tvg-logo="https://i.imgur.com/WgaJufI.png" group-title="Shop",Gems TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/gemstv.uk
+#EXTINF:-1 tvg-id="GODTV.uk@Asia" tvg-logo="https://i.imgur.com/hW4g2oe.png" group-title="Religious",GOD TV Asia (576p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/godtv.uk
 #EXTINF:-1 tvg-id="GREATmovies.uk@UK" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3709.png" group-title="Movies",GREAT! movies (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/greatmovies.uk
 #EXTINF:-1 tvg-id="GREATromance.uk@UK" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3643.png" group-title="Movies",GREAT! romance (1080p)
@@ -229,7 +233,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/itv2.uk
 https://echo-tv.mehmetbahar196842.workers.dev/world/itv3.uk
 #EXTINF:-1 tvg-id="ITV4.uk@SD" tvg-logo="https://i.imgur.com/DYI4IA2.png" group-title="General",ITV4 (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/itv4.uk
-#EXTINF:-1 tvg-id="JimJamEurope.uk@SD" tvg-logo="https://i.imgur.com/ODhkYyx.png" group-title="Kids",JimJam Europe (720p)
+#EXTINF:-1 tvg-id="JimJamEurope.uk@SD" tvg-logo="https://i.imgur.com/ODhkYyx.png" group-title="Kids",JimJam Europe (720p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/world/jimjameurope.uk
 #EXTINF:-1 tvg-id="KalemehTV.uk@SD" tvg-logo="https://i.imgur.com/RsKKULI.png" group-title="Religious",Kalemeh TV
 https://echo-tv.mehmetbahar196842.workers.dev/world/kalemehtv.uk

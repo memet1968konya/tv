@@ -15,5 +15,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/pingviins.lv
 https://echo-tv.mehmetbahar196842.workers.dev/world/radioswhtv.lv
 #EXTINF:-1 tvg-id="ReTV.lv@SD" tvg-logo="https://i.imgur.com/Z3cre5Xm.png" group-title="Undefined",Re TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/retv.lv
+#EXTINF:-1 tvg-id="TVJurmala.lv@SD" tvg-logo="https://i.imgur.com/tQHkHD0.png" group-title="General",TV Jurmala (1080p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/world/tvjurmala.lv
 #EXTINF:-1 tvg-id="TVNET.lv@SD" tvg-logo="https://i.imgur.com/jzv1ssE.png" group-title="Undefined",TVNET (360p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/tvnet.lv

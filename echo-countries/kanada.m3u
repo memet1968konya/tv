@@ -57,6 +57,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/erfanhalghehtv.ca
 https://echo-tv.mehmetbahar196842.workers.dev/world/fevatv.ca
 #EXTINF:-1 tvg-id="FightNetwork.ca@SD" tvg-logo="https://i.imgur.com/vlKPZHR.png" group-title="Sports",Fight Network (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/fightnetwork.ca
+#EXTINF:-1 tvg-id="FX.ca@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png" group-title="Entertainment",FX (Canada) (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/fx.ca
 #EXTINF:-1 tvg-id="GamePlus.ca@SD" tvg-logo="https://i.imgur.com/Lj69WbR.png" group-title="Sports",Game+ (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/gameplus.ca
 #EXTINF:-1 tvg-id="GaundaPunjabTV.ca@SD" tvg-logo="https://i.imgur.com/ArRZRM3.png" group-title="General",Gaunda Punjab TV (720p)
