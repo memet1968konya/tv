@@ -3,6 +3,8 @@
 #EXTVLCOPT:http-referrer=https://www.cula4.com
 #EXTVLCOPT:http-user-agent=Win64
 https://echo-tv.mehmetbahar196842.workers.dev/world/cula4.ie
+#EXTINF:-1 tvg-id="DublinCommunityTelevision.ie@SD" tvg-logo="https://i.imgur.com/Jmvq8qA.png" group-title="General",Dublin Community Television (1080p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/world/dublincommunitytelevision.ie
 #EXTINF:-1 tvg-id="F1Channel.ie@US" tvg-logo="https://i.imgur.com/cjXzWsI.png" group-title="Sports",F1 Channel (1080p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/world/f1channel.ie
 #EXTINF:-1 tvg-id="OireachtasTV.ie@SD" tvg-logo="https://i.imgur.com/aC4fsCI.png" group-title="Legislative",Oireachtas TV (720p)

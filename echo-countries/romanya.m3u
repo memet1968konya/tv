@@ -270,8 +270,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/profi24tv.ro
 https://echo-tv.mehmetbahar196842.workers.dev/world/protvnews.ro
 #EXTINF:-1 tvg-id="QuantumTV.ro@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/05/Quantum.jpg/revision/latest?cb=20241116163233" group-title="General",Quantum TV (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/quantumtv.ro
-#EXTINF:-1 tvg-id="QubTV.ro@SD" tvg-logo="https://i.imgur.com/GvyF2Wh.png" group-title="General",Qub TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/qubtv.ro
 #EXTINF:-1 tvg-id="RadioFxNet.ro@HD" tvg-logo="https://radiofxnet.ro/wp-content/uploads/2021/03/cropped-cropped-cropped-cropped-Radio_FX_Net_logo-1-1.png" group-title="Music",Radio Fx Net (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/radiofxnet.ro
 #EXTINF:-1 tvg-id="RadioRomania3Net.ro@SD" tvg-logo="https://www.radio3net.ro/img/logos/logo_3.png" group-title="Music",Radio Romania 3Net (480p)

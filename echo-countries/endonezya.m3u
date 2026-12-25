@@ -21,9 +21,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/ashiiltv.id
 #EXTINF:-1 tvg-id="AsthaTV.id@HD" tvg-logo="https://asthatv.com/wp-content/uploads/2026/02/Logo-Astha.png" http-referrer="https://asthatv.com/" group-title="Undefined",Astha TV (1080p)
 #EXTVLCOPT:http-referrer=https://asthatv.com/
 https://echo-tv.mehmetbahar196842.workers.dev/world/asthatv.id
-#EXTINF:-1 tvg-id="AstroBlitarTV.id@SD" tvg-logo="https://i.imgur.com/rORKbGw.png" http-referrer="https://abtelevisi.com/" group-title="General",Astro Blitar TV (720p)
-#EXTVLCOPT:http-referrer=https://abtelevisi.com/
-https://echo-tv.mehmetbahar196842.workers.dev/world/astroblitartv.id
 #EXTINF:-1 tvg-id="AtambuaTV.id@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/72/Atambua_TV.png" group-title="Undefined",Atambua TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/atambuatv.id
 #EXTINF:-1 tvg-id="BalikpapanTV.id@SD" tvg-logo="https://i.imgur.com/P3whqna.png" group-title="General",Balikpapan TV (720p)

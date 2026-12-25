@@ -507,7 +507,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/bptv.us
 https://echo-tv.mehmetbahar196842.workers.dev/world/bpxtvradio.us
 #EXTINF:-1 tvg-id="BratTV.us@SD" tvg-logo="https://i.imgur.com/Kkcp9Bk.png" group-title="Kids",Brat TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/brattv.us
-#EXTINF:-1 tvg-id="Bravo.us@East" tvg-logo="https://i.imgur.com/JmTIRLF.png" group-title="Entertainment;Lifestyle",Bravo (1080p)
+#EXTINF:-1 tvg-id="Bravo.us@East" tvg-logo="https://i.imgur.com/JmTIRLF.png" group-title="Entertainment;Lifestyle",Bravo (United States) (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/bravo.us
 #EXTINF:-1 tvg-id="BritBoxMysteries.us@SD" tvg-logo="https://i.imgur.com/PJdzoLN.png" group-title="Documentary",BritBox Mysteries (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/britboxmysteries.us
@@ -1137,7 +1137,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/foodnetworklatinamerica.us
 https://echo-tv.mehmetbahar196842.workers.dev/world/forensicfiles.us
 #EXTINF:-1 tvg-id="ForeverKids.us@SD" tvg-logo="https://i.imgur.com/deeQqYZ.png" group-title="Kids",Forever Kids
 https://echo-tv.mehmetbahar196842.workers.dev/world/foreverkids.us
-#EXTINF:-1 tvg-id="Fox.us@East" tvg-logo="https://imgx.fubo.tv/station_logos/fox_c.png" group-title="General",Fox (1080p)
+#EXTINF:-1 tvg-id="Fox.us@East" tvg-logo="https://imgx.fubo.tv/station_logos/fox_c.png" group-title="General",Fox (United States) (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/fox.us
 #EXTINF:-1 tvg-id="FoxDeportes.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/FOX_Deportes_logo.png/960px-FOX_Deportes_logo.png" group-title="Sports",Fox Deportes (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/foxdeportes.us
@@ -2144,8 +2144,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/pickleballtv.us
 https://echo-tv.mehmetbahar196842.workers.dev/world/pixltv.us
 #EXTINF:-1 tvg-id="Placid.us@EastHD" tvg-logo="https://static.wikitide.net/indietvwiki/0/03/Placid_(2026).svg" group-title="Animation",Placid (1080p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/placid.us
-#EXTINF:-1 tvg-id="PleasantProgramming.us@HD" tvg-logo="https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp" group-title="Music;Relax",Pleasant Programming (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/pleasantprogramming.us
 #EXTINF:-1 tvg-id="PlutoClassicMovieWesterns.us@CA" tvg-logo="https://images.pluto.tv/channels/66dad50215d2c60008d7afbd/colorLogoPNG.png" group-title="Movies;Series",Pluto Classic Movie Westerns
 https://echo-tv.mehmetbahar196842.workers.dev/world/plutoclassicmoviewesterns.us
 #EXTINF:-1 tvg-id="PlutoTVALaMexicana.us@LatAm" tvg-logo="https://images.pluto.tv/channels/5dfcde52d28b09000a42d7a2/colorLogoPNG.png" group-title="Movies",Pluto TV A La Mexicana
@@ -2882,6 +2880,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/thedoctors.us
 https://echo-tv.mehmetbahar196842.workers.dev/world/thefirsttv.us
 #EXTINF:-1 tvg-id="TheHillTV.us@SD" tvg-logo="https://i.imgur.com/Ioh5xbx.png" group-title="Undefined",The Hill TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/thehilltv.us
+#EXTINF:-1 tvg-id="TheIndieBeatTelevision.us@HD" tvg-logo="https://tv.theindiebeat.fm/logo" group-title="Animation;Music",The Indie Beat Television (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/theindiebeattelevision.us
 #EXTINF:-1 tvg-id="TheJamieOliverChannel.us@SD" tvg-logo="https://i.imgur.com/4v93XUB.png" group-title="Lifestyle",The Jamie Oliver Channel (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/thejamieoliverchannel.us
 #EXTINF:-1 tvg-id="TheJudgeJudyChannel.us@SD" tvg-logo="https://images.pluto.tv/channels/62e92e536f28870007fa9b3a/colorLogoPNG.png" group-title="Series",The Judge Judy Channel (720p)

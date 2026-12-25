@@ -17,6 +17,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/azstartv.ca
 https://echo-tv.mehmetbahar196842.workers.dev/world/azantv.ca
 #EXTINF:-1 tvg-id="BNNBloomberg.ca@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/BNN_Bloomberg.svg/960px-BNN_Bloomberg.svg.png" group-title="Business",BNN Bloomberg
 https://echo-tv.mehmetbahar196842.workers.dev/world/bnnbloomberg.ca
+#EXTINF:-1 tvg-id="Bravo.ca@SD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Bravo_2024.svg/960px-Bravo_2024.svg.png" group-title="Entertainment;Lifestyle",Bravo (Canada) (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/bravo.ca
 #EXTINF:-1 tvg-id="CMalayalamTV.ca@SD" tvg-logo="https://i.imgur.com/rpg0bQA.png" group-title="Culture",C Malayalam TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/cmalayalamtv.ca
 #EXTINF:-1 tvg-id="CanadaOne.ca@SD" tvg-logo="" group-title="Undefined",Canada One (720p) [Not 24/7]

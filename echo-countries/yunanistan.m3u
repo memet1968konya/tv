@@ -91,6 +91,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/kostv.gr
 https://echo-tv.mehmetbahar196842.workers.dev/world/krititv.gr
 #EXTINF:-1 tvg-id="LepantoTV.gr@SD" tvg-logo="https://static-media.streema.com/media/cache/52/5e/525e3ae49d881cb702f2d4156b3c14a3.jpg" group-title="General",Lepanto TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/lepantotv.gr
+#EXTINF:-1 tvg-id="MadTV.gr@SD" tvg-logo="https://i.imgur.com/W3sGgWd.png" group-title="Music",Mad TV (406p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/madtv.gr
 #EXTINF:-1 tvg-id="MegaNews.gr@HD" tvg-logo="https://i.imgur.com/Z3k7iA0.png" group-title="News",Mega News (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/meganews.gr
 #EXTINF:-1 tvg-id="MesogeiosTV.gr@SD" tvg-logo="https://i.imgur.com/KX5olay.png" http-referrer="https://p1.dos.pm/" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:160.0) Gecko/20100101 Firefox/160.0" group-title="General",Mesogeios TV (720p)

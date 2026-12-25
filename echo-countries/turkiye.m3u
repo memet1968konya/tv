@@ -120,8 +120,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/tr/flashhabertv
 https://echo-tv.mehmetbahar196842.workers.dev/tr/fortunatv
 #EXTINF:-1 tvg-id="FX.tr@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png" group-title="Undefined",FX (Turkiye) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/tr/fx
-#EXTINF:-1 tvg-id="GuneydoguTV.tr@SD" tvg-logo="https://i.imgur.com/JT5pp3Y.png" group-title="News",Guneydogu TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/tr/guneydogutv
 #EXTINF:-1 tvg-id="Haber61TV.tr@SD" tvg-logo="https://i.imgur.com/2a2XUKl.png" group-title="News",Haber61 TV (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/tr/haber61tv
 #EXTINF:-1 tvg-id="HaberGlobal.tr@SD" tvg-logo="https://i.imgur.com/fu6XeGS.png" group-title="News",Haber Global (720p) [Not 24/7]
@@ -263,8 +261,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/tr/startv
 https://echo-tv.mehmetbahar196842.workers.dev/tr/sunrtv
 #EXTINF:-1 tvg-id="TBMMTV.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/TBMM_TV_logo.svg/960px-TBMM_TV_logo.svg.png" group-title="Undefined",TBMM TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/tr/tbmmtv
-#EXTINF:-1 tvg-id="Tele1.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/4/43/Tele1_logosu.png" group-title="Undefined",Tele 1 (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/tr/tele1
 #EXTINF:-1 tvg-id="TempoTV.tr@SD" tvg-logo="https://i.imgur.com/tZpx32y.png" group-title="Undefined",Tempo TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/tr/tempotv
 #EXTINF:-1 tvg-id="TGRTHaber.tr@SD" tvg-logo="https://i.imgur.com/PrxwKDw.png" group-title="News",TGRT Haber (720p)
