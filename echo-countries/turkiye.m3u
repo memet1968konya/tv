@@ -200,8 +200,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/tr/minikago
 https://echo-tv.mehmetbahar196842.workers.dev/tr/mojtv
 #EXTINF:-1 tvg-id="MTurkTV.tr@SD" tvg-logo="https://i.imgur.com/xj1gvrq.png" group-title="General",MTurk TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/tr/mturktv
-#EXTINF:-1 tvg-id="NOW.tr@SD" tvg-logo="https://i.imgur.com/5EYjWK7.png" group-title="Entertainment",NOW (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/tr/now
 #EXTINF:-1 tvg-id="NTV.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/NTV_%28Turkey%29_logo.svg/960px-NTV_%28Turkey%29_logo.svg.png" group-title="General",NTV (Turkiye) (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/tr/ntv
 #EXTINF:-1 tvg-id="Number1Ask.tr@SD" tvg-logo="https://i.imgur.com/slwbux7.png" group-title="Music",Number 1 Ask (720p)
@@ -261,6 +259,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/tr/startv
 https://echo-tv.mehmetbahar196842.workers.dev/tr/sunrtv
 #EXTINF:-1 tvg-id="TBMMTV.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/TBMM_TV_logo.svg/960px-TBMM_TV_logo.svg.png" group-title="Undefined",TBMM TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/tr/tbmmtv
+#EXTINF:-1 tvg-id="Tele1.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/4/43/Tele1_logosu.png" group-title="Undefined",Tele 1 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/tr/tele1
 #EXTINF:-1 tvg-id="TempoTV.tr@SD" tvg-logo="https://i.imgur.com/tZpx32y.png" group-title="Undefined",Tempo TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/tr/tempotv
 #EXTINF:-1 tvg-id="TGRTHaber.tr@SD" tvg-logo="https://i.imgur.com/PrxwKDw.png" group-title="News",TGRT Haber (720p)

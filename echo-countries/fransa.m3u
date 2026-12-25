@@ -469,8 +469,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/tvmulhouse.fr
 https://echo-tv.mehmetbahar196842.workers.dev/world/ushuaiatv.fr
 #EXTINF:-1 tvg-id="ViaMatele.fr@SD" tvg-logo="https://i.imgur.com/XVCV9rj.png" group-title="Undefined",ViaMatele (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/viamatele.fr
-#EXTINF:-1 tvg-id="ViaOccitanie.fr@SD" tvg-logo="https://i.imgur.com/NzuKt1R.png" group-title="General",ViaOccitanie (540p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/viaoccitanie.fr
 #EXTINF:-1 tvg-id="viaTelePaese.fr@SD" tvg-logo="https://i.imgur.com/TLZsAKK.png" group-title="General",viaTelePaese (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/viatelepaese.fr
 #EXTINF:-1 tvg-id="VosgesTV.fr@SD" tvg-logo="https://i.imgur.com/7y7ancc.png" group-title="Undefined",Vosges TV (576p) [Not 24/7]

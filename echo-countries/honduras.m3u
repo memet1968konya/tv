@@ -15,6 +15,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/campustv.hn
 https://echo-tv.mehmetbahar196842.workers.dev/world/canal5ellider.hn
 #EXTINF:-1 tvg-id="Canal7TalangaVision.hn@SD" tvg-logo="https://i.ibb.co/0cqcyz4/Logo-2020-azul-El-lider-de-la-zona.png" group-title="General",Canal 7 Talanga Vision (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/canal7talangavision.hn
+#EXTINF:-1 tvg-id="Canal8.hn@SD" tvg-logo="https://i.imgur.com/5wGLpef.png" group-title="Legislative",Canal 8 (Honduras) (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/canal8.hn
 #EXTINF:-1 tvg-id="Canal11.hn@SD" tvg-logo="https://i.imgur.com/Sht2Rd4.png" group-title="General",Canal 11 (Honduras) (1080p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/canal11.hn
 #EXTINF:-1 tvg-id="Canal32STO.hn@SD" tvg-logo="https://i.imgur.com/dS4Gb0Q.jpg" group-title="General",Canal 32 STO (720p) [Not 24/7]
@@ -35,6 +37,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/cvatv.hn
 https://echo-tv.mehmetbahar196842.workers.dev/world/diosteve.hn
 #EXTINF:-1 tvg-id="DiosTeVeKids.hn@SD" tvg-logo="https://i.imgur.com/GnZicVH.png" group-title="Kids;Religious",Dios Te Ve Kids (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/diostevekids.hn
+#EXTINF:-1 tvg-id="DTV.hn@SD" tvg-logo="https://i.imgur.com/UpsLEAV.png" group-title="General",DTV (Honduras) (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/dtv.hn
 #EXTINF:-1 tvg-id="EbenezerTV.hn@SD" tvg-logo="https://i.imgur.com/IC30j61.png" group-title="Religious",Ebenezer TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/ebenezertv.hn
 #EXTINF:-1 tvg-id="EDNTV.hn@SD" tvg-logo="https://i.imgur.com/5fPsYTz.png" group-title="Entertainment",EDN TV (1080p) [Not 24/7]
@@ -138,7 +142,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/televisionmetropolis192.hn
 https://echo-tv.mehmetbahar196842.workers.dev/world/televisionolanchana.hn
 #EXTINF:-1 tvg-id="TigoSports.hn@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tigo_Sports_2025.png/960px-Tigo_Sports_2025.png" group-title="Sports",Tigo Sports (Honduras) (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/tigosports.hn
-#EXTINF:-1 tvg-id="TSi.hn@SD" tvg-logo="https://i.imgur.com/GEyxDnf.png" group-title="News",TSi
+#EXTINF:-1 tvg-id="TSi.hn@SD" tvg-logo="https://i.imgur.com/GEyxDnf.png" group-title="News",TSi (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/tsi.hn
 #EXTINF:-1 tvg-id="TVCentro272HD.hn@SD" tvg-logo="https://i.imgur.com/Wo2scQf.jpg" group-title="Entertainment",TV Centro 27.2 HD (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/tvcentro272hd.hn

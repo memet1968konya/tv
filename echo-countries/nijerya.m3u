@@ -95,7 +95,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/tvwest.ng
 https://echo-tv.mehmetbahar196842.workers.dev/world/tvc.ng
 #EXTINF:-1 tvg-id="UTVAfrica.ng@SD" tvg-logo="https://www.utvafrica.com/images/utv-logo.png" group-title="General",UTV Africa (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/utvafrica.ng
-#EXTINF:-1 tvg-id="WaffiTV.ng@SD" tvg-logo="https://i.imgur.com/3uEuzVH.jpeg" group-title="General",Waffi TV (240p)
+#EXTINF:-1 tvg-id="WaffiTV.ng@SD" tvg-logo="https://i.imgur.com/3uEuzVH.jpeg" group-title="General",Waffi TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/waffitv.ng
 #EXTINF:-1 tvg-id="WapTV.ng@SD" tvg-logo="https://i.imgur.com/Djng8pI.png" group-title="Undefined",Wap TV (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/waptv.ng

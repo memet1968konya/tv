@@ -27,8 +27,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/cosmostv.py
 #EXTINF:-1 tvg-id="DelReyTV.py@SD" tvg-logo="https://i.imgur.com/Zjxvg9u.jpeg" http-referrer="https://tvonline.com.py/" group-title="Entertainment",Del Rey TV (1080p)
 #EXTVLCOPT:http-referrer=https://tvonline.com.py/
 https://echo-tv.mehmetbahar196842.workers.dev/world/delreytv.py
-#EXTINF:-1 tvg-id="FarraPlay.py@SD" tvg-logo="https://i.imgur.com/bXWzstH.png" group-title="Music",Farra Play (576p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/farraplay.py
 #EXTINF:-1 tvg-id="Gen.py@SD" tvg-logo="https://i.imgur.com/vEMnZF4.png" http-referrer="https%3A//gentv.desdepylabs.com/External/gentv" group-title="General",Gen
 #EXTVLCOPT:http-referrer=https%3A//gentv.desdepylabs.com/External/gentv
 https://echo-tv.mehmetbahar196842.workers.dev/world/gen.py
@@ -97,5 +95,9 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/tvcamara.py
 https://echo-tv.mehmetbahar196842.workers.dev/world/tvcanindeyu.py
 #EXTINF:-1 tvg-id="Unicanal.py@SD" tvg-logo="https://i.imgur.com/cgTD2TW.png" group-title="News",Unicanal
 https://echo-tv.mehmetbahar196842.workers.dev/world/unicanal.py
+#EXTINF:-1 tvg-id="UnionTV.py@SD" tvg-logo="https://i.imgur.com/No9YzNC.png" group-title="General",Union TV (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/uniontv.py
 #EXTINF:-1 tvg-id="UniRadioTV.py@SD" tvg-logo="https://i.imgur.com/Co3YrU0.png" group-title="Undefined",UniRadio TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/uniradiotv.py
+#EXTINF:-1 tvg-id="VenusMedia.py@SD" tvg-logo="https://i.imgur.com/XwmUbfp.png" group-title="Music",Venus Media (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/venusmedia.py

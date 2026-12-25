@@ -91,8 +91,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/radiomegatvamazonia.bo
 https://echo-tv.mehmetbahar196842.workers.dev/world/radiotvmega.bo
 #EXTINF:-1 tvg-id="RadioUniversitariaSanAndres.bo@SD" tvg-logo="https://tvu.umsa.bo/documents/780216/0/LogoRUSA+%283%29.jpg" group-title="Culture;Education;Entertainment",Radio Universitaria San Andres (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/radiouniversitariasanandres.bo
-#EXTINF:-1 tvg-id="RedAmericaTV.bo@SD" tvg-logo="https://i.imgur.com/qYNmeDe.png" group-title="General",Red America TV (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/redamericatv.bo
 #EXTINF:-1 tvg-id="RedCCTV.bo@SD" tvg-logo="https://i.imgur.com/YC5FRmq.png" group-title="Undefined",Red CCTV (480p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/redcctv.bo
 #EXTINF:-1 tvg-id="RedTVShop.bo@SD" tvg-logo="https://i.imgur.com/I7yB176.png" group-title="Shop",Red TV Shop (720p)
@@ -119,14 +117,10 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/tdtmultimedia.bo
 https://echo-tv.mehmetbahar196842.workers.dev/world/tele6.bo
 #EXTINF:-1 tvg-id="TigoSports.bo@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tigo_Sports_2025.png/960px-Tigo_Sports_2025.png" group-title="Sports",Tigo Sports (Bolivia) (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/tigosports.bo
-#EXTINF:-1 tvg-id="TLEstrella.bo@SD" tvg-logo="" group-title="Undefined",TL Estrella (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/tlestrella.bo
 #EXTINF:-1 tvg-id="TvCarigso.bo@SD" tvg-logo="https://i.imgur.com/nhg1uM9.png" group-title="Music",Tv Carigso (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/tvcarigso.bo
 #EXTINF:-1 tvg-id="TVLatina.bo@SD" tvg-logo="https://i.imgur.com/V6wxEdh.png" group-title="Undefined",TV Latina (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/tvlatina.bo
-#EXTINF:-1 tvg-id="TVOFF.bo@SD" tvg-logo="https://i.imgur.com/vBe1GgI.png" group-title="Travel",TV OFF (1080p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/tvoff.bo
 #EXTINF:-1 tvg-id="TVShowOruro.bo@SD" tvg-logo="https://i.ibb.co/nnsYJCq/IMG-20210731-094609.png" group-title="General",TV Show Oruro (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/tvshoworuro.bo
 #EXTINF:-1 tvg-id="TVUniversitaria.bo@SD" tvg-logo="https://i.imgur.com/p5IqKnB.png" group-title="Undefined",TV Universitaria (720p)

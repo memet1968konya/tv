@@ -42,6 +42,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/beitolabbastvchannel.iq
 https://echo-tv.mehmetbahar196842.workers.dev/world/channel8.iq
 #EXTINF:-1 tvg-id="DijlahTV.iq@SD" tvg-logo="https://i.imgur.com/kyzH3G5.png" group-title="News",Dijlah TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/dijlahtv.iq
+#EXTINF:-1 tvg-id="EmanTv.iq@HD" tvg-logo="https://i.imgur.com/QmgaPSi.png" group-title="Family",EmanTv (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/emantv.iq
 #EXTINF:-1 tvg-id="FarmodaTV.iq@HD" tvg-logo="https://i.imgur.com/x4KCQlH.png" group-title="Religious",FarmodaTV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/farmodatv.iq
 #EXTINF:-1 tvg-id="INews.iq@SD" tvg-logo="https://i.imgur.com/9lOuzHQ.png" group-title="News",I News (1080p)
