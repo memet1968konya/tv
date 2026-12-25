@@ -118,9 +118,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/canal13jujuy.ar
 https://echo-tv.mehmetbahar196842.workers.dev/world/canal13larioja.ar
 #EXTINF:-1 tvg-id="Canal13SanLuis.ar@SD" tvg-logo="https://i.imgur.com/NcfMC29.png" group-title="Undefined",Canal 13 San Luis
 https://echo-tv.mehmetbahar196842.workers.dev/world/canal13sanluis.ar
-#EXTINF:-1 tvg-id="Canal20VillaMaria.ar@SD" tvg-logo="https://i.imgur.com/PaQH5JM.png" http-referrer="https://www.canal20villamaria.com.ar/" group-title="Undefined",Canal 20 Villa Maria (1080p)
-#EXTVLCOPT:http-referrer=https://www.canal20villamaria.com.ar/
-https://echo-tv.mehmetbahar196842.workers.dev/world/canal20villamaria.ar
 #EXTINF:-1 tvg-id="Canal21TV.ar@SD" tvg-logo="https://i.imgur.com/Am7yMXg.png" group-title="Undefined",Canal 21 TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/canal21tv.ar
 #EXTINF:-1 tvg-id="Canal22.ar@SD" tvg-logo="https://i.imgur.com/R4wXVxf.png" group-title="Undefined",Canal 22 (1080p)

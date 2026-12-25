@@ -71,6 +71,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/nickelodeonarabia.ae
 https://echo-tv.mehmetbahar196842.workers.dev/world/nicktoonsarabia.ae
 #EXTINF:-1 tvg-id="NourTV.ae@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/8/8c/Nourtv_logo.jpg" group-title="Religious",Nour TV
 https://echo-tv.mehmetbahar196842.workers.dev/world/nourtv.ae
+#EXTINF:-1 tvg-id="NTVUAEHD.ae@SD" tvg-logo="https://play-lh.googleusercontent.com/YwH6c1AqIM7LFOIBx0taFOmdHeoyIhLChk8PZCEHMtdm06-fK4fmpmsTl9tMjDRHSvOtz6gFKQygccgXQgAVSTE" group-title="Entertainment",NTV UAE HD (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/ntvuaehd.ae
 #EXTINF:-1 tvg-id="OSNFamily.ae@SD" tvg-logo="https://i.imgur.com/UHKrdBL.png" group-title="Family",OSN Family (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/osnfamily.ae
 #EXTINF:-1 tvg-id="OSNMezze.ae@SD" tvg-logo="https://i.imgur.com/BGypWYj.png" group-title="Documentary",OSN Mezze (1080p)

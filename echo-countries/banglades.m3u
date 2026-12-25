@@ -17,8 +17,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/matribhumitv.bd
 https://echo-tv.mehmetbahar196842.workers.dev/world/moviebangla.bd
 #EXTINF:-1 tvg-id="MyTV.bd@SD" tvg-logo="https://i.imgur.com/475qK5T.png" group-title="General",My TV (Bangladesh) (480p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/mytv.bd
-#EXTINF:-1 tvg-id="NANTV.bd@SD" tvg-logo="https://www.jagobd.com/wp-content/uploads/2019/11/NAN-TV-Logo-02.png" group-title="News",NAN TV (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/nantv.bd
 #EXTINF:-1 tvg-id="News21BanglaTV.bd@SD" tvg-logo="https://i.imgur.com/ijuJfmd.png" group-title="News",News 21 Bangla TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/news21banglatv.bd
 #EXTINF:-1 tvg-id="RajdhaniTV.bd@HD" tvg-logo="https://i.imgur.com/MBm2gPz.jpeg" group-title="General",Rajdhani TV (1080p)

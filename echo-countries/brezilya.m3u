@@ -282,8 +282,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/tvaldeia.br
 https://echo-tv.mehmetbahar196842.workers.dev/world/tvaliancacatarinense.br
 #EXTINF:-1 tvg-id="TVAlternativa.br@SD" tvg-logo="https://i.imgur.com/wM9xXhc.png" group-title="General",TV Alternativa (410p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/tvalternativa.br
-#EXTINF:-1 tvg-id="TVArapuan.br@SD" tvg-logo="https://i.imgur.com/3395A2h.png" group-title="General",TV Arapuan (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/tvarapuan.br
 #EXTINF:-1 tvg-id="TVAssembleiaCeara.br@SD" tvg-logo="https://i.imgur.com/UPa1tjs.png" group-title="Legislative",TV Assembleia Ceara (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/tvassembleiaceara.br
 #EXTINF:-1 tvg-id="TVAssembleiaPiaui.br@SD" tvg-logo="https://i.imgur.com/eMguSjM.png" group-title="Legislative",TV Assembleia Piaui
@@ -388,6 +386,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/tvterceiroanjo.br
 https://echo-tv.mehmetbahar196842.workers.dev/world/tvufop.br
 #EXTINF:-1 tvg-id="TVUniversal.br@SD" tvg-logo="https://i.imgur.com/TIsk5zN.png" group-title="Religious",TV Universal (480p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/tvuniversal.br
+#EXTINF:-1 tvg-id="TVVicosa.br@SD" tvg-logo="https://i.imgur.com/TZF55f9.png" group-title="Entertainment",TV Vicosa (480p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/tvvicosa.br
 #EXTINF:-1 tvg-id="TVVilaReal.br@SD" tvg-logo="https://i.imgur.com/Z1uWe7g.png" group-title="Undefined",TV Vila Real (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/tvvilareal.br
 #EXTINF:-1 tvg-id="TVZoom.br@SD" tvg-logo="https://i.imgur.com/jCGrjf5.png" group-title="Entertainment;News",TV Zoom (720p)

@@ -60,8 +60,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/masterstv.ng
 https://echo-tv.mehmetbahar196842.workers.dev/world/moregracetv.ng
 #EXTINF:-1 tvg-id="NewsCentral.ng@SD" tvg-logo="https://i.imgur.com/qvCgI8N.png" group-title="News",News Central (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/newscentral.ng
-#EXTINF:-1 tvg-id="Nigbati.ng@SD" tvg-logo="" group-title="Culture",Nigbati (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/nigbati.ng
 #EXTINF:-1 tvg-id="OSBCTV.ng@SD" tvg-logo="https://i.imgur.com/lj9WEq8.png" http-referrer="https://odysee.com/" group-title="General",OSBC TV (480p)
 #EXTVLCOPT:http-referrer=https://odysee.com/
 https://echo-tv.mehmetbahar196842.workers.dev/world/osbctv.ng

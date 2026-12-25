@@ -68,6 +68,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/masnetworktelevision.ve
 https://echo-tv.mehmetbahar196842.workers.dev/world/mastalk.ve
 #EXTINF:-1 tvg-id="MAXAnime.ve@SD" tvg-logo="https://i.imgur.com/Oj3hEBh.jpg" group-title="Animation",MAX Anime (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/maxanime.ve
+#EXTINF:-1 tvg-id="MaximaTV.ve@SD" tvg-logo="https://i.imgur.com/HMZRVL5.jpeg" group-title="Entertainment",Maxima TV
+https://echo-tv.mehmetbahar196842.workers.dev/world/maximatv.ve
 #EXTINF:-1 tvg-id="MeridianoTV.ve@SD" tvg-logo="https://i.imgur.com/I6gsUqD.png" group-title="Sports",Meridiano TV (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/meridianotv.ve
 #EXTINF:-1 tvg-id="NortenaTv.ve@HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjxdsPdnBB5hs1XZHDHtf0p8T861Vl1UlHE1ljD_IEtI9KlFtEAYsesMHh8RLuW6nIFLY&usqp=CAU" group-title="Entertainment",Nortena Tv (1080p)
@@ -88,8 +90,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/reformatv.ve
 https://echo-tv.mehmetbahar196842.workers.dev/world/showventv.ve
 #EXTINF:-1 tvg-id="SiembraTV.ve@SD" tvg-logo="https://i.imgur.com/zRX91Xr.png" group-title="General",Siembra TV (Venezuela) (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/siembratv.ve
-#EXTINF:-1 tvg-id="SomosTV.ve@SD" tvg-logo="https://i.imgur.com/jOroeJZ.png" group-title="General",Somos TV (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/somostv.ve
 #EXTINF:-1 tvg-id="SportsMaxNews.ve@SD" tvg-logo="https://i.imgur.com/IjN1Nhm.png" group-title="Sports",SportsMax News (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/sportsmaxnews.ve
 #EXTINF:-1 tvg-id="SunChannel.ve@SD" tvg-logo="https://i.imgur.com/B26qL3e.png" group-title="Travel",Sun Channel (720p)

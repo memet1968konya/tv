@@ -890,6 +890,10 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/datingdisasters.us
 https://echo-tv.mehmetbahar196842.workers.dev/world/daystartv.us
 #EXTINF:-1 tvg-id="DaystarTVEspanol.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Daystar_(2008%E2%80%93present)_unmodified_logo.svg/960px-Daystar_(2008%E2%80%93present)_unmodified_logo.svg.png" group-title="Religious",Daystar TV Espanol (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/daystartvespanol.us
+#EXTINF:-1 tvg-id="DCCouncilHearingRoom120.us@SD" tvg-logo="https://i.imgur.com/8fljC7g.png" group-title="Legislative",DC Council Hearing Room 120 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/dccouncilhearingroom120.us
+#EXTINF:-1 tvg-id="DCC.us@SD" tvg-logo="https://i.imgur.com/YBWbiWZ.png" group-title="Legislative",DCC (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/dcc.us
 #EXTINF:-1 tvg-id="DCCMakingtheTeam.us@SD" tvg-logo="https://images.pluto.tv/channels/5d40855b3fb0855028c99b6f/colorLogoPNG.png" group-title="Entertainment",DCC: Making the Team
 https://echo-tv.mehmetbahar196842.workers.dev/world/dccmakingtheteam.us
 #EXTINF:-1 tvg-id="DePeliculaUS.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/DPel%C3%ADcula_2021.svg/960px-DPel%C3%ADcula_2021.svg.png" group-title="Movies",De Pelicula US (720p)
@@ -954,8 +958,12 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/disneychannel.us
 https://echo-tv.mehmetbahar196842.workers.dev/world/disneyjunior.us
 #EXTINF:-1 tvg-id="DisneyXD.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/2015_Disney_XD_logo.svg/960px-2015_Disney_XD_logo.svg.png" group-title="Kids",Disney XD (United States) (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/disneyxd.us
+#EXTINF:-1 tvg-id="DistrictofColumbiaNetwork.us@SD" tvg-logo="https://i.imgur.com/GGZ8BQ8.png" group-title="Legislative",District of Columbia Network (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/districtofcolumbianetwork.us
 #EXTINF:-1 tvg-id="DiyaTV.us@SD" tvg-logo="https://i.imgur.com/1fC7tqH.png" group-title="General",Diya TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/diyatv.us
+#EXTINF:-1 tvg-id="DKN.us@SD" tvg-logo="https://i.imgur.com/DIau0GB.png" group-title="Education",DKN (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/dkn.us
 #EXTINF:-1 tvg-id="DocMartin.us@CA" tvg-logo="https://images.pluto.tv/channels/62e922f6675f71000736db3b/colorLogoPNG.png" group-title="Series",Doc Martin
 https://echo-tv.mehmetbahar196842.workers.dev/world/docmartin.us
 #EXTINF:-1 tvg-id="DoctorWhoClassic.us@US" tvg-logo="https://i.imgur.com/JIqJQQM.png" group-title="Series",Doctor Who Classic (1080p)

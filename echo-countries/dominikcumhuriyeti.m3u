@@ -247,8 +247,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/navarretetelevision.do
 https://echo-tv.mehmetbahar196842.workers.dev/world/nexxotv.do
 #EXTINF:-1 tvg-id="NitidaTV.do@SD" tvg-logo="https://i.imgur.com/z9JkxcM.png" group-title="Entertainment",Nitida TV (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/nitidatv.do
-#EXTINF:-1 tvg-id="Noticias16.do@SD" tvg-logo="" group-title="News",Noticias 16 (720p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/noticias16.do
 #EXTINF:-1 tvg-id="NotisurTV.do@HD" tvg-logo="https://rdomint.com/images/station/300.jpg" group-title="General",Notisur TV (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/notisurtv.do
 #EXTINF:-1 tvg-id="OEPMTV.do@SD" tvg-logo="https://i.imgur.com/QghtwMB.jpeg" group-title="Travel",OEPM TV (720p)

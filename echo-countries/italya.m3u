@@ -442,6 +442,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/sophiatv.it
 https://echo-tv.mehmetbahar196842.workers.dev/world/sportitalia24.it
 #EXTINF:-1 tvg-id="Sportitalia.it@SD" tvg-logo="https://i.imgur.com/0CJGGgd.png" group-title="Sports",Sportitalia (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/sportitalia.it
+#EXTINF:-1 tvg-id="SportitaliaMotori.it@SD" tvg-logo="https://i.imgur.com/hu56Ya5.png" group-title="Sports",Sportitalia Motori (720p) [Geo-blocked]
+https://echo-tv.mehmetbahar196842.workers.dev/world/sportitaliamotori.it
 #EXTINF:-1 tvg-id="SportitaliaSolocalcio.it@SD" tvg-logo="https://i.imgur.com/hu56Ya5.png" group-title="Sports",Sportitalia Solocalcio (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/sportitaliasolocalcio.it
 #EXTINF:-1 tvg-id="Stereo5TV.it@SD" tvg-logo="https://i.imgur.com/sCDcYFW.png" group-title="Undefined",Stereo 5 TV (720p)
