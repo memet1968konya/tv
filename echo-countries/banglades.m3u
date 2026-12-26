@@ -9,6 +9,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/channels.bd
 https://echo-tv.mehmetbahar196842.workers.dev/world/ekhontv.bd
 #EXTINF:-1 tvg-id="EkusheyTV.bd@SD" tvg-logo="https://i.imgur.com/lRpkGHj.png" group-title="News",Ekushey TV (480p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/ekusheytv.bd
+#EXTINF:-1 tvg-id="M3UWorld4K.bd@HD" tvg-logo="https://i.imgur.com/9V6lrgV.png" group-title="Documentary;Relax",M3U World 4K (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/m3uworld4k.bd
 #EXTINF:-1 tvg-id="MadaniChannelBangla.bd@SD" tvg-logo="https://i.imgur.com/vIJTVia.png" group-title="Religious",Madani Channel Bangla (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/madanichannelbangla.bd
 #EXTINF:-1 tvg-id="MatribhumiTV.bd@HD" tvg-logo="https://www.jagobd.com/wp-content/uploads/2024/10/matribhumi.jpg" group-title="Undefined",Matribhumi TV (720p)

@@ -114,7 +114,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/britasiatv.uk
 https://echo-tv.mehmetbahar196842.workers.dev/world/canaf54tv.uk
 #EXTINF:-1 tvg-id="CartoonNetwork.uk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="Animation;Kids",Cartoon Network (United Kingdom) (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/cartoonnetwork.uk
-#EXTINF:-1 tvg-id="CartoonNetworkCEE.uk@Hungary" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="Animation;Kids",Cartoon Network CEE
+#EXTINF:-1 tvg-id="CartoonNetworkCEE.uk@Hungary" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="Animation;Kids",Cartoon Network CEE (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/cartoonnetworkcee.uk
 #EXTINF:-1 tvg-id="CartoonNetworkMENA.uk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="Animation;Kids",Cartoon Network MENA (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/cartoonnetworkmena.uk
@@ -148,7 +148,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/cnbcuk.uk
 https://echo-tv.mehmetbahar196842.workers.dev/world/comedycentral.uk
 #EXTINF:-1 tvg-id="CrimePlusInvestigationCEE.uk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4d/Crime_%2B_Investigation_Logo_10.2019.svg" group-title="Entertainment",Crime + Investigation CEE
 https://echo-tv.mehmetbahar196842.workers.dev/world/crimeplusinvestigationcee.uk
-#EXTINF:-1 tvg-id="DAZN1.uk@Spain" tvg-logo="https://i.imgur.com/2Z2EmZF.png" group-title="Sports",DAZN 1 Spain
+#EXTINF:-1 tvg-id="DAZN1.uk@Spain" tvg-logo="https://i.imgur.com/2Z2EmZF.png" group-title="Sports",DAZN 1 Spain (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/dazn1.uk
 #EXTINF:-1 tvg-id="DAZN3.uk@Spain" tvg-logo="https://i.imgur.com/2rXsq2m.png" group-title="Sports",DAZN 3 Spain (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/dazn3.uk

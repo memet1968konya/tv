@@ -113,13 +113,11 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/mhz.ca
 https://echo-tv.mehmetbahar196842.workers.dev/world/montrealgreektv.ca
 #EXTINF:-1 tvg-id="MovieMusicbyStingray.ca@HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2CSpCdAxnLpqebMLZh6h7vMPk6LYpdqkVHA&s" group-title="Music",Movie Music by Stingray (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/moviemusicbystingray.ca
-#EXTINF:-1 tvg-id="NACTV.ca@SD" tvg-logo="https://i.imgur.com/FzM95rH.png" group-title="General",NACTV
-https://echo-tv.mehmetbahar196842.workers.dev/world/nactv.ca
 #EXTINF:-1 tvg-id="NatureTime.ca@AU" tvg-logo="https://i.imgur.com/72JmyjM.png" group-title="Documentary",NatureTime AU (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/naturetime.ca
 #EXTINF:-1 tvg-id="NBATVCanada.ca@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/a/a4/NBA_TV_Canada_2020.png" group-title="Sports",NBA TV Canada (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/nbatvcanada.ca
-#EXTINF:-1 tvg-id="NTV.ca@CJONDT" tvg-logo="https://i.imgur.com/KQtQg5y.png" group-title="General",NTV (Canada) CJON-DT (480p)
+#EXTINF:-1 tvg-id="NTV.ca@CJONDT" tvg-logo="https://i.imgur.com/KQtQg5y.png" group-title="General",NTV (Canada) (480p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/ntv.ca
 #EXTINF:-1 tvg-id="NTVPlus.ca@SD" tvg-logo="https://i.imgur.com/YEUhPBv.png" group-title="Undefined",NTV+
 https://echo-tv.mehmetbahar196842.workers.dev/world/ntvplus.ca

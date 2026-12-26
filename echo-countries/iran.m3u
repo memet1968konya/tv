@@ -35,7 +35,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/assirattv.ir
 https://echo-tv.mehmetbahar196842.workers.dev/world/atraktv.ir
 #EXTINF:-1 tvg-id="AtrinaTV.ir@SD" tvg-logo="" group-title="Undefined",Atrina TV
 https://echo-tv.mehmetbahar196842.workers.dev/world/atrinatv.ir
-#EXTINF:-1 tvg-id="AVAFamily.ir@SD" tvg-logo="" group-title="Family",AVA Family
+#EXTINF:-1 tvg-id="AVAFamily.ir@SD" tvg-logo="" group-title="Family",AVA Family (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/avafamily.ir
 #EXTINF:-1 tvg-id="AVASeries.ir@SD" tvg-logo="https://i.imgur.com/8AfAfZE.png" group-title="Series",AVA Series
 https://echo-tv.mehmetbahar196842.workers.dev/world/avaseries.ir
@@ -220,7 +220,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/westazerbaijantv.ir
 https://echo-tv.mehmetbahar196842.workers.dev/world/wisehumantv.ir
 #EXTINF:-1 tvg-id="YazdTV.ir@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Yazd_taban.svg/960px-Yazd_taban.svg.png" group-title="Undefined",Yazd TV (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/yazdtv.ir
-#EXTINF:-1 tvg-id="YourTimeTV.ir@SD" tvg-logo="https://i.imgur.com/X38vWJ1.png" group-title="Entertainment",YourTime TV
+#EXTINF:-1 tvg-id="YourTimeTV.ir@SD" tvg-logo="https://i.imgur.com/X38vWJ1.png" group-title="Entertainment",YourTime TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/yourtimetv.ir
 #EXTINF:-1 tvg-id="ZagrosTV.ir@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/e/e4/Kermanshah_Zaghros.svg/960px-Kermanshah_Zaghros.svg.png" group-title="General",Zagros TV (Iran) (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/zagrostv.ir

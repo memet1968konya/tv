@@ -53,8 +53,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/dltv13.th
 https://echo-tv.mehmetbahar196842.workers.dev/world/dltv14.th
 #EXTINF:-1 tvg-id="DLTV15.th@SD" tvg-logo="https://i.imgur.com/onJi2b6.png" group-title="Education",DLTV 15 (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/dltv15.th
-#EXTINF:-1 tvg-id="DopaChannel.th@SD" tvg-logo="https://i.imgur.com/Z9vxti4.png" group-title="General",Dopa Channel
-https://echo-tv.mehmetbahar196842.workers.dev/world/dopachannel.th
 #EXTINF:-1 tvg-id="DramaChannel.th@SD" tvg-logo="https://i.imgur.com/ill1Ux6.png" group-title="Series",Drama Channel (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/dramachannel.th
 #EXTINF:-1 tvg-id="ETV.th@SD" tvg-logo="https://i.imgur.com/HTnQGcs.png" group-title="Education",ETV (Thailand) (1080p)

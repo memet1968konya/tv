@@ -154,7 +154,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/mastertv.pe
 https://echo-tv.mehmetbahar196842.workers.dev/world/mediatv.pe
 #EXTINF:-1 tvg-id="MegaTVJaen.pe@SD" tvg-logo="https://i.imgur.com/zK1YcpJ.png" group-title="General",Mega TV Jaen (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/megatvjaen.pe
-#EXTINF:-1 tvg-id="MetropolitanadelCuzco.pe@SD" tvg-logo="https://i.imgur.com/0B04qgM.png" group-title="Music",Metropolitana del Cuzco
+#EXTINF:-1 tvg-id="MetropolitanadelCuzco.pe@SD" tvg-logo="https://i.imgur.com/0B04qgM.png" group-title="Music",Metropolitana del Cuzco (768p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/metropolitanadelcuzco.pe
 #EXTINF:-1 tvg-id="MielTV.pe@SD" tvg-logo="https://i.imgur.com/dPSFrCs.png" group-title="Music",Miel TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/mieltv.pe
@@ -267,8 +267,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/teleselva.pe
 https://echo-tv.mehmetbahar196842.workers.dev/world/telesystemtv.pe
 #EXTINF:-1 tvg-id="TelevisionTarapoto.pe@SD" tvg-logo="https://i.imgur.com/Dzen7sh.png" group-title="General",Television Tarapoto (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/televisiontarapoto.pe
-#EXTINF:-1 tvg-id="TeveEmpresa.pe@SD" tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/04/07/02/1775503150878/c34840061c94_480_270.png" group-title="General",Teve Empresa (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/teveempresa.pe
 #EXTINF:-1 tvg-id="Tevesur.pe@SD" tvg-logo="https://i.imgur.com/LcZ2Hhd.jpeg" group-title="General",Tevesur (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/tevesur.pe
 #EXTINF:-1 tvg-id="TopLatinoTV.pe@SD" tvg-logo="https://i.imgur.com/VRl8nPZ.png" group-title="Music",Top Latino TV

@@ -99,7 +99,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/peacetvchinese.ae
 https://echo-tv.mehmetbahar196842.workers.dev/world/peacetvenglish.ae
 #EXTINF:-1 tvg-id="PeaceTVUrdu.ae@SD" tvg-logo="https://github.com/fawazahmed0/tiger/raw/master/peace/urdu.jpg" group-title="Religious",Peace TV Urdu (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/peacetvurdu.ae
-#EXTINF:-1 tvg-id="PMC.ae@SD" tvg-logo="https://i.imgur.com/AbrHI7K.png" group-title="Music",PMC
+#EXTINF:-1 tvg-id="PMC.ae@SD" tvg-logo="https://i.imgur.com/AbrHI7K.png" group-title="Music",PMC (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/pmc.ae
 #EXTINF:-1 tvg-id="PMCRoyale.ae@SD" tvg-logo="" group-title="Music",PMC Royale (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/pmcroyale.ae
@@ -128,7 +128,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/starmoviesmiddleeast.ae
 https://echo-tv.mehmetbahar196842.workers.dev/world/starworldmiddleeast.ae
 #EXTINF:-1 tvg-id="WatarRadio.ae@SD" tvg-logo="https://sbauae.faulio.com/storage/mediagallery/d2/ad/fullhd_48adf2291d08266c05ed1b0c24f326c86b1095b7.png" group-title="Undefined",Watar Radio (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/watarradio.ae
-#EXTINF:-1 tvg-id="ZeeAflam.ae@SD" tvg-logo="https://i.imgur.com/ZxknutA.png" group-title="Movies",Zee Aflam (1080p) [Geo-blocked]
+#EXTINF:-1 tvg-id="ZeeAflam.ae@SD" tvg-logo="https://i.imgur.com/ZxknutA.png" group-title="Movies",Zee Aflam (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/zeeaflam.ae
 #EXTINF:-1 tvg-id="ZeeAlwan.ae@SD" tvg-logo="https://i.imgur.com/OLuCox7.png" group-title="Entertainment;Series",Zee Alwan (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/zeealwan.ae

@@ -38,7 +38,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/antenastars.ro
 https://echo-tv.mehmetbahar196842.workers.dev/world/antenaplayevents.ro
 #EXTINF:-1 tvg-id="AntenaSport.ro@SD" tvg-logo="https://cdn.as.ro/wp-content/themes/antenasport/images/icons-as/as.svg" group-title="Sports",AntenaSport
 https://echo-tv.mehmetbahar196842.workers.dev/world/antenasport.ro
-#EXTINF:-1 tvg-id="ArdealTV.ro@SD" tvg-logo="https://i.imgur.com/5XwtFKd.png" group-title="General",Ardeal TV
+#EXTINF:-1 tvg-id="ArdealTV.ro@SD" tvg-logo="https://i.imgur.com/5XwtFKd.png" group-title="General",Ardeal TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/ardealtv.ro
 #EXTINF:-1 tvg-id="ArgesTV.ro@SD" tvg-logo="https://i.imgur.com/qufz6nk.png" group-title="General",Arges TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/argestv.ro
@@ -400,7 +400,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/tvrtargumures.ro
 https://echo-tv.mehmetbahar196842.workers.dev/world/tvrtimisoara.ro
 #EXTINF:-1 tvg-id="TVSat.ro@SD" tvg-logo="https://i.imgur.com/54GHZMv.png" group-title="Undefined",TVSat (576p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/tvsat.ro
-#EXTINF:-1 tvg-id="UTV.ro@SD" tvg-logo="https://i.imgur.com/aBdz9IT.png" group-title="Undefined",UTV (Romania) (576i)
+#EXTINF:-1 tvg-id="UTV.ro@SD" tvg-logo="https://i.imgur.com/aBdz9IT.png" group-title="Undefined",UTV (Romania) (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/utv.ro
 #EXTINF:-1 tvg-id="ViasatKino.ro@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/0f/Viasat_Kino_2025.svg/revision/latest?cb=20250506205346" group-title="Movies",Viasat Kino (Romania) (576i)
 https://echo-tv.mehmetbahar196842.workers.dev/world/viasatkino.ro

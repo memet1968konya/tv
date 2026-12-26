@@ -1,11 +1,11 @@
 {
-  "total": 9751,
+  "total": 9767,
   "items": [
     {
       "cc": "us",
       "name": "ABD",
       "slug": "abd",
-      "count": 1641
+      "count": 1643
     },
     {
       "cc": "af",
@@ -17,7 +17,7 @@
       "cc": "de",
       "name": "Almanya",
       "slug": "almanya",
-      "count": 240
+      "count": 241
     },
     {
       "cc": "ad",
@@ -71,7 +71,7 @@
       "cc": "az",
       "name": "Azerbaycan",
       "slug": "azerbaycan",
-      "count": 7
+      "count": 19
     },
     {
       "cc": "bs",
@@ -89,7 +89,7 @@
       "cc": "bd",
       "name": "Bangladeş",
       "slug": "banglades",
-      "count": 13
+      "count": 14
     },
     {
       "cc": "bb",
@@ -155,7 +155,7 @@
       "cc": "br",
       "name": "Brezilya",
       "slug": "brezilya",
-      "count": 205
+      "count": 204
     },
     {
       "cc": "vg",
@@ -227,7 +227,7 @@
       "cc": "cn",
       "name": "Çin",
       "slug": "cin",
-      "count": 148
+      "count": 147
     },
     {
       "cc": "hk",
@@ -269,13 +269,13 @@
       "cc": "sv",
       "name": "El Salvador",
       "slug": "elsalvador",
-      "count": 30
+      "count": 31
     },
     {
       "cc": "id",
       "name": "Endonezya",
       "slug": "endonezya",
-      "count": 106
+      "count": 110
     },
     {
       "cc": "er",
@@ -413,7 +413,7 @@
       "cc": "in",
       "name": "Hindistan",
       "slug": "hindistan",
-      "count": 761
+      "count": 762
     },
     {
       "cc": "nl",
@@ -431,7 +431,7 @@
       "cc": "iq",
       "name": "Irak",
       "slug": "irak",
-      "count": 53
+      "count": 52
     },
     {
       "cc": "ir",
@@ -473,7 +473,7 @@
       "cc": "it",
       "name": "İtalya",
       "slug": "italya",
-      "count": 286
+      "count": 287
     },
     {
       "cc": "is",
@@ -509,7 +509,7 @@
       "cc": "ca",
       "name": "Kanada",
       "slug": "kanada",
-      "count": 120
+      "count": 119
     },
     {
       "cc": "me",
@@ -569,7 +569,7 @@
       "cc": "cd",
       "name": "Kongo - Kinşasa",
       "slug": "kongokinsasa",
-      "count": 16
+      "count": 15
     },
     {
       "cc": "xk",
@@ -797,13 +797,13 @@
       "cc": "py",
       "name": "Paraguay",
       "slug": "paraguay",
-      "count": 48
+      "count": 47
     },
     {
       "cc": "pe",
       "name": "Peru",
       "slug": "peru",
-      "count": 171
+      "count": 170
     },
     {
       "cc": "pl",
@@ -965,7 +965,7 @@
       "cc": "th",
       "name": "Tayland",
       "slug": "tayland",
-      "count": 68
+      "count": 67
     },
     {
       "cc": "tw",
@@ -995,7 +995,7 @@
       "cc": "tr",
       "name": "Türkiye",
       "slug": "turkiye",
-      "count": 167
+      "count": 168
     },
     {
       "cc": "tm",

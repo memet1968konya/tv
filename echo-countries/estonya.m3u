@@ -38,7 +38,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/vantagebase.ee
 https://echo-tv.mehmetbahar196842.workers.dev/world/vantageclassic.ee
 #EXTINF:-1 tvg-id="VantageDance.ee@HD" tvg-logo="https://vantagetv.ee/vantage_dance.png" group-title="Music",Vantage Dance (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/vantagedance.ee
-#EXTINF:-1 tvg-id="VantageMusic.ee@HD" tvg-logo="https://vantagetv.ee/vantage_music.png" group-title="Music",Vantage Music (720p) [Geo-blocked]
+#EXTINF:-1 tvg-id="VantageMusic.ee@HD" tvg-logo="https://vantagetv.ee/vantage_music.png" group-title="Music",Vantage Music (1080p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/world/vantagemusic.ee
 #EXTINF:-1 tvg-id="VantageRock.ee@HD" tvg-logo="https://vantagetv.ee/vantage_rock.png" group-title="Music",Vantage Rock (720p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/world/vantagerock.ee

@@ -48,7 +48,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/discoverpakistan.pk
 https://echo-tv.mehmetbahar196842.workers.dev/world/dunyanews.pk
 #EXTINF:-1 tvg-id="ExpressEntertainment.pk@SD" tvg-logo="https://i.imgur.com/rgHbb8W.png" group-title="Entertainment",Express Entertainment (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/expressentertainment.pk
-#EXTINF:-1 tvg-id="FalakTV.pk@SD" tvg-logo="https://i.imgur.com/2TqlNsI.png" group-title="Entertainment",Falak TV
+#EXTINF:-1 tvg-id="FalakTV.pk@SD" tvg-logo="https://i.imgur.com/2TqlNsI.png" group-title="Entertainment",Falak TV (480p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/falaktv.pk
 #EXTINF:-1 tvg-id="FazalTV.pk@SD" tvg-logo="https://i.imgur.com/c0fvKia.png" group-title="Religious",Fazal TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/fazaltv.pk

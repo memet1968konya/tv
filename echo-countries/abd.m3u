@@ -1188,6 +1188,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/fyi.us
 https://echo-tv.mehmetbahar196842.workers.dev/world/g10tv.us
 #EXTINF:-1 tvg-id="Galavision.us@EastHD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Galavision_Logo_2024.svg/960px-Galavision_Logo_2024.svg.png" group-title="General",Galavision East HD (1080p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/world/galavision.us
+#EXTINF:-1 tvg-id="GalvestonCountyTV.us@SD" tvg-logo="https://i.imgur.com/uzjuxdI.png" group-title="Legislative",Galveston County TV (720p) [Not 24/7]
+https://echo-tv.mehmetbahar196842.workers.dev/world/galvestoncountytv.us
 #EXTINF:-1 tvg-id="GalxyTV.us@SD" tvg-logo="https://i.imgur.com/7gZlQDn.png" group-title="Entertainment",Galxy TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/galxytv.us
 #EXTINF:-1 tvg-id="GameShowCentral.us@SD" tvg-logo="https://i.imgur.com/Uuc5h1s.png" group-title="Entertainment",Game Show Central (1080p)
@@ -1535,8 +1537,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/kvtndt251.us
 https://echo-tv.mehmetbahar196842.workers.dev/world/la36.us
 #EXTINF:-1 tvg-id="LACityView35.us@SD" tvg-logo="https://i.imgur.com/3PnD83G.png" group-title="Legislative",LA CityView 35 (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/lacityview35.us
-#EXTINF:-1 tvg-id="LaQueBuenaAtlanta.us@SD" tvg-logo="https://iili.io/JysD2a4.png" group-title="Music",La Que Buena Atlanta
-https://echo-tv.mehmetbahar196842.workers.dev/world/laquebuenaatlanta.us
 #EXTINF:-1 tvg-id="LaRosadeGuadalupe.us@SD" tvg-logo="https://i.imgur.com/tK9zOgo.png" group-title="Series",La Rosa de Guadalupe (576p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/larosadeguadalupe.us
 #EXTINF:-1 tvg-id="LacrosseTV.us@SD" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_m_xSJFydxZ9QBU-85OuchjmzS0Bo0_Tukmk7to8hBfyl8=s512-c-k-c0x00ffffff-no-rj" group-title="Sports",Lacrosse TV (720p)
@@ -2144,6 +2144,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/pickleballtv.us
 https://echo-tv.mehmetbahar196842.workers.dev/world/pixltv.us
 #EXTINF:-1 tvg-id="Placid.us@EastHD" tvg-logo="https://static.wikitide.net/indietvwiki/0/03/Placid_(2026).svg" group-title="Animation",Placid (1080p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/placid.us
+#EXTINF:-1 tvg-id="PleasantProgrammingTheRobotMeditationChannel.us@HD" tvg-logo="https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp" group-title="Music;Relax",Pleasant Programming – The Robot Meditation Channel (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/pleasantprogrammingtherobotmeditationchannel.us
 #EXTINF:-1 tvg-id="PlutoClassicMovieWesterns.us@CA" tvg-logo="https://images.pluto.tv/channels/66dad50215d2c60008d7afbd/colorLogoPNG.png" group-title="Movies;Series",Pluto Classic Movie Westerns
 https://echo-tv.mehmetbahar196842.workers.dev/world/plutoclassicmoviewesterns.us
 #EXTINF:-1 tvg-id="PlutoTVALaMexicana.us@LatAm" tvg-logo="https://images.pluto.tv/channels/5dfcde52d28b09000a42d7a2/colorLogoPNG.png" group-title="Movies",Pluto TV A La Mexicana
@@ -3083,6 +3085,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/tvswesternmovie.us
 https://echo-tv.mehmetbahar196842.workers.dev/world/tvswomensports.us
 #EXTINF:-1 tvg-id="TVSAGovernmentChannel.us@SD" tvg-logo="https://i.imgur.com/3Om5TUc.png" group-title="Legislative",TVSA Government Channel (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/tvsagovernmentchannel.us
+#EXTINF:-1 tvg-id="TVSAPublicChannel.us@SD" tvg-logo="https://i.imgur.com/3Om5TUc.png" group-title="General",TVSA Public Channel (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/tvsapublicchannel.us
 #EXTINF:-1 tvg-id="UCTV.us@SD" tvg-logo="https://i.imgur.com/ehMz9T5.png" group-title="Education",UCTV (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/uctv.us
 #EXTINF:-1 tvg-id="UNWebTV.us@SD" tvg-logo="https://i.imgur.com/UcAwBep.png" group-title="News",UN Web TV (540p)

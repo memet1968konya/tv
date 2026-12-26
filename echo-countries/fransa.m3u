@@ -226,7 +226,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/mdl.fr
 https://echo-tv.mehmetbahar196842.workers.dev/world/melody.fr
 #EXTINF:-1 tvg-id="Mezzo.fr@SD" tvg-logo="https://i.imgur.com/auNdGeW.png" group-title="Music",Mezzo (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/mezzo.fr
-#EXTINF:-1 tvg-id="MGGTV.fr@SD" tvg-logo="https://i.imgur.com/TFXXcIB.png" group-title="Sports",MGG TV
+#EXTINF:-1 tvg-id="MGGTV.fr@SD" tvg-logo="https://i.imgur.com/TFXXcIB.png" group-title="Sports",MGG TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/mggtv.fr
 #EXTINF:-1 tvg-id="MonteCarloDigitalTelevision.fr@HD" tvg-logo="https://i.imgur.com/99h8F1y.jpeg" group-title="Lifestyle",Monte Carlo Digital Television (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/montecarlodigitaltelevision.fr
@@ -316,7 +316,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/rmcstory.fr
 https://echo-tv.mehmetbahar196842.workers.dev/world/rtfrance.fr
 #EXTINF:-1 tvg-id="ScienceVieTV.fr@SD" tvg-logo="https://i.imgur.com/9ELsSMI.png" group-title="Science",Science & Vie TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/sciencevietv.fr
-#EXTINF:-1 tvg-id="SciFi.fr@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d1/SciFi_2026.svg" group-title="Entertainment",SciFi
+#EXTINF:-1 tvg-id="SciFi.fr@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d1/SciFi_2026.svg" group-title="Entertainment",SciFi (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/scifi.fr
 #EXTINF:-1 tvg-id="ScreamIN.fr@SD" tvg-logo="https://i.imgur.com/tGmKbil.png" group-title="Movies",ScreamIN (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/screamin.fr
@@ -475,7 +475,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/viatelepaese.fr
 https://echo-tv.mehmetbahar196842.workers.dev/world/vosgestv.fr
 #EXTINF:-1 tvg-id="W9.fr@SD" tvg-logo="https://i.imgur.com/reYeMuE.png" group-title="Entertainment",W9 (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/w9.fr
-#EXTINF:-1 tvg-id="WarnerTV.fr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Warner2018LA.png/960px-Warner2018LA.png" group-title="Movies",Warner TV (France)
+#EXTINF:-1 tvg-id="WarnerTV.fr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Warner2018LA.png/960px-Warner2018LA.png" group-title="Movies",Warner TV (France) (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/warnertv.fr
 #EXTINF:-1 tvg-id="zenith.fr@HD" tvg-logo="https://znth.tv/images/logo.png" group-title="Culture;General",zenith (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/zenith.fr

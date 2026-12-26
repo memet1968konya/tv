@@ -47,7 +47,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/fomo.il
 https://echo-tv.mehmetbahar196842.workers.dev/world/foody.il
 #EXTINF:-1 tvg-id="FreeTVComedy2.il@SD" tvg-logo="https://cms.freetv.tv/uploads/freetvcomedy_6415d26723.webp" group-title="Entertainment",FreeTV Comedy 2
 https://echo-tv.mehmetbahar196842.workers.dev/world/freetvcomedy2.il
-#EXTINF:-1 tvg-id="FreeTVComedy.il@SD" tvg-logo="https://cms.freetv.tv/uploads/comedy_13a7ab94fb.webp" group-title="Entertainment",FreeTV Comedy
+#EXTINF:-1 tvg-id="FreeTVComedy.il@SD" tvg-logo="https://cms.freetv.tv/uploads/comedy_13a7ab94fb.webp" group-title="Entertainment",FreeTV Comedy (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/freetvcomedy.il
 #EXTINF:-1 tvg-id="FreeTVDoco.il@SD" tvg-logo="https://cms.freetv.tv/uploads/doco_921225597b.webp" group-title="Undefined",FreeTV Doco
 https://echo-tv.mehmetbahar196842.workers.dev/world/freetvdoco.il
@@ -55,7 +55,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/freetvdoco.il
 https://echo-tv.mehmetbahar196842.workers.dev/world/freetvdrama.il
 #EXTINF:-1 tvg-id="FreeTVFood.il@SD" tvg-logo="https://cms.freetv.tv/uploads/food_ce2f05de9f.webp" group-title="Undefined",FreeTV Food
 https://echo-tv.mehmetbahar196842.workers.dev/world/freetvfood.il
-#EXTINF:-1 tvg-id="FreeTVLifestyle.il@SD" tvg-logo="https://cms.freetv.tv/uploads/lifestyle_139fcc1577.webp" group-title="Lifestyle",FreeTV Lifestyle
+#EXTINF:-1 tvg-id="FreeTVLifestyle.il@SD" tvg-logo="https://cms.freetv.tv/uploads/lifestyle_139fcc1577.webp" group-title="Lifestyle",FreeTV Lifestyle (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/freetvlifestyle.il
 #EXTINF:-1 tvg-id="FreeTVMovies10Stars.il@SD" tvg-logo="https://antifriz.tv/storage/images/channel_logos/eea82b9c9355872e3b5d457aee38184c.png" group-title="Movies",FreeTV Movies 10 Stars
 https://echo-tv.mehmetbahar196842.workers.dev/world/freetvmovies10stars.il
@@ -63,21 +63,21 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/freetvmovies10stars.il
 https://echo-tv.mehmetbahar196842.workers.dev/world/freetvmoviesaction.il
 #EXTINF:-1 tvg-id="FreeTVMoviesComedy.il@SD" tvg-logo="https://cms.freetv.tv/uploads/movies_comedy_08ad949d19.webp" group-title="Movies",FreeTV Movies Comedy
 https://echo-tv.mehmetbahar196842.workers.dev/world/freetvmoviescomedy.il
-#EXTINF:-1 tvg-id="FreeTVMoviesDrama.il@SD" tvg-logo="https://cms.freetv.tv/uploads/movies_drama_a61206165b.webp" group-title="Movies",FreeTV Movies Drama
+#EXTINF:-1 tvg-id="FreeTVMoviesDrama.il@SD" tvg-logo="https://cms.freetv.tv/uploads/movies_drama_a61206165b.webp" group-title="Movies",FreeTV Movies Drama (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/freetvmoviesdrama.il
 #EXTINF:-1 tvg-id="FreeTVMoviesFamily.il@SD" tvg-logo="https://cms.freetv.tv/uploads/movies_family_dba8c5d33e.png" group-title="Movies",FreeTV Movies Family
 https://echo-tv.mehmetbahar196842.workers.dev/world/freetvmoviesfamily.il
 #EXTINF:-1 tvg-id="FreeTVMoviesFeelGood.il@SD" tvg-logo="https://antifriz.tv/storage/images/channel_logos/a120d1faf7d9b1335944a248a25844bf.png" group-title="Movies",FreeTV Movies Feel Good
 https://echo-tv.mehmetbahar196842.workers.dev/world/freetvmoviesfeelgood.il
-#EXTINF:-1 tvg-id="FreeTVMoviesHorror.il@SD" tvg-logo="https://cms.freetv.tv/uploads/movies_horror_c9da326579.webp" group-title="Movies",FreeTV Movies Horror
+#EXTINF:-1 tvg-id="FreeTVMoviesHorror.il@SD" tvg-logo="https://cms.freetv.tv/uploads/movies_horror_c9da326579.webp" group-title="Movies",FreeTV Movies Horror (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/freetvmovieshorror.il
-#EXTINF:-1 tvg-id="FreeTVMoviesIsraeli.il@SD" tvg-logo="https://cms.freetv.tv/uploads/movies_israeli_cba89b2f95.webp" group-title="Movies",FreeTV Movies Israeli
+#EXTINF:-1 tvg-id="FreeTVMoviesIsraeli.il@SD" tvg-logo="https://cms.freetv.tv/uploads/movies_israeli_cba89b2f95.webp" group-title="Movies",FreeTV Movies Israeli (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/freetvmoviesisraeli.il
 #EXTINF:-1 tvg-id="FreeTVMoviesRomantic.il@SD" tvg-logo="https://cms.freetv.tv/uploads/movie_romance_ad8b023d3f.webp" group-title="Movies",FreeTV Movies Romantic
 https://echo-tv.mehmetbahar196842.workers.dev/world/freetvmoviesromantic.il
 #EXTINF:-1 tvg-id="FreeTVMoviesThriller.il@SD" tvg-logo="https://cms.freetv.tv/uploads/tvthriller_679621a6ed.png" group-title="Movies",FreeTV Movies Thriller
 https://echo-tv.mehmetbahar196842.workers.dev/world/freetvmoviesthriller.il
-#EXTINF:-1 tvg-id="FreeTVMusic.il@SD" tvg-logo="https://cms.freetv.tv/uploads/freetvmusic_b9f76bbef8.webp" group-title="Undefined",FreeTV Music
+#EXTINF:-1 tvg-id="FreeTVMusic.il@SD" tvg-logo="https://cms.freetv.tv/uploads/freetvmusic_b9f76bbef8.webp" group-title="Undefined",FreeTV Music (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/freetvmusic.il
 #EXTINF:-1 tvg-id="FreeTVSeriesGlobal.il@SD" tvg-logo="https://cms.freetv.tv/uploads/series_global_0b4913dd85.webp" group-title="Series",FreeTV Series Global
 https://echo-tv.mehmetbahar196842.workers.dev/world/freetvseriesglobal.il

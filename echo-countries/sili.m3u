@@ -79,7 +79,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/chinachannel.cl
 https://echo-tv.mehmetbahar196842.workers.dev/world/chocolatefm.cl
 #EXTINF:-1 tvg-id="CiudadanoRadio.cl@SD" tvg-logo="https://cdn.m3u.cl/logo/1655_Ciudadano_Radio.png" group-title="General",Ciudadano Radio (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/ciudadanoradio.cl
-#EXTINF:-1 tvg-id="ClubTV.cl@SD" tvg-logo="https://i.imgur.com/6fmQLF8.png" group-title="Undefined",Club TV (720p)
+#EXTINF:-1 tvg-id="ClubTV.cl@SD" tvg-logo="https://i.imgur.com/6fmQLF8.png" group-title="Undefined",Club TV (Chile) (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/clubtv.cl
 #EXTINF:-1 tvg-id="ConcepcionTV.cl@SD" tvg-logo="https://i.imgur.com/9k0yAxj.jpeg" group-title="General",Concepcion TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/concepciontv.cl

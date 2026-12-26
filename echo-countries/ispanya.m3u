@@ -66,7 +66,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/alcarriatv.es
 https://echo-tv.mehmetbahar196842.workers.dev/world/almeria24htv.es
 #EXTINF:-1 tvg-id="AMCBreak.es@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/d3/AMC_Break_Print.svg/revision/latest/scale-to-width-down/512" group-title="Entertainment",AMC Break (540p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/amcbreak.es
-#EXTINF:-1 tvg-id="AMCLiving.es@SD" tvg-logo="https://i.ibb.co/VRP6BnZ/AMC-Living.png" group-title="Lifestyle;Travel",AMC Living
+#EXTINF:-1 tvg-id="AMCLiving.es@SD" tvg-logo="https://i.ibb.co/VRP6BnZ/AMC-Living.png" group-title="Lifestyle;Travel",AMC Living (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/amcliving.es
 #EXTINF:-1 tvg-id="AnimeVision.es@SD" tvg-logo="https://i.imgur.com/pUpKznl.png" group-title="Animation",Anime Vision (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/animevision.es
@@ -414,7 +414,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/rtvccardedeu.es
 https://echo-tv.mehmetbahar196842.workers.dev/world/saltelevisioncadiz.es
 #EXTINF:-1 tvg-id="SolMusica.es@SD" tvg-logo="https://i.imgur.com/rbJrmPw.png" group-title="Music",Sol Musica (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/solmusica.es
-#EXTINF:-1 tvg-id="Somos.es@SD" tvg-logo="https://i.imgur.com/xAyOKCB.png" group-title="Movies",Somos
+#EXTINF:-1 tvg-id="Somos.es@SD" tvg-logo="https://i.imgur.com/xAyOKCB.png" group-title="Movies",Somos (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/somos.es
 #EXTINF:-1 tvg-id="SpektraTV.es@SD" tvg-logo="https://i.imgur.com/0zCt8e4.png" group-title="Music",SpektraTV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/spektratv.es
@@ -474,7 +474,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/televisioncanaria.es
 https://echo-tv.mehmetbahar196842.workers.dev/world/televisionconsciente.es
 #EXTINF:-1 tvg-id="TelevisiondeSanVicente.es@SD" tvg-logo="https://i.imgur.com/oLnrf0d.png" group-title="General",Television de San Vicente (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/televisiondesanvicente.es
-#EXTINF:-1 tvg-id="TenerifePlusTV.es@Main" tvg-logo="https://www.tenerifeplus.tv/assets/logo/tfplus.svg" group-title="General",Tenerife Plus TV
+#EXTINF:-1 tvg-id="TenerifePlusTV.es@Main" tvg-logo="https://www.tenerifeplus.tv/assets/logo/tfplus.svg" group-title="General",Tenerife Plus TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/tenerifeplustv.es
 #EXTINF:-1 tvg-id="TitoTV.es@HD" tvg-logo="https://tvomix.com/Logos/Titotv.png" group-title="Music",Tito TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/titotv.es
@@ -543,7 +543,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/universtv.es
 https://echo-tv.mehmetbahar196842.workers.dev/world/urolatelebista.es
 #EXTINF:-1 tvg-id="VentdelnordTV.es@SD" tvg-logo="https://i.imgur.com/6sUkVOd.png" group-title="General",Ventdelnord TV (480p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/ventdelnordtv.es
-#EXTINF:-1 tvg-id="VinTV.es@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Logo_de_VinTV.png/960px-Logo_de_VinTV.png" group-title="Series",VinTV
+#EXTINF:-1 tvg-id="VinTV.es@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Logo_de_VinTV.png/960px-Logo_de_VinTV.png" group-title="Series",VinTV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/vintv.es
 #EXTINF:-1 tvg-id="VinxTV.es@SD" tvg-logo="https://i.imgur.com/6EGV2eo.png" group-title="Sports",Vinx TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/vinxtv.es
@@ -555,7 +555,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/vision6tv.es
 https://echo-tv.mehmetbahar196842.workers.dev/world/votvvallesoriental.es
 #EXTINF:-1 tvg-id="VoyagesSaveurs.es@FR" tvg-logo="https://images.pluto.tv/channels/680291e38e1ff89c2427aefd/colorLogoPNG_1749650211442.png" group-title="Lifestyle;Travel",Voyages & Saveurs (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/voyagessaveurs.es
-#EXTINF:-1 tvg-id="WarnerTV.es@SD" tvg-logo="https://i.imgur.com/QtGQR0c.png" group-title="Undefined",Warner TV (Spain)
+#EXTINF:-1 tvg-id="WarnerTV.es@SD" tvg-logo="https://i.imgur.com/QtGQR0c.png" group-title="Undefined",Warner TV (Spain) (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/warnertv.es
 #EXTINF:-1 tvg-id="XaloaTelebista.es@SD" tvg-logo="https://i.imgur.com/buitZQD.png" group-title="General",Xaloa Telebista (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/xaloatelebista.es
