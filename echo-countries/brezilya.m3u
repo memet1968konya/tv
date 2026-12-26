@@ -202,6 +202,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/redeminas.br
 https://echo-tv.mehmetbahar196842.workers.dev/world/redengt.br
 #EXTINF:-1 tvg-id="RedeRC.br@SD" tvg-logo="https://i.imgur.com/y9dqo3f.png" group-title="Undefined",Rede RC (720p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/rederc.br
+#EXTINF:-1 tvg-id="REDESBC.br@HD" tvg-logo="https://i.ibb.co/wFN65L6s/IMG-20261221-WA0000.jpg" group-title="General;Movies;Series",REDE SBC
+https://echo-tv.mehmetbahar196842.workers.dev/world/redesbc.br
 #EXTINF:-1 tvg-id="RedeSeculo21.br@SD" tvg-logo="" group-title="Religious",Rede Seculo 21 (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/redeseculo21.br
 #EXTINF:-1 tvg-id="RedeSPTV.br@SD" tvg-logo="https://i.imgur.com/kh3LGAP.png" group-title="General",Rede SPTV (360p)

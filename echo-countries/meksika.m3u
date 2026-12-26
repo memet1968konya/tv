@@ -226,9 +226,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/superchannel12.mx
 https://echo-tv.mehmetbahar196842.workers.dev/world/tele4ojocaliente.mx
 #EXTINF:-1 tvg-id="TeleSaltillo.mx@SD" tvg-logo="https://i.imgur.com/PgBtvgO.png" group-title="Undefined",Tele Saltillo
 https://echo-tv.mehmetbahar196842.workers.dev/world/telesaltillo.mx
-#EXTINF:-1 tvg-id="TeleYucatan.mx@SD" tvg-logo="https://i.imgur.com/XkpDSmO.png" http-referrer="https://www.teleyucatan.gob.mx/" group-title="Undefined",Tele Yucatan (1080p) [Geo-blocked]
-#EXTVLCOPT:http-referrer=https://www.teleyucatan.gob.mx/
-https://echo-tv.mehmetbahar196842.workers.dev/world/teleyucatan.mx
 #EXTINF:-1 tvg-id="TeleFormula.mx@SD" tvg-logo="https://i.imgur.com/y0a0xwY.png" group-title="Undefined",TeleFormula (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/teleformula.mx
 #EXTINF:-1 tvg-id="TeleHit.mx@SD" tvg-logo="https://i.imgur.com/NVxHxJn.png" group-title="Music",TeleHit (1080p)

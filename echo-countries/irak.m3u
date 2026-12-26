@@ -9,6 +9,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/afarintv.iq
 https://echo-tv.mehmetbahar196842.workers.dev/world/aliraqia.iq
 #EXTINF:-1 tvg-id="AlIraqiaKurdish.iq@HD" tvg-logo="https://gateway.esite-lab.com/file-storage/api/v1/public/uploads/2025/3/8/7a8a2548d8e5850e87066d2e573796189.png" group-title="Undefined",Al Iraqia Kurdish (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/aliraqiakurdish.iq
+#EXTINF:-1 tvg-id="AlIraqiaNews.iq@SD" tvg-logo="https://i.imgur.com/feQTXeZ.jpg" group-title="News",Al Iraqia News (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/aliraqianews.iq
 #EXTINF:-1 tvg-id="AlIraqiaSport.iq@SD" tvg-logo="https://i.imgur.com/DrrlxTO.png" group-title="Sports",Al Iraqia Sport (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/aliraqiasport.iq
 #EXTINF:-1 tvg-id="AlRasheedTV.iq@SD" tvg-logo="https://i.imgur.com/ltyRjPK.png" group-title="General",Al Rasheed TV (1080p) [Not 24/7]

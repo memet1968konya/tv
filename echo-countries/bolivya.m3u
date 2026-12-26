@@ -59,6 +59,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/ftv.bo
 https://echo-tv.mehmetbahar196842.workers.dev/world/gigavision.bo
 #EXTINF:-1 tvg-id="GoGoPlayTV.bo@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/ba/Gogoplay_TV.jpg" group-title="General",GoGoPlayTV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/gogoplaytv.bo
+#EXTINF:-1 tvg-id="ImperialTV.bo@SD" tvg-logo="https://i.ibb.co/8XHSVWY/IMG-20210613-153444.png" group-title="General",Imperial TV (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/imperialtv.bo
 #EXTINF:-1 tvg-id="InteractivoTelevision.bo@SD" tvg-logo="https://i.imgur.com/sGOSDo2.jpeg" group-title="General",Interactivo Television (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/interactivotelevision.bo
 #EXTINF:-1 tvg-id="LaExitosaTVRiberalta.bo@SD" tvg-logo="https://i.imgur.com/LnF0zWB.png" group-title="General",La Exitosa TV Riberalta (720p)
@@ -83,6 +85,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/radioclasicatv.bo
 https://echo-tv.mehmetbahar196842.workers.dev/world/radiokollasuyo.bo
 #EXTINF:-1 tvg-id="RadioMegaTVAmazonia.bo@SD" tvg-logo="https://i.imgur.com/yzSNWZ3.png" group-title="General",Radio Mega TV Amazonia (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/radiomegatvamazonia.bo
+#EXTINF:-1 tvg-id="RadioTVMega.bo@SD" tvg-logo="https://i.imgur.com/pwRhOHB.png" group-title="General",Radio TV Mega (720p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/radiotvmega.bo
 #EXTINF:-1 tvg-id="RadioUniversitariaSanAndres.bo@SD" tvg-logo="https://tvu.umsa.bo/documents/780216/0/LogoRUSA+%283%29.jpg" group-title="Culture;Education;Entertainment",Radio Universitaria San Andres (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/radiouniversitariasanandres.bo
 #EXTINF:-1 tvg-id="RedCCTV.bo@SD" tvg-logo="https://i.imgur.com/YC5FRmq.png" group-title="Undefined",Red CCTV (480p)

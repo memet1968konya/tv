@@ -1162,7 +1162,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/frasier.us
 https://echo-tv.mehmetbahar196842.workers.dev/world/freespeechtv.us
 #EXTINF:-1 tvg-id="FreeStuff.us@SD" tvg-logo="https://31u.duckdns.org/logo" group-title="Animation",Free Stuff (576p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/freestuff.us
-#EXTINF:-1 tvg-id="Freeform.us@West" tvg-logo="https://i.ibb.co/qYtLJt8Q/IMG-2280.png" group-title="Family",Freeform West (480p)
+#EXTINF:-1 tvg-id="Freeform.us@West" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Freeform_2022_pink.svg/1920px-Freeform_2022_pink.svg.png" group-title="Family",Freeform West (480p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/freeform.us
 #EXTINF:-1 tvg-id="FrightFlix.us@SD" tvg-logo="https://i.imgur.com/rgNQYAl.png" group-title="Movies",FrightFlix (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/frightflix.us
@@ -2991,7 +2991,7 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/tosh0.us
 https://echo-tv.mehmetbahar196842.workers.dev/world/totallyturtles.us
 #EXTINF:-1 tvg-id="ToughJobs.us@SD" tvg-logo="https://images.pluto.tv/channels/65c69bf23ef47d0008583967/colorLogoPNG.png" group-title="Entertainment",Tough Jobs
 https://echo-tv.mehmetbahar196842.workers.dev/world/toughjobs.us
-#EXTINF:-1 tvg-id="TravelChannel.us@East" tvg-logo="https://i.imgur.com/RmHGeP1.png" group-title="Travel",Travel Channel (United States) (1080p)
+#EXTINF:-1 tvg-id="TravelChannel.us@East" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/2018_Travel_Channel_logo.svg/1920px-2018_Travel_Channel_logo.svg.png" group-title="Travel",Travel Channel (United States) (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/travelchannel.us
 #EXTINF:-1 tvg-id="TribecaChannel.us@SD" tvg-logo="https://i.imgur.com/JCpFAll.png" group-title="Movies",Tribeca Channel (1080p) [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/world/tribecachannel.us

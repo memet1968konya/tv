@@ -50,6 +50,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/atomicacademytv.ro
 https://echo-tv.mehmetbahar196842.workers.dev/world/atomictv.ro
 #EXTINF:-1 tvg-id="B1.ro@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/B1_TV_logo.svg/960px-B1_TV_logo.svg.png" group-title="News",B1 HD (1080i)
 https://echo-tv.mehmetbahar196842.workers.dev/world/b1.ro
+#EXTINF:-1 tvg-id="BalcanMusicTV.ro@HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/d4/Balcan_Music_TV.svg/revision/latest?cb=20220815201215" group-title="Music",Balcan Music TV (576i)
+https://echo-tv.mehmetbahar196842.workers.dev/world/balcanmusictv.ro
 #EXTINF:-1 tvg-id="BanatTV.ro@SD" tvg-logo="https://i.imgur.com/yVsocid.png" group-title="General",Banat TV
 https://echo-tv.mehmetbahar196842.workers.dev/world/banattv.ro
 #EXTINF:-1 tvg-id="BeautyON.ro@SD" tvg-logo="https://static.cinemagia.ro/img/tv_station/beauty-on.jpg" group-title="Lifestyle",Beauty ON (576i)
@@ -93,10 +95,14 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/digisport2.ro
 https://echo-tv.mehmetbahar196842.workers.dev/world/digisport3.ro
 #EXTINF:-1 tvg-id="DigiSport4.ro@SD" tvg-logo="https://i.imgur.com/Knj9I6f.png" group-title="Sports",Digi Sport 4 (1080i)
 https://echo-tv.mehmetbahar196842.workers.dev/world/digisport4.ro
+#EXTINF:-1 tvg-id="DiscoveryChannel.ro@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" group-title="Entertainment",Discovery Channel (Romania) (576i)
+https://echo-tv.mehmetbahar196842.workers.dev/world/discoverychannel.ro
 #EXTINF:-1 tvg-id="DisneyChannel.ro@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" group-title="Kids",Disney Channel (Romania) (576i)
 https://echo-tv.mehmetbahar196842.workers.dev/world/disneychannel.ro
 #EXTINF:-1 tvg-id="DisneyJunior.ro@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" group-title="Kids",Disney Junior (Romania) (576i)
 https://echo-tv.mehmetbahar196842.workers.dev/world/disneyjunior.ro
+#EXTINF:-1 tvg-id="Diva.ro@SD" tvg-logo="https://i.imgur.com/bgBZgW0.png" group-title="Entertainment",Diva SD (576i)
+https://echo-tv.mehmetbahar196842.workers.dev/world/diva.ro
 #EXTINF:-1 tvg-id="DottoTV.ro@SD" tvg-logo="https://i.imgur.com/pfs882Z.png" group-title="News",Dotto TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/dottotv.ro
 #EXTINF:-1 tvg-id="DuckTV.ro@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/bc/Duck_TV.svg/revision/latest?cb=20191212111607" group-title="Kids",Duck TV
@@ -402,8 +408,14 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/tvrtimisoara.ro
 https://echo-tv.mehmetbahar196842.workers.dev/world/tvsat.ro
 #EXTINF:-1 tvg-id="UTV.ro@SD" tvg-logo="https://i.imgur.com/aBdz9IT.png" group-title="Undefined",UTV (Romania) (576p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/utv.ro
+#EXTINF:-1 tvg-id="ViasatExplore.ro@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/71/Viasat_Explore_2026.svg" group-title="Documentary",Viasat Explore (Romania) (576i)
+https://echo-tv.mehmetbahar196842.workers.dev/world/viasatexplore.ro
+#EXTINF:-1 tvg-id="ViasatHistory.ro@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9e/Viasat_History_2026.svg" group-title="Documentary",Viasat History (Romania) (576i)
+https://echo-tv.mehmetbahar196842.workers.dev/world/viasathistory.ro
 #EXTINF:-1 tvg-id="ViasatKino.ro@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/0f/Viasat_Kino_2025.svg/revision/latest?cb=20250506205346" group-title="Movies",Viasat Kino (Romania) (576i)
 https://echo-tv.mehmetbahar196842.workers.dev/world/viasatkino.ro
+#EXTINF:-1 tvg-id="ViasatNature.ro@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/24/Cropped-viasat-nature.png" group-title="Documentary",Viasat Nature (Romania) (576i)
+https://echo-tv.mehmetbahar196842.workers.dev/world/viasatnature.ro
 #EXTINF:-1 tvg-id="WarnerTV.ro@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Warner2018LA.png/960px-Warner2018LA.png" group-title="Movies",Warner TV (Romania) (576i)
 https://echo-tv.mehmetbahar196842.workers.dev/world/warnertv.ro
 #EXTINF:-1 tvg-id="ZeceTV.ro@SD" tvg-logo="https://zece.tv/wp-content/uploads/2024/06/mic.jpg.webp" group-title="Undefined",Zece TV

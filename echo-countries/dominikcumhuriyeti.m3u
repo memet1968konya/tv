@@ -44,6 +44,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/camutv.do
 https://echo-tv.mehmetbahar196842.workers.dev/world/canatvdigital.do
 #EXTINF:-1 tvg-id="Canal4RD.do@SD" tvg-logo="https://i.imgur.com/3AqCAji.png" group-title="General",Canal 4 RD (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/canal4rd.do
+#EXTINF:-1 tvg-id="Canal70.do@HD" tvg-logo="https://imgur.com/LfcHA2d.jpg" group-title="General",Canal 70 (1080p)
+https://echo-tv.mehmetbahar196842.workers.dev/world/canal70.do
 #EXTINF:-1 tvg-id="CanalCatorce.do@SD" tvg-logo="https://i.imgur.com/iKLGBbA.png" group-title="General",Canal Catorce (1080p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/canalcatorce.do
 #EXTINF:-1 tvg-id="CanaldelSol.do@SD" tvg-logo="https://i.imgur.com/gK0M1jB.png" group-title="General",Canal del Sol (1080p) [Not 24/7]
@@ -74,8 +76,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/cibaenatv.do
 https://echo-tv.mehmetbahar196842.workers.dev/world/cielotv.do
 #EXTINF:-1 tvg-id="CinevisionCanal19.do@SD" tvg-logo="https://i.imgur.com/mJN2XNm.png" group-title="General",Cinevision Canal 19 (1080p) [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/cinevisioncanal19.do
-#EXTINF:-1 tvg-id="CitricoTV.do@SD" tvg-logo="https://enhd.ar/wp-content/uploads/2022/01/0e4a83fc-ba5b-4f26-a333-31f8bd544bcb-300x260.jpeg" group-title="News",Citrico TV (480p) [Not 24/7]
-https://echo-tv.mehmetbahar196842.workers.dev/world/citricotv.do
 #EXTINF:-1 tvg-id="ClaroTelevisionDominicana.do@SD" tvg-logo="https://i.imgur.com/fJD7OxB.png" group-title="General",Claro Television Dominicana (360p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/clarotelevisiondominicana.do
 #EXTINF:-1 tvg-id="ClaroVisionTV.do@SD" tvg-logo="https://i.imgur.com/MpTgJMJ.png" group-title="Entertainment",Claro Vision TV (720p) [Not 24/7]

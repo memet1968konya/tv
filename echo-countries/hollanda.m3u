@@ -101,8 +101,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/merwetv.nl
 https://echo-tv.mehmetbahar196842.workers.dev/world/nh.nl
 #EXTINF:-1 tvg-id="Nickelodeon.nl@SD" tvg-logo="https://i.imgur.com/E84jnP8.png" group-title="Kids",Nickelodeon (Netherlands)
 https://echo-tv.mehmetbahar196842.workers.dev/world/nickelodeon.nl
-#EXTINF:-1 tvg-id="NicktoonsScandinavia.nl@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d8/Nicktoons_UK_Logo_2014.png" group-title="Kids",Nicktoons Scandinavia (576p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/nicktoonsscandinavia.nl
 #EXTINF:-1 tvg-id="NOOSTV.nl@SD" tvg-logo="https://i.imgur.com/X8xLcpT.png" group-title="General",NOOS TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/noostv.nl
 #EXTINF:-1 tvg-id="OmroepBrabant.nl@SD" tvg-logo="https://i.imgur.com/KLYsKKC.png" group-title="General",Omroep Brabant (1080p)
