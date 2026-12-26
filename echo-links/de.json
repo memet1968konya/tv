@@ -125,6 +125,7 @@
  "okstendal": "http://58bd5b7a98e04.streamlock.net/medienasa-live/ok-stendal_high/playlist.m3u8",
  "oktrier": "https://s.ok54.de/ott/webstream/playlist.m3u8",
  "okwernigerode": "http://58bd5b7a98e04.streamlock.net/medienasa-live/mp4:ok-wernigerode_high/playlist.m3u8",
+ "one": "https://mcdn-one.ard.de/ardone/hls/master-360p-1200.m3u8",
  "oneadria": "https://oneadriaapp.b-cdn.net/1080p/index.m3u8",
  "onemusictelevision": "https://oneapp.b-cdn.net/1080p/index.m3u8",
  "parlamentsfernsehen1": "https://cldf-hlsgw.r53.cdn.tv1.eu/1000153copo/hk1.m3u8",
