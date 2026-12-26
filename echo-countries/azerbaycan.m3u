@@ -13,22 +13,14 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/aztv.az
 https://echo-tv.mehmetbahar196842.workers.dev/world/bakutv.az
 #EXTINF:-1 tvg-id="CBCSport.az@HD" tvg-logo="https://i.imgur.com/3mEdjuq.png" group-title="Sports",CBC Sport [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/world/cbcsport.az
-#EXTINF:-1 tvg-id="DunyaTV.az@SD" tvg-logo="" group-title="General",Dunya TV [Geo-blocked]
-https://echo-tv.mehmetbahar196842.workers.dev/world/dunyatv.az
 #EXTINF:-1 tvg-id="ELTV.az@SD" tvg-logo="https://i.imgur.com/tTlokZ2.png" group-title="General",EL TV [Not 24/7]
 https://echo-tv.mehmetbahar196842.workers.dev/world/eltv.az
-#EXTINF:-1 tvg-id="IctimaiTV.az@SD" tvg-logo="https://i.imgur.com/HzY4VMo.png" group-title="General",Ictimai TV [Geo-blocked]
-https://echo-tv.mehmetbahar196842.workers.dev/world/ictimaitv.az
 #EXTINF:-1 tvg-id="KanalS.az@SD" tvg-logo="https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Kanal%20S.png" group-title="General",Kanal S
 https://echo-tv.mehmetbahar196842.workers.dev/world/kanals.az
 #EXTINF:-1 tvg-id="KapazTV.az@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/az/thumb/3/3e/K%C9%99p%C9%99z_TV_%282019-h.h.%29.png/500px-K%C9%99p%C9%99z_TV_%282019-h.h.%29.png" group-title="News",Kapaz TV [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/world/kapaztv.az
 #EXTINF:-1 tvg-id="KNMusicTV.az@SD" tvg-logo="https://www.knmusictv.com/wp-content/uploads/2026/01/LOGO2112.png" group-title="Music",KN Music TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/knmusictv.az
-#EXTINF:-1 tvg-id="MedeniyyetTV.az@SD" tvg-logo="https://i.imgur.com/PlvaDIa.png" group-title="Culture",Medeniyyet TV [Geo-blocked]
-https://echo-tv.mehmetbahar196842.workers.dev/world/medeniyyettv.az
-#EXTINF:-1 tvg-id="RealTV.az@SD" tvg-logo="https://i.imgur.com/e2KFL0R.png" group-title="General",Real TV [Geo-blocked]
-https://echo-tv.mehmetbahar196842.workers.dev/world/realtv.az
 #EXTINF:-1 tvg-id="SesTV.az@SD" tvg-logo="https://static-media.streema.com/media/cache/3e/fb/3efb133741549123233a38b37113c293.jpg" group-title="General",Ses TV [Geo-blocked]
 https://echo-tv.mehmetbahar196842.workers.dev/world/sestv.az
 #EXTINF:-1 tvg-id="ShowPlusTV.az@SD" tvg-logo="https://i.imgur.com/Je2DGSG.jpg" group-title="Entertainment",Show Plus TV

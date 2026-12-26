@@ -1,8 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="36TVHuacho.pe@SD" tvg-logo="https://i.imgur.com/F4NZM3s.jpeg" group-title="General",36 TV Huacho (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/36tvhuacho.pe
-#EXTINF:-1 tvg-id="ABCTeleshow.pe@SD" tvg-logo="https://i.imgur.com/cF7gJ2Q.jpeg" group-title="General",ABC Teleshow (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/abcteleshow.pe
 #EXTINF:-1 tvg-id="ABTelevision.pe@SD" tvg-logo="https://i.imgur.com/tqMDscD.png" group-title="General",ABTelevision (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/abtelevision.pe
 #EXTINF:-1 tvg-id="AgroTV.pe@SD" tvg-logo="https://i.imgur.com/1uLGa3w.png" group-title="Outdoor",Agro TV (Peru) (720p)
@@ -58,8 +56,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/canal8catacaos.pe
 https://echo-tv.mehmetbahar196842.workers.dev/world/canal21huancayo.pe
 #EXTINF:-1 tvg-id="Canal25Ayacucho.pe@SD" tvg-logo="https://i.imgur.com/lU02cWc.png" group-title="General",Canal 25 Ayacucho (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/canal25ayacucho.pe
-#EXTINF:-1 tvg-id="CanalIPe.pe@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Logo_Canal_IPe_2024.png/960px-Logo_Canal_IPe_2024.png" group-title="Family",Canal IPe (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/canalipe.pe
 #EXTINF:-1 tvg-id="CANALMTelevision.pe@SD" tvg-logo="https://i.imgur.com/EcdNFuJ.png" group-title="General",CANAL M Television (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/canalmtelevision.pe
 #EXTINF:-1 tvg-id="CanalMasTV.pe@SD" tvg-logo="https://i.imgur.com/rdHygJ1.png" group-title="General",Canal Mas TV (720p)
@@ -107,6 +103,8 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/frecuenciaamazonica.pe
 #EXTINF:-1 tvg-id="FuegoTV.pe@SD" tvg-logo="https://i.imgur.com/1LuNEX4.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36" group-title="News",FuegoTV (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
 https://echo-tv.mehmetbahar196842.workers.dev/world/fuegotv.pe
+#EXTINF:-1 tvg-id="GalacticaTV.pe@SD" tvg-logo="https://i.imgur.com/byL1zCV.jpeg" group-title="Music",Galactica TV
+https://echo-tv.mehmetbahar196842.workers.dev/world/galacticatv.pe
 #EXTINF:-1 tvg-id="GeniosTV.pe@SD" tvg-logo="https://i.imgur.com/iH2Lx6E.png" group-title="General",Genios TV (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/geniostv.pe
 #EXTINF:-1 tvg-id="GlobalTV.pe@SD" tvg-logo="https://i.imgur.com/yuEou9C.png" group-title="General",Global TV (Peru) (1080p)
@@ -203,8 +201,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/pratteltv.pe
 https://echo-tv.mehmetbahar196842.workers.dev/world/primavera15.pe
 #EXTINF:-1 tvg-id="QollasuyoTV.pe@SD" tvg-logo="https://i.imgur.com/6bi7fGB.jpeg" group-title="General",Qollasuyo TV (720p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/qollasuyotv.pe
-#EXTINF:-1 tvg-id="QosqoTimes.pe@SD" tvg-logo="https://i.imgur.com/oWJauwQ.png" group-title="News",Qosqo Times (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/qosqotimes.pe
 #EXTINF:-1 tvg-id="RadioChalaca.pe@SD" tvg-logo="https://i.imgur.com/9A6DBG7.png" group-title="Music",Radio Chalaca
 https://echo-tv.mehmetbahar196842.workers.dev/world/radiochalaca.pe
 #EXTINF:-1 tvg-id="RadioMaster.pe@HD" tvg-logo="https://i.imgur.com/AUoxyzP.png" group-title="Music",Radio Master (720p)
@@ -267,8 +263,6 @@ https://echo-tv.mehmetbahar196842.workers.dev/world/teleselva.pe
 https://echo-tv.mehmetbahar196842.workers.dev/world/telesystemtv.pe
 #EXTINF:-1 tvg-id="TelevisionTarapoto.pe@SD" tvg-logo="https://i.imgur.com/Dzen7sh.png" group-title="General",Television Tarapoto (1080p)
 https://echo-tv.mehmetbahar196842.workers.dev/world/televisiontarapoto.pe
-#EXTINF:-1 tvg-id="Tevesur.pe@SD" tvg-logo="https://i.imgur.com/LcZ2Hhd.jpeg" group-title="General",Tevesur (720p)
-https://echo-tv.mehmetbahar196842.workers.dev/world/tevesur.pe
 #EXTINF:-1 tvg-id="TopLatinoTV.pe@SD" tvg-logo="https://i.imgur.com/VRl8nPZ.png" group-title="Music",Top Latino TV
 https://echo-tv.mehmetbahar196842.workers.dev/world/toplatinotv.pe
 #EXTINF:-1 tvg-id="TopTV.pe@SD" tvg-logo="https://i.imgur.com/tiNvihZ.png" group-title="General",Top TV (240p) [Not 24/7]

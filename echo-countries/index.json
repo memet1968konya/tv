@@ -1,5 +1,5 @@
 {
-  "total": 9772,
+  "total": 9763,
   "items": [
     {
       "cc": "us",
@@ -41,7 +41,7 @@
       "cc": "ar",
       "name": "Arjantin",
       "slug": "arjantin",
-      "count": 172
+      "count": 171
     },
     {
       "cc": "al",
@@ -71,7 +71,7 @@
       "cc": "az",
       "name": "Azerbaycan",
       "slug": "azerbaycan",
-      "count": 19
+      "count": 15
     },
     {
       "cc": "bs",
@@ -233,7 +233,7 @@
       "cc": "hk",
       "name": "Çin Hong Kong ÖİB",
       "slug": "cinhongkongoib",
-      "count": 26
+      "count": 18
     },
     {
       "cc": "mo",
@@ -251,13 +251,13 @@
       "cc": "do",
       "name": "Dominik Cumhuriyeti",
       "slug": "dominikcumhuriyeti",
-      "count": 226
+      "count": 228
     },
     {
       "cc": "ec",
       "name": "Ekvador",
       "slug": "ekvador",
-      "count": 75
+      "count": 76
     },
     {
       "cc": "gq",
@@ -365,7 +365,7 @@
       "cc": "gt",
       "name": "Guatemala",
       "slug": "guatemala",
-      "count": 63
+      "count": 64
     },
     {
       "cc": "gy",
@@ -521,7 +521,7 @@
       "cc": "bq",
       "name": "Karayip Hollandası",
       "slug": "karayiphollandasi",
-      "count": 3
+      "count": 4
     },
     {
       "cc": "qa",
@@ -557,19 +557,19 @@
       "cc": "co",
       "name": "Kolombiya",
       "slug": "kolombiya",
-      "count": 125
+      "count": 127
     },
     {
       "cc": "cg",
       "name": "Kongo - Brazavil",
       "slug": "kongobrazavil",
-      "count": 2
+      "count": 3
     },
     {
       "cc": "cd",
       "name": "Kongo - Kinşasa",
       "slug": "kongokinsasa",
-      "count": 15
+      "count": 16
     },
     {
       "cc": "xk",
@@ -689,7 +689,7 @@
       "cc": "mx",
       "name": "Meksika",
       "slug": "meksika",
-      "count": 160
+      "count": 161
     },
     {
       "cc": "eg",
@@ -797,13 +797,13 @@
       "cc": "py",
       "name": "Paraguay",
       "slug": "paraguay",
-      "count": 47
+      "count": 49
     },
     {
       "cc": "pe",
       "name": "Peru",
       "slug": "peru",
-      "count": 170
+      "count": 167
     },
     {
       "cc": "pl",
@@ -947,7 +947,7 @@
       "cc": "cl",
       "name": "Şili",
       "slug": "sili",
-      "count": 197
+      "count": 198
     },
     {
       "cc": "tj",
@@ -971,7 +971,7 @@
       "cc": "tw",
       "name": "Tayvan",
       "slug": "tayvan",
-      "count": 34
+      "count": 27
     },
     {
       "cc": "tg",
@@ -1007,7 +1007,7 @@
       "cc": "ug",
       "name": "Uganda",
       "slug": "uganda",
-      "count": 24
+      "count": 25
     },
     {
       "cc": "ua",
